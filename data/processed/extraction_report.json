@@ -1,0 +1,36 @@
+{
+  "chunks_processed": 5021,
+  "chunks_with_entities": 4748,
+  "chunks_with_relationships": 532,
+  "total_entities": 37065,
+  "total_relationships": 968,
+  "entities_by_type": {
+    "DISEASE": 9935,
+    "POPULATION": 434,
+    "SYMPTOM": 2453,
+    "OUTCOME": 2029,
+    "DRUG": 7260,
+    "DIAGNOSTIC_PROCEDURE": 9160,
+    "DURATION": 1136,
+    "STATISTIC": 2863,
+    "ADVERSE_EVENT": 284,
+    "DOSAGE": 1511
+  },
+  "entities_by_method": {
+    "rule_based": 15854,
+    "transformer": 21211
+  },
+  "relationships_by_type": {
+    "DISEASE_MENTION": 504,
+    "REDUCES": 36,
+    "DURATION_MENTION": 196,
+    "ADVERSE_EVENT_MENTION": 48,
+    "DOSAGE_MENTION": 182,
+    "INCREASES": 2
+  },
+  "transformer_model": "d4data/biomedical-ner-all",
+  "aggregation_strategy": "average",
+  "confidence_threshold": 0.55,
+  "batch_size": 8,
+  "runtime_seconds": 86.03
+}

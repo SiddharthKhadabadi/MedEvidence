@@ -1,0 +1,401 @@
+query,label,split
+Clinical evidence on semaglutide since 2016,temporal,train
+Compare sitagliptin and canagliflozin,relationship,train
+UACR measurements in tirzepatide therapy,exact,train
+canagliflozin studies published after 2021,temporal,train
+Explain how dapagliflozin influences heart health,semantic,train
+How does canagliflozin affect blood sugar?,semantic,train
+metformin clinical investigations,general,train
+Can dapagliflozin improve body weight?,semantic,train
+Compare sitagliptin and metformin,relationship,train
+Can metformin improve heart health?,semantic,train
+liraglutide SGLT2 reduction,exact,train
+empagliflozin treatment background,general,train
+HbA1c measurements in empagliflozin therapy,exact,train
+eGFR measurements in tirzepatide therapy,exact,train
+What happens to kidney function with liraglutide?,semantic,train
+canagliflozin HbA1c reduction,exact,train
+Compare liraglutide and empagliflozin,relationship,train
+tirzepatide clinical literature,general,train
+canagliflozin research before 2016,temporal,train
+empagliflozin research findings,general,train
+UACR measurements in dapagliflozin therapy,exact,train
+"Find ""HbA1c"" in tirzepatide studies",exact,train
+dapagliflozin research findings,general,train
+Relationship between canagliflozin and blood sugar,relationship,train
+semaglutide SGLT2 reduction,exact,train
+tirzepatide research overview,general,train
+What happens to body weight with empagliflozin?,semantic,train
+Clinical evidence on dapagliflozin since 2019,temporal,train
+Relationship between metformin and blood sugar,relationship,train
+How does semaglutide affect blood sugar?,semantic,train
+dapagliflozin clinical literature,general,train
+dapagliflozin publications in 2018,temporal,train
+Compare sitagliptin and tirzepatide,relationship,train
+SGLT2 measurements in empagliflozin therapy,exact,train
+Clinical evidence on semaglutide since 2022,temporal,train
+How does empagliflozin affect blood sugar?,semantic,train
+How does sitagliptin affect kidney function?,semantic,train
+metformin treatment background,general,train
+What happens to digestive problems with empagliflozin?,semantic,train
+Explain how metformin influences digestive problems,semantic,train
+semaglutide treatment background,general,train
+metformin HbA1c clinical outcomes,exact,train
+SGLT2 measurements in semaglutide therapy,exact,train
+dapagliflozin SGLT2 reduction,exact,train
+Can sitagliptin improve kidney function?,semantic,train
+sitagliptin treatment background,general,train
+How does empagliflozin affect heart health?,semantic,train
+Clinical evidence on liraglutide since 2019,temporal,train
+"Find ""eGFR"" in empagliflozin studies",exact,train
+Clinical evidence on canagliflozin since 2024,temporal,train
+eGFR measurements in semaglutide therapy,exact,train
+tirzepatide literature overview,general,train
+metformin clinical literature,general,train
+"Find ""SGLT2"" in empagliflozin studies",exact,train
+dapagliflozin therapeutic applications,general,train
+sitagliptin UACR clinical outcomes,exact,train
+Clinical evidence on empagliflozin since 2021,temporal,train
+metformin publications in 2025,temporal,train
+BMI measurements in dapagliflozin therapy,exact,train
+How does tirzepatide affect blood sugar?,semantic,train
+Can liraglutide improve kidney function?,semantic,train
+metformin versus empagliflozin,relationship,train
+Difference between sitagliptin and semaglutide,relationship,train
+"Find ""HbA1c"" in semaglutide studies",exact,train
+What happens to kidney function with canagliflozin?,semantic,train
+"Find ""UACR"" in canagliflozin studies",exact,train
+liraglutide literature overview,general,train
+Relationship between dapagliflozin and blood pressure,relationship,train
+canagliflozin literature overview,general,train
+semaglutide HbA1c clinical outcomes,exact,train
+dapagliflozin research overview,general,train
+What happens to digestive problems with liraglutide?,semantic,train
+HbA1c measurements in dapagliflozin therapy,exact,train
+"Find ""BMI"" in liraglutide studies",exact,train
+canagliflozin clinical literature,general,train
+Difference between tirzepatide and canagliflozin,relationship,train
+metformin research before 2026,temporal,train
+tirzepatide therapeutic applications,general,train
+dapagliflozin studies published after 2016,temporal,train
+Compare canagliflozin and dapagliflozin,relationship,train
+MACE measurements in sitagliptin therapy,exact,train
+empagliflozin UACR reduction,exact,train
+dapagliflozin studies published after 2018,temporal,train
+dapagliflozin versus sitagliptin,relationship,train
+Compare dapagliflozin and sitagliptin,relationship,train
+eGFR measurements in metformin therapy,exact,train
+liraglutide versus sitagliptin,relationship,train
+Compare empagliflozin and canagliflozin,relationship,train
+Can sitagliptin improve blood pressure?,semantic,train
+What happens to digestive problems with tirzepatide?,semantic,train
+tirzepatide research before 2025,temporal,train
+semaglutide clinical investigations,general,train
+What happens to heart health with semaglutide?,semantic,train
+Clinical evidence on liraglutide since 2015,temporal,train
+semaglutide research before 2017,temporal,train
+Compare empagliflozin and tirzepatide,relationship,train
+sitagliptin clinical literature,general,train
+tirzepatide medical research,general,train
+canagliflozin publications in 2016,temporal,train
+"Find ""BMI"" in dapagliflozin studies",exact,train
+Relationship between dapagliflozin and blood sugar,relationship,train
+Can semaglutide improve kidney function?,semantic,train
+"Find ""eGFR"" in tirzepatide studies",exact,train
+"Find ""UACR"" in tirzepatide studies",exact,train
+Can liraglutide improve heart health?,semantic,train
+"Find ""MACE"" in empagliflozin studies",exact,train
+metformin eGFR clinical outcomes,exact,train
+Can metformin improve kidney function?,semantic,train
+empagliflozin literature overview,general,train
+semaglutide scientific evidence,general,train
+How does canagliflozin affect body weight?,semantic,train
+liraglutide therapeutic applications,general,train
+Relationship between canagliflozin and heart health,relationship,train
+semaglutide therapeutic applications,general,train
+Compare semaglutide and metformin,relationship,train
+"Find ""MACE"" in dapagliflozin studies",exact,train
+MACE measurements in metformin therapy,exact,train
+Difference between sitagliptin and metformin,relationship,train
+Difference between liraglutide and metformin,relationship,train
+Difference between sitagliptin and tirzepatide,relationship,train
+How does semaglutide affect digestive problems?,semantic,train
+Explain how liraglutide influences blood sugar,semantic,train
+HbA1c measurements in liraglutide therapy,exact,train
+liraglutide scientific evidence,general,train
+tirzepatide HbA1c clinical outcomes,exact,train
+empagliflozin research before 2020,temporal,train
+dapagliflozin medical research,general,train
+tirzepatide clinical investigations,general,train
+semaglutide publications in 2015,temporal,train
+Difference between tirzepatide and liraglutide,relationship,train
+Compare semaglutide and sitagliptin,relationship,train
+Can canagliflozin improve blood pressure?,semantic,train
+Compare liraglutide and tirzepatide,relationship,train
+canagliflozin studies published after 2017,temporal,train
+Explain how tirzepatide influences body weight,semantic,train
+metformin studies published after 2021,temporal,train
+dapagliflozin publications in 2025,temporal,train
+tirzepatide versus dapagliflozin,relationship,train
+canagliflozin research before 2019,temporal,train
+liraglutide versus canagliflozin,relationship,train
+sitagliptin SGLT2 reduction,exact,train
+Explain how sitagliptin influences digestive problems,semantic,train
+Difference between dapagliflozin and semaglutide,relationship,train
+What happens to digestive problems with canagliflozin?,semantic,train
+liraglutide research before 2015,temporal,train
+Compare tirzepatide and semaglutide,relationship,train
+sitagliptin SGLT2 clinical outcomes,exact,train
+Explain how empagliflozin influences digestive problems,semantic,train
+empagliflozin research before 2026,temporal,train
+sitagliptin clinical investigations,general,train
+"Find ""SGLT2"" in liraglutide studies",exact,train
+liraglutide clinical investigations,general,train
+canagliflozin versus tirzepatide,relationship,train
+Can semaglutide improve digestive problems?,semantic,train
+"Find ""HbA1c"" in sitagliptin studies",exact,train
+Clinical evidence on tirzepatide since 2015,temporal,train
+What happens to body weight with tirzepatide?,semantic,train
+Explain how empagliflozin influences body weight,semantic,train
+Compare empagliflozin and metformin,relationship,train
+empagliflozin research overview,general,train
+metformin medical research,general,train
+liraglutide studies published after 2018,temporal,train
+semaglutide versus tirzepatide,relationship,train
+metformin studies published after 2022,temporal,train
+sitagliptin medical research,general,train
+Explain how dapagliflozin influences body weight,semantic,train
+canagliflozin treatment studies,general,train
+canagliflozin publications in 2020,temporal,train
+What happens to blood sugar with canagliflozin?,semantic,train
+canagliflozin studies published after 2016,temporal,train
+Can empagliflozin improve body weight?,semantic,train
+UACR measurements in semaglutide therapy,exact,train
+How does semaglutide affect blood pressure?,semantic,train
+How does dapagliflozin affect blood pressure?,semantic,train
+What happens to blood sugar with tirzepatide?,semantic,train
+semaglutide medical research,general,train
+Explain how liraglutide influences body weight,semantic,train
+liraglutide publications in 2019,temporal,train
+metformin UACR reduction,exact,train
+semaglutide eGFR clinical outcomes,exact,train
+UACR measurements in sitagliptin therapy,exact,train
+How does liraglutide affect body weight?,semantic,train
+How does semaglutide affect heart health?,semantic,train
+Clinical evidence on liraglutide since 2022,temporal,train
+"Find ""UACR"" in semaglutide studies",exact,train
+tirzepatide studies published after 2016,temporal,train
+canagliflozin research overview,general,train
+Clinical evidence on canagliflozin since 2018,temporal,train
+Relationship between metformin and digestive problems,relationship,train
+semaglutide studies published after 2025,temporal,train
+Can empagliflozin improve blood pressure?,semantic,train
+How does metformin affect body weight?,semantic,train
+liraglutide treatment background,general,train
+What happens to body weight with liraglutide?,semantic,train
+dapagliflozin scientific evidence,general,train
+empagliflozin treatment studies,general,train
+metformin literature overview,general,train
+canagliflozin treatment background,general,train
+sitagliptin treatment studies,general,train
+Relationship between sitagliptin and blood pressure,relationship,train
+tirzepatide studies published after 2017,temporal,train
+liraglutide publications in 2015,temporal,train
+Relationship between dapagliflozin and kidney function,relationship,train
+canagliflozin research before 2022,temporal,train
+Relationship between empagliflozin and blood pressure,relationship,train
+How does empagliflozin affect blood pressure?,semantic,train
+tirzepatide MACE clinical outcomes,exact,train
+metformin SGLT2 reduction,exact,train
+dapagliflozin clinical investigations,general,train
+Clinical evidence on empagliflozin since 2026,temporal,train
+sitagliptin publications in 2026,temporal,train
+How does tirzepatide affect kidney function?,semantic,train
+canagliflozin studies published after 2018,temporal,train
+tirzepatide treatment background,general,train
+Difference between empagliflozin and sitagliptin,relationship,train
+What happens to blood sugar with metformin?,semantic,train
+metformin research overview,general,train
+Compare canagliflozin and metformin,relationship,train
+sitagliptin literature overview,general,train
+empagliflozin versus dapagliflozin,relationship,train
+metformin treatment studies,general,train
+Clinical evidence on sitagliptin since 2021,temporal,train
+Compare liraglutide and semaglutide,relationship,train
+Can canagliflozin improve body weight?,semantic,train
+How does metformin affect blood pressure?,semantic,train
+tirzepatide publications in 2020,temporal,train
+canagliflozin research before 2015,temporal,train
+dapagliflozin literature overview,general,train
+BMI measurements in sitagliptin therapy,exact,train
+sitagliptin studies published after 2022,temporal,train
+What happens to blood pressure with semaglutide?,semantic,train
+semaglutide research before 2019,temporal,train
+canagliflozin studies published after 2019,temporal,train
+HbA1c measurements in canagliflozin therapy,exact,train
+What happens to heart health with sitagliptin?,semantic,train
+tirzepatide treatment studies,general,train
+Clinical evidence on empagliflozin since 2025,temporal,train
+tirzepatide scientific evidence,general,train
+liraglutide research overview,general,train
+liraglutide research findings,general,train
+metformin therapeutic applications,general,train
+Can sitagliptin improve digestive problems?,semantic,train
+UACR measurements in empagliflozin therapy,exact,train
+liraglutide clinical literature,general,train
+MACE measurements in tirzepatide therapy,exact,train
+How does liraglutide affect heart health?,semantic,train
+empagliflozin clinical literature,general,train
+How does liraglutide affect digestive problems?,semantic,train
+Compare dapagliflozin and tirzepatide,relationship,train
+dapagliflozin versus tirzepatide,relationship,train
+How does liraglutide affect kidney function?,semantic,train
+Difference between metformin and tirzepatide,relationship,train
+metformin publications in 2023,temporal,train
+Difference between sitagliptin and dapagliflozin,relationship,train
+MACE measurements in liraglutide therapy,exact,train
+semaglutide clinical literature,general,train
+liraglutide BMI reduction,exact,train
+Explain how liraglutide influences digestive problems,semantic,train
+dapagliflozin versus empagliflozin,relationship,train
+metformin studies published after 2023,temporal,train
+Can sitagliptin improve body weight?,semantic,train
+dapagliflozin UACR clinical outcomes,exact,train
+"Find ""SGLT2"" in tirzepatide studies",exact,train
+metformin SGLT2 clinical outcomes,exact,train
+semaglutide studies published after 2021,temporal,train
+How does empagliflozin affect digestive problems?,semantic,train
+empagliflozin versus liraglutide,relationship,train
+Relationship between metformin and heart health,relationship,train
+tirzepatide research before 2017,temporal,train
+Explain how semaglutide influences body weight,semantic,train
+SGLT2 measurements in liraglutide therapy,exact,train
+Compare liraglutide and metformin,relationship,train
+metformin versus tirzepatide,relationship,train
+dapagliflozin versus liraglutide,relationship,train
+Clinical evidence on empagliflozin since 2020,temporal,train
+"Find ""MACE"" in canagliflozin studies",exact,train
+Relationship between liraglutide and kidney function,relationship,train
+liraglutide research before 2023,temporal,train
+Compare empagliflozin and dapagliflozin,relationship,train
+empagliflozin scientific evidence,general,train
+HbA1c measurements in sitagliptin therapy,exact,train
+sitagliptin versus semaglutide,relationship,train
+empagliflozin medical research,general,train
+What happens to blood pressure with dapagliflozin?,semantic,train
+empagliflozin publications in 2016,temporal,train
+empagliflozin clinical investigations,general,train
+empagliflozin publications in 2020,temporal,train
+dapagliflozin studies published after 2024,temporal,train
+Can empagliflozin improve heart health?,semantic,train
+semaglutide studies published after 2016,temporal,train
+tirzepatide BMI clinical outcomes,exact,train
+liraglutide MACE reduction,exact,train
+sitagliptin eGFR reduction,exact,train
+Difference between empagliflozin and dapagliflozin,relationship,train
+canagliflozin publications in 2021,temporal,train
+sitagliptin research findings,general,train
+eGFR measurements in empagliflozin therapy,exact,train
+Relationship between sitagliptin and blood sugar,relationship,train
+sitagliptin studies published after 2021,temporal,train
+Compare tirzepatide and canagliflozin,relationship,train
+Difference between semaglutide and tirzepatide,relationship,train
+semaglutide studies published after 2026,temporal,train
+canagliflozin medical research,general,train
+What happens to digestive problems with sitagliptin?,semantic,train
+semaglutide BMI reduction,exact,train
+Explain how empagliflozin influences heart health,semantic,train
+Can sitagliptin improve heart health?,semantic,train
+sitagliptin MACE reduction,exact,train
+canagliflozin MACE reduction,exact,train
+Compare tirzepatide and sitagliptin,relationship,train
+BMI measurements in tirzepatide therapy,exact,train
+Can empagliflozin improve blood sugar?,semantic,train
+canagliflozin UACR reduction,exact,train
+semaglutide literature overview,general,train
+tirzepatide research findings,general,train
+semaglutide publications in 2022,temporal,train
+Difference between canagliflozin and semaglutide,relationship,train
+liraglutide treatment studies,general,train
+metformin publications in 2017,temporal,train
+metformin studies published after 2015,temporal,train
+Clinical evidence on empagliflozin since 2023,temporal,train
+Relationship between semaglutide and blood pressure,relationship,train
+sitagliptin research overview,general,train
+dapagliflozin versus canagliflozin,relationship,train
+sitagliptin therapeutic applications,general,train
+semaglutide research overview,general,train
+empagliflozin versus sitagliptin,relationship,train
+semaglutide versus dapagliflozin,relationship,train
+tirzepatide research before 2020,temporal,train
+metformin research before 2022,temporal,train
+canagliflozin BMI clinical outcomes,exact,train
+canagliflozin research before 2024,temporal,train
+metformin publications in 2018,temporal,train
+Relationship between empagliflozin and heart health,relationship,train
+Difference between dapagliflozin and canagliflozin,relationship,train
+How does canagliflozin affect kidney function?,semantic,train
+"Find ""eGFR"" in dapagliflozin studies",exact,train
+"Find ""MACE"" in metformin studies",exact,train
+canagliflozin UACR clinical outcomes,exact,train
+What happens to kidney function with empagliflozin?,semantic,train
+sitagliptin research before 2023,temporal,train
+semaglutide SGLT2 clinical outcomes,exact,train
+Relationship between canagliflozin and body weight,relationship,train
+Explain how semaglutide influences kidney function,semantic,train
+dapagliflozin treatment studies,general,train
+canagliflozin MACE clinical outcomes,exact,train
+semaglutide treatment studies,general,train
+Compare semaglutide and canagliflozin,relationship,train
+tirzepatide versus sitagliptin,relationship,train
+"Find ""BMI"" in canagliflozin studies",exact,train
+Compare sitagliptin and semaglutide,relationship,train
+How does tirzepatide affect heart health?,semantic,train
+sitagliptin versus canagliflozin,relationship,train
+Clinical evidence on sitagliptin since 2025,temporal,train
+sitagliptin scientific evidence,general,train
+canagliflozin therapeutic applications,general,train
+How does sitagliptin affect digestive problems?,semantic,train
+Relationship between tirzepatide and blood pressure,relationship,train
+metformin scientific evidence,general,train
+semaglutide versus sitagliptin,relationship,train
+Difference between tirzepatide and semaglutide,relationship,train
+"Find ""HbA1c"" in dapagliflozin studies",exact,train
+"Find ""HbA1c"" in metformin studies",exact,train
+Clinical evidence on metformin since 2024,temporal,train
+sitagliptin studies published after 2016,temporal,train
+metformin research findings,general,train
+Clinical evidence on semaglutide since 2019,temporal,train
+Clinical evidence on canagliflozin since 2015,temporal,train
+liraglutide UACR reduction,exact,train
+"Find ""MACE"" in tirzepatide studies",exact,train
+canagliflozin clinical investigations,general,train
+semaglutide research before 2022,temporal,train
+canagliflozin versus sitagliptin,relationship,train
+liraglutide eGFR reduction,exact,train
+Relationship between liraglutide and blood pressure,relationship,train
+sitagliptin research before 2018,temporal,train
+Relationship between metformin and body weight,relationship,train
+semaglutide publications in 2020,temporal,train
+Difference between empagliflozin and metformin,relationship,train
+canagliflozin research findings,general,train
+Difference between metformin and empagliflozin,relationship,train
+Relationship between dapagliflozin and heart health,relationship,train
+How does metformin affect heart health?,semantic,train
+What happens to digestive problems with semaglutide?,semantic,train
+How does sitagliptin affect heart health?,semantic,train
+dapagliflozin treatment background,general,train
+Explain how dapagliflozin influences blood pressure,semantic,train
+semaglutide research findings,general,train
+What happens to heart health with canagliflozin?,semantic,train
+liraglutide medical research,general,train
+Clinical evidence on canagliflozin since 2025,temporal,train
+What happens to body weight with dapagliflozin?,semantic,train
+empagliflozin therapeutic applications,general,train
+tirzepatide UACR reduction,exact,train
+Clinical evidence on semaglutide since 2020,temporal,train
+canagliflozin BMI reduction,exact,train
+What happens to body weight with metformin?,semantic,train
+Compare empagliflozin and sitagliptin,relationship,train
+canagliflozin scientific evidence,general,train
+What happens to digestive problems with metformin?,semantic,train

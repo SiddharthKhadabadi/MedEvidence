@@ -1,0 +1,2868 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02637037",
+      "orgStudyIdInfo": {
+        "id": "D1691C00008"
+      },
+      "organization": {
+        "fullName": "AstraZeneca",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study to Assess the Bioequivalence of Dapagliflozin/Metformin XR Fixed-dose Combination Tablets in Healthy Subjects",
+      "officialTitle": "A Two Part Bioequivalence Study to Compare Two Fixed Dose Combination Tablets of Dapagliflozin/Metformin XR 5/500 mg (Part 1) and 10/1000 mg (Part 2) Manufactured at Two Different Plants in Healthy Subjects Under Fasting and Fed Conditions"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-12-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-04-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-04-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-12-15",
+      "studyFirstSubmitQcDate": "2015-12-18",
+      "studyFirstPostDateStruct": {
+        "date": "2015-12-22",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2017-04-06",
+      "resultsFirstSubmitQcDate": "2018-03-11",
+      "resultsFirstPostDateStruct": {
+        "date": "2018-03-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-03-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-03-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "AstraZeneca",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a bioequivalence study to compare 2 fixed-dose combination tablets of dapagliflozin/metformin XR manufactured at 2 different plants in healthy subjects under fasting and fed conditions",
+      "detailedDescription": "This is a Phase 1, 2-part, open-label, randomized, 4-period, 4-treatment, crossover study in healthy subjects (males and females of non-childbearing potential)"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Bioequivalence",
+        "Fixed Dose Combination Tablets",
+        "Healthy Male and Female Subjects"
+      ],
+      "keywords": [
+        "dapagliflozin/metformin XR 5/500 mg",
+        "dapagliflozin/metformin XR10/1000 mg",
+        "bioequivalence",
+        "fixed dose combination tablets",
+        "pharmacokinetic",
+        "type 2 Diabetes Mellitus (T2DM)",
+        "safety"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment A",
+          "type": "EXPERIMENTAL",
+          "description": "Under fed conditions, subjects will receive single doses of dapagliflozin/metformin XR test drug (Mount Vernon) 5/500 mg dose",
+          "interventionNames": [
+            "Drug: dapagliflozin/metformin XR 5/500 mg test drug (Mount Vernon)"
+          ]
+        },
+        {
+          "label": "Treatment B",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Under fed conditions, subjects will receive single doses of dapagliflozin/metformin XR reference drug (Humacao) 5/500 mg dose",
+          "interventionNames": [
+            "Drug: dapagliflozin/metformin XR 5/500 mg reference drug (Humacao)"
+          ]
+        },
+        {
+          "label": "Treatment C",
+          "type": "EXPERIMENTAL",
+          "description": "Under fasted conditions, subjects will receive single doses of dapagliflozin/metformin XR test drug (Mount Vernon) 5/500 mg dose",
+          "interventionNames": [
+            "Drug: dapagliflozin/metformin XR 5/500 mg test drug (Mount Vernon)"
+          ]
+        },
+        {
+          "label": "Treatment D",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Under fasted conditions, subjects will receive single doses of dapagliflozin/metformin XR reference drug (Humacao) 5/500 mg dose",
+          "interventionNames": [
+            "Drug: dapagliflozin/metformin XR 5/500 mg reference drug (Humacao)"
+          ]
+        },
+        {
+          "label": "Treatment E",
+          "type": "EXPERIMENTAL",
+          "description": "Under fed conditions, subjects will receive single doses of dapagliflozin/metformin XR test drug (Mount Vernon) 10/1000 mg dose",
+          "interventionNames": [
+            "Drug: dapagliflozin/metformin XR 10/1000 mg test drug (Mount Vernon)"
+          ]
+        },
+        {
+          "label": "Treatment F",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Under fed conditions, subjects will receive single doses of dapagliflozin/metformin XR reference drug (Humacao) 10/1000 mg dose",
+          "interventionNames": [
+            "Drug: dapagliflozin/metformin XR 10/1000 mg reference drug (Humacao)"
+          ]
+        },
+        {
+          "label": "Treatment G",
+          "type": "EXPERIMENTAL",
+          "description": "Under fasted conditions, subjects will receive single doses of dapagliflozin/metformin XR test drug (Mount Vernon) 10/1000 mg dose",
+          "interventionNames": [
+            "Drug: dapagliflozin/metformin XR 10/1000 mg test drug (Mount Vernon)"
+          ]
+        },
+        {
+          "label": "Treatment H",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Under fasted conditions, subjects will receive single doses of dapagliflozin/metformin XR reference drug (Humacao) 10/1000 mg dose",
+          "interventionNames": [
+            "Drug: dapagliflozin/metformin XR 10/1000 mg reference drug (Humacao)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "dapagliflozin/metformin XR 5/500 mg test drug (Mount Vernon)",
+          "description": "single fixed-combination dose tablets",
+          "armGroupLabels": [
+            "Treatment A",
+            "Treatment C"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "dapagliflozin/metformin XR 5/500 mg reference drug (Humacao)",
+          "description": "single fixed-dose combination tablets",
+          "armGroupLabels": [
+            "Treatment B",
+            "Treatment D"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "dapagliflozin/metformin XR 10/1000 mg test drug (Mount Vernon)",
+          "description": "single fixed-dose combination tablets",
+          "armGroupLabels": [
+            "Treatment E",
+            "Treatment G"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "dapagliflozin/metformin XR 10/1000 mg reference drug (Humacao)",
+          "description": "single fixed-dose combination tablets",
+          "armGroupLabels": [
+            "Treatment F",
+            "Treatment H"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Area Under Plasma Concentration-time Curve [AUC] Under Fasted or Fed State",
+          "description": "To evaluate the Bioequivalence for Dapagliflozin and Metformin following administration Dapagliflozin/Metformin XR 5/500 mg and 10/1000 mg Manufactured at Mt. Vernon plant, US, Compared to Humacao plant, Puerto Rico, in the Fasted or Fed state.",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period"
+        },
+        {
+          "measure": "AUC From Time Zero to Time of Last Quantifiable Concentration [AUC (0-t)] Under Fasted or Fed State.",
+          "description": "To evaluate the Bioequivalence for Dapagliflozin and Metformin following administration Dapagliflozin/Metformin XR 5/500 mg and 10/1000 mg Manufactured at Mt. Vernon plant, US, Compared to Humacao plant, Puerto Rico, in the Fasted or Fed state",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period"
+        },
+        {
+          "measure": "Observed Maximum Plasma Concentration [Cmax] Under Fasted or Fed State",
+          "description": "To evaluate the Bioequivalence for Dapagliflozin and Metformin following administration Dapagliflozin/Metformin XR 5/500 mg and 10/1000 mg Manufactured at Mt. Vernon plant, US, Compared to Humacao plant, Puerto Rico, in the Fasted or Fed state",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Time to Reach Maximum Plasma Concentration (t Max)",
+          "description": "To characterize and compare the pharmacokinetic profiles of dapagliflozin and metformin when administered as the 2 fixed-dose combination formulations and in the fed and fasted states.",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period"
+        },
+        {
+          "measure": "Half-life Associated With Terminal Slope (λz) of a Semi-logarithmic Concentration-time Curve [t½λz]",
+          "description": "To characterize and compare the pharmacokinetic profiles of dapagliflozin and metformin when administered as the 2 fixed-dose combination formulations and in the fed and fasted states.",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period"
+        },
+        {
+          "measure": "Apparent Total Body Clearance After Extravascular Administration Estimated as Dose Divided by AUC [CL/F]",
+          "description": "To characterize and compare the pharmacokinetic profiles of dapagliflozin and metformin when administered as the 2 fixed-dose combination formulations and in the fed and fasted states.",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period"
+        },
+        {
+          "measure": "Apparent Volume of Distribution During the Terminal Phase After Extravascular Administration [Vz/F]",
+          "description": "To characterize and compare the pharmacokinetic profiles of dapagliflozin and metformin when administered as the 2 fixed-dose combination formulations and in the fed and fasted states.",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Provision of signed and dated, written informed consent prior to any study specific procedures\n2. Healthy male and female subjects aged 18 - 55 years with suitable veins for cannulation or repeated venipuncture\n3. Females must have a negative serum pregnancy test at screening and on admission to the unit, must not be lactating and must be of non-childbearing potential, confirmed at screening by fulfilling 1 of the following criteria:\n\n   * Post-menopausal defined as amenorrhea for at least 12 months or more following cessation of all exogenous hormonal treatments and follicle-stimulating hormone (FSH) levels in the post-menopausal range\n   * Documentation of irreversible surgical sterilization by hysterectomy, bilateral oophorectomy or bilateral salpingectomy, but not tubal ligation\n4. Have a body mass index (BMI) between 18 and 30 kg/m2 inclusive and weigh at least 50 kg and no more than 100 kg inclusive at screening\n\nExclusion Criteria:\n\n1. History of any clinically significant disease or disorder which, in the opinion of the Investigator, may either put the subject at risk because of participation in the study, or influence the results or the subject's ability to participate in the study\n2. History or presence of gastrointestinal, hepatic or renal disease, or any other condition known to interfere with absorption, distribution, metabolism, or excretion of drugs\n3. Any clinically significant illness, medical/surgical procedure, or trauma within 4 weeks of the first administration of investigational medicinal product\n4. Any clinically significant abnormalities in clinical chemistry, hematology, or urinalysis results, as judged by the investigator\n5. Any clinically significant abnormal findings in vital signs, as judged by the investigator\n6. Any clinically significant abnormalities on 12-lead ECG as judged by the investigator\n7. Any positive result on screening for serum hepatitis B surface antigen (HBsAg), hepatitis C antibody and human immunodeficiency virus (HIV) antibody\n8. Known or suspected history of drug abuse, as judged by the investigator\n9. Has received another new chemical entity (defined as a compound which has not been approved for marketing) within 3 months of the first administration of IMP in this study. The period of exclusion begins 3 months after the final dose.\n10. Plasma donation within 1 month of screening or any blood donation/loss more than 500 mL during the 3 months prior to screening\n11. History of severe allergy/hypersensitivity or ongoing allergy/hypersensitivity, as judged by the investigator or history of hypersensitivity to drugs with a similar chemical structure or class to dapagliflozin/metformin XR.\n12. Current smokers or those who have smoked or used nicotine products within the 3 months prior to screening\n13. Positive screen for drugs of abuse, cotinine or alcohol at screening or on each admission to the study center\n14. Use of drugs with enzyme-inducing properties such as St John's Wort within 3 weeks prior to the first administration of IMP\n15. Use of any prescribed or non-prescribed medication including antacids, analgesics (other than paracetamol/acetaminophen), herbal remedies, vitamins and minerals during the 2 weeks prior to the first administration of IMP or longer if the medication has a long half-life\n16. Known or suspected history of alcohol abuse or excessive intake of alcohol as judged by the investigator\n17. Involvement of any AstraZeneca or study site employee or their close relatives\n18. Judgment by the investigator that the subject should not participate in the study if they have any ongoing or recent (i.e., during the screening period) minor medical complaints that may interfere with the interpretation of study data or are considered unlikely to comply with study procedures, restrictions and requirements\n19. Vulnerable subjects, e.g., kept in detention, protected adults under guardianship, trusteeship, or committed to an institution by governmental or juridical order",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "55 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Ronald Goldwater, MDCM, M.Sc, CPI",
+          "affiliation": "PAREXEL Early Phase Clinical Unit Baltimore",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Research Site",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21225",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Sequences 1, 2, 3 and 4 Part 1: ABCD, BADC, ABDC, BACD Part 2: EFGH, FEHG, EFHG, FEGH (A = test, fed; B = reference, fed; C = test, fasted; D = reference, fasted; E = test, fed; F = reference, fed; G = test, fasted; H = reference, fasted) A total of 80 subjects were randomized into the study",
+      "recruitmentDetails": "This study was conducted at PAREXEL International, Early Phase Clinical Unit Baltimore, United States of America. Subjects were randomized into 4-period, 4-treatment (per study part) crossover (4 sequences containing 4 treatments) in fed and fasted state.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Part 1",
+          "description": "Sequences 1, 2, 3 and 4- each sequence had 10 subjects; Part 1: ABCD, BADC, ABDC, BACD (A = test, fed; B = reference, fed; C = test, fasted; D = reference, fasted) Part 1: Test: Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant (1 x 5/500 mg); Reference: Dapagliflozin/metformin XR mg manufactured at Humacao plant (1 x 5/500 mg)"
+        },
+        {
+          "id": "FG001",
+          "title": "Part 2",
+          "description": "Sequences 1, 2, 3 and 4 - each sequence had 10 subjects Part 2: EFGH, FEHG, EFHG, FEGH (E = test, fed; F = reference, fed; G = test, fasted; H = reference, fasted) Part 2: Test: Dapagliflozin/metformin XR manufactured at Mount Vernon plant (1 x 10/1000 mg); Reference: Dapagliflozin/metformin XR manufactured at Humacao plant (1 x 10/1000 mg)"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "40"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "40"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "36"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "39"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Positive drug screen at admission",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Part 1",
+          "description": "Sequences 1, 2, 3 and 4- each sequence had 10 subjects; Part 1: ABCD, BADC, ABDC, BACD (A = test, fed; B = reference, fed; C = test, fasted; D = reference, fasted) Part 1: Test: Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant (1 x 5/500 mg); Reference: Dapagliflozin/metformin XR mg manufactured at Humacao plant (1 x 5/500 mg)"
+        },
+        {
+          "id": "BG001",
+          "title": "Part 2",
+          "description": "Sequences 1, 2, 3 and 4 - each sequence had 10 subjects Part 2: EFGH, FEHG, EFHG, FEGH (E = test, fed; F = reference, fed; G = test, fasted; H = reference, fasted) Part 2: Test: Dapagliflozin/metformin XR manufactured at Mount Vernon plant (1 x 10/1000 mg); Reference: Dapagliflozin/metformin XR manufactured at Humacao plant (1 x 10/1000 mg)"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "40"
+            },
+            {
+              "groupId": "BG001",
+              "value": "40"
+            },
+            {
+              "groupId": "BG002",
+              "value": "80"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "35.4",
+                      "spread": "10.38"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "38.1",
+                      "spread": "9.71"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "36.5",
+                      "spread": "10.04"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "76"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Area Under Plasma Concentration-time Curve [AUC] Under Fasted or Fed State",
+          "description": "To evaluate the Bioequivalence for Dapagliflozin and Metformin following administration Dapagliflozin/Metformin XR 5/500 mg and 10/1000 mg Manufactured at Mt. Vernon plant, US, Compared to Humacao plant, Puerto Rico, in the Fasted or Fed state.",
+          "populationDescription": "PK Analysis Set: All subjects in the safety analysis set for whom at least one of the primary PK parameters could be calculated for at least one analyte (dapagliflozin or metformin), and who had no major protocol deviations thought to impact on analysis of the PK data.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "Geometric Coefficient of Variation",
+          "unitOfMeasure": "h*ng/mL",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment A",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment B",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Humacao plant"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment C",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment D",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG004",
+              "title": "Treatment E",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG005",
+              "title": "Treatment F",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG006",
+              "title": "Treatment G",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG007",
+              "title": "Treatment H",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG004",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG005",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG006",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG007",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Dapagliflozin",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "39"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "236.3",
+                      "spread": "21.06"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "248.6",
+                      "spread": "20.79"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "251.6",
+                      "spread": "21.20"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "258.2",
+                      "spread": "18.35"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "471.9",
+                      "spread": "27.46"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "486.9",
+                      "spread": "26.47"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "504.4",
+                      "spread": "27.22"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "516.6",
+                      "spread": "27.15"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Metformin",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "30"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "37"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5484",
+                      "spread": "24.69"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5465",
+                      "spread": "27.87"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "4398",
+                      "spread": "29.41"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "4460",
+                      "spread": "29.69"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8403",
+                      "spread": "27.90"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "8015",
+                      "spread": "31.65"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "7727",
+                      "spread": "30.82"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "7578",
+                      "spread": "35.76"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment A and B.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.96",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.93",
+              "ciUpperLimit": "0.99"
+            },
+            {
+              "groupIds": [
+                "OG002",
+                "OG003"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment C and D.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.99",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.96",
+              "ciUpperLimit": "1.01"
+            },
+            {
+              "groupIds": [
+                "OG004",
+                "OG005"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment E and F.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.97",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.94",
+              "ciUpperLimit": "1.00"
+            },
+            {
+              "groupIds": [
+                "OG006",
+                "OG007"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment G and H.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.98",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.95",
+              "ciUpperLimit": "1.00"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment A and B.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.01",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.96",
+              "ciUpperLimit": "1.06"
+            },
+            {
+              "groupIds": [
+                "OG002",
+                "OG003"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment C and D.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.00",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.93",
+              "ciUpperLimit": "1.07"
+            },
+            {
+              "groupIds": [
+                "OG004",
+                "OG005"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment E and F.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.05",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.99",
+              "ciUpperLimit": "1.11"
+            },
+            {
+              "groupIds": [
+                "OG006",
+                "OG007"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment G and H.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.03",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.96",
+              "ciUpperLimit": "1.10"
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "AUC From Time Zero to Time of Last Quantifiable Concentration [AUC (0-t)] Under Fasted or Fed State.",
+          "description": "To evaluate the Bioequivalence for Dapagliflozin and Metformin following administration Dapagliflozin/Metformin XR 5/500 mg and 10/1000 mg Manufactured at Mt. Vernon plant, US, Compared to Humacao plant, Puerto Rico, in the Fasted or Fed state",
+          "populationDescription": "PK Analysis Set: All subjects in the safety analysis set for whom at least one of the primary PK parameters could be calculated for at least one analyte (dapagliflozin or metformin), and who had no major protocol deviations thought to impact on analysis of the PK data.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "Geometric Coefficient of Variation",
+          "unitOfMeasure": "h*ng/mL",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment A",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment B",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Humacao plant"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment C",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment D",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG004",
+              "title": "Treatment E",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG005",
+              "title": "Treatment F",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG006",
+              "title": "Treatment G",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG007",
+              "title": "Treatment H",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG004",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG005",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG006",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG007",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Dapagliflozin",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "228.1",
+                      "spread": "20.43"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "239.1",
+                      "spread": "21.10"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "243.4",
+                      "spread": "20.93"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "248.8",
+                      "spread": "17.92"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "454.7",
+                      "spread": "27.15"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "472.1",
+                      "spread": "26.72"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "490.9",
+                      "spread": "27.30"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "505.1",
+                      "spread": "26.80"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Metformin",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5307",
+                      "spread": "26.54"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5205",
+                      "spread": "28.59"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "4211",
+                      "spread": "28.71"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "4212",
+                      "spread": "27.22"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "8040",
+                      "spread": "27.82"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "7798",
+                      "spread": "32.77"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "7456",
+                      "spread": "30.57"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "7401",
+                      "spread": "34.75"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment A and B.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.96",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.94",
+              "ciUpperLimit": "0.99"
+            },
+            {
+              "groupIds": [
+                "OG002",
+                "OG003"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment C and D.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.99",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.97",
+              "ciUpperLimit": "1.02"
+            },
+            {
+              "groupIds": [
+                "OG004",
+                "OG005"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment E and F.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.96",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.93",
+              "ciUpperLimit": "0.98"
+            },
+            {
+              "groupIds": [
+                "OG006",
+                "OG007"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment G and H.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.97",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.95",
+              "ciUpperLimit": "1.00"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment A and B.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.02",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.97",
+              "ciUpperLimit": "1.08"
+            },
+            {
+              "groupIds": [
+                "OG002",
+                "OG003"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment C and D.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.01",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.95",
+              "ciUpperLimit": "1.06"
+            },
+            {
+              "groupIds": [
+                "OG004",
+                "OG005"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment E and F.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of geometric means",
+              "paramValue": "1.03",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.97",
+              "ciUpperLimit": "1.09"
+            },
+            {
+              "groupIds": [
+                "OG006",
+                "OG007"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment G and H.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.01",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.95",
+              "ciUpperLimit": "1.07"
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Observed Maximum Plasma Concentration [Cmax] Under Fasted or Fed State",
+          "description": "To evaluate the Bioequivalence for Dapagliflozin and Metformin following administration Dapagliflozin/Metformin XR 5/500 mg and 10/1000 mg Manufactured at Mt. Vernon plant, US, Compared to Humacao plant, Puerto Rico, in the Fasted or Fed state",
+          "populationDescription": "PK Analysis Set: All subjects in the safety analysis set for whom at least one of the primary PK parameters could be calculated for at least one analyte (dapagliflozin or metformin), and who had no major protocol deviations thought to impact on analysis of the PK data.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "Geometric Coefficient of Variation",
+          "unitOfMeasure": "ng/mL",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment A",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment B",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Humacao plant"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment C",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment D",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG004",
+              "title": "Treatment E",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG005",
+              "title": "Treatment F",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG006",
+              "title": "Treatment G",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG007",
+              "title": "Treatment H",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG004",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG005",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG006",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG007",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Dapagliflozin",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "39.69",
+                      "spread": "26.42"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "41.33",
+                      "spread": "18.49"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "65.28",
+                      "spread": "25.49"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "67.41",
+                      "spread": "24.95"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "87.48",
+                      "spread": "30.14"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "90.14",
+                      "spread": "32.09"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "125.6",
+                      "spread": "30.77"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "132.7",
+                      "spread": "28.31"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Metformin",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "510.2",
+                      "spread": "22.23"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "503.4",
+                      "spread": "22.16"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "563.2",
+                      "spread": "30.27"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "573.9",
+                      "spread": "28.55"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "982.6",
+                      "spread": "28.11"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "975.5",
+                      "spread": "27.89"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "1016",
+                      "spread": "35.36"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "998.5",
+                      "spread": "36.05"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment A and B.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.98",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.93",
+              "ciUpperLimit": "1.03"
+            },
+            {
+              "groupIds": [
+                "OG002",
+                "OG003"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment C and D.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.97",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.90",
+              "ciUpperLimit": "1.06"
+            },
+            {
+              "groupIds": [
+                "OG004",
+                "OG005"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment E and F.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.97",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.89",
+              "ciUpperLimit": "1.05"
+            },
+            {
+              "groupIds": [
+                "OG006",
+                "OG007"
+              ],
+              "groupDescription": "Dapagliflozin: Statistical Assessment of Bioequivalence for Dapagliflozin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment G and H.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.95",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.87",
+              "ciUpperLimit": "1.03"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment A and B.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.01",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.96",
+              "ciUpperLimit": "1.07"
+            },
+            {
+              "groupIds": [
+                "OG002",
+                "OG003"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 5/500 mg for Treatment C and D.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "0.98",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.92",
+              "ciUpperLimit": "1.04"
+            },
+            {
+              "groupIds": [
+                "OG004",
+                "OG005"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment E and F.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of geometric means",
+              "paramValue": "1.00",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.95",
+              "ciUpperLimit": "1.06"
+            },
+            {
+              "groupIds": [
+                "OG006",
+                "OG007"
+              ],
+              "groupDescription": "Metformin: Statistical Assessment of Bioequivalence for Metformin following administration Dapagliflozin/Metformin XR 10/1000 mg for Treatment G and H.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "If the 90% CIs for both dapagliflozin and metformin geometric mean ratio of AUC is entirely contained within an 80.00% to 125.00% interval, it will be concluded the 2 manufacturing sites are bioequivalent.",
+              "paramType": "Ratios of Geometric means",
+              "paramValue": "1.02",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.94",
+              "ciUpperLimit": "1.10"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to Reach Maximum Plasma Concentration (t Max)",
+          "description": "To characterize and compare the pharmacokinetic profiles of dapagliflozin and metformin when administered as the 2 fixed-dose combination formulations and in the fed and fasted states.",
+          "populationDescription": "PK Analysis Set: All subjects in the safety analysis set for whom at least one of the primary PK parameters could be calculated for at least one analyte (dapagliflozin or metformin), and who had no major protocol deviations thought to impact on analysis of the PK data.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "Hour",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment A",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment B",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Humacao plant"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment C",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment D",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG004",
+              "title": "Treatment E",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG005",
+              "title": "Treatment F",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG006",
+              "title": "Treatment G",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG007",
+              "title": "Treatment H",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG004",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG005",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG006",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG007",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Dapagliflozin",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2.50",
+                      "lowerLimit": "1.00",
+                      "upperLimit": "4.00"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3.00",
+                      "lowerLimit": "1.00",
+                      "upperLimit": "4.00"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1.00",
+                      "lowerLimit": "0.50",
+                      "upperLimit": "2.98"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "1.00",
+                      "lowerLimit": "0.48",
+                      "upperLimit": "2.92"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "2.00",
+                      "lowerLimit": "0.98",
+                      "upperLimit": "4.00"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "2.00",
+                      "lowerLimit": "0.98",
+                      "upperLimit": "4.00"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "1.00",
+                      "lowerLimit": "0.50",
+                      "upperLimit": "1.98"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "1.00",
+                      "lowerLimit": "0.48",
+                      "upperLimit": "3.00"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Metformin",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6.00",
+                      "lowerLimit": "4.00",
+                      "upperLimit": "11.95"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6.00",
+                      "lowerLimit": "3.98",
+                      "upperLimit": "12.03"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "4.00",
+                      "lowerLimit": "2.00",
+                      "upperLimit": "6.00"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "4.00",
+                      "lowerLimit": "2.00",
+                      "upperLimit": "6.03"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "4.00",
+                      "lowerLimit": "3.98",
+                      "upperLimit": "7.98"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "4.00",
+                      "lowerLimit": "3.98",
+                      "upperLimit": "6.02"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "4.00",
+                      "lowerLimit": "1.00",
+                      "upperLimit": "6.00"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "4.00",
+                      "lowerLimit": "1.98",
+                      "upperLimit": "6.00"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Half-life Associated With Terminal Slope (λz) of a Semi-logarithmic Concentration-time Curve [t½λz]",
+          "description": "To characterize and compare the pharmacokinetic profiles of dapagliflozin and metformin when administered as the 2 fixed-dose combination formulations and in the fed and fasted states.",
+          "populationDescription": "PK Analysis Set: All subjects in the safety analysis set for whom at least one of the primary PK parameters could be calculated for at least one analyte (dapagliflozin or metformin), and who had no major protocol deviations thought to impact on analysis of the PK data.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Hour (h)",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment A",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment B",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Humacao plant"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment C",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment D",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG004",
+              "title": "Treatment E",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG005",
+              "title": "Treatment F",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG006",
+              "title": "Treatment G",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG007",
+              "title": "Treatment H",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG004",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG005",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG006",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG007",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Dapagliflozin",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "39"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14.01",
+                      "spread": "6.747"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14.65",
+                      "spread": "7.245"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "13.73",
+                      "spread": "6.203"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "16.55",
+                      "spread": "8.260"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "14.88",
+                      "spread": "6.272"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "14.42",
+                      "spread": "5.778"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "14.72",
+                      "spread": "5.641"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "15.11",
+                      "spread": "5.998"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Metformin",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "26"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "36"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13.48",
+                      "spread": "7.873"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "12.87",
+                      "spread": "6.587"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "11.91",
+                      "spread": "7.351"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "13.52",
+                      "spread": "8.760"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "14.18",
+                      "spread": "7.718"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "13.74",
+                      "spread": "6.984"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "14.38",
+                      "spread": "8.241"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "15.94",
+                      "spread": "9.671"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Apparent Total Body Clearance After Extravascular Administration Estimated as Dose Divided by AUC [CL/F]",
+          "description": "To characterize and compare the pharmacokinetic profiles of dapagliflozin and metformin when administered as the 2 fixed-dose combination formulations and in the fed and fasted states.",
+          "populationDescription": "PK Analysis Set: All subjects in the safety analysis set for whom at least one of the primary PK parameters could be calculated for at least one analyte (dapagliflozin or metformin), and who had no major protocol deviations thought to impact on analysis of the PK data.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "L/h",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment A",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment B",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Humacao plant"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment C",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment D",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG004",
+              "title": "Treatment E",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG005",
+              "title": "Treatment F",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG006",
+              "title": "Treatment G",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG007",
+              "title": "Treatment H",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG004",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG005",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG006",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG007",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Dapagliflozin",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "39"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "421.3",
+                      "spread": "194.2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "424.4",
+                      "spread": "217.3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "412.7",
+                      "spread": "220.5"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "454.6",
+                      "spread": "202.6"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "476.5",
+                      "spread": "224"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "433.3",
+                      "spread": "196.1"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "441.7",
+                      "spread": "191.7"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "421.4",
+                      "spread": "163.1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Metformin",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "30"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "37"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2030",
+                      "spread": "1407"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2133",
+                      "spread": "1891"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "2104",
+                      "spread": "1309"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "2803",
+                      "spread": "2066"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "3357",
+                      "spread": "2549"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "3324",
+                      "spread": "2713"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "3635",
+                      "spread": "2648"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "3212",
+                      "spread": "2079"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Apparent Volume of Distribution During the Terminal Phase After Extravascular Administration [Vz/F]",
+          "description": "To characterize and compare the pharmacokinetic profiles of dapagliflozin and metformin when administered as the 2 fixed-dose combination formulations and in the fed and fasted states.",
+          "populationDescription": "PK Analysis Set: All subjects in the safety analysis set for whom at least one of the primary PK parameters could be calculated for at least one analyte (dapagliflozin or metformin), and who had no major protocol deviations thought to impact on analysis of the PK data.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "L",
+          "timeFrame": "Days 1 to 3: pre-dose and at 0.5, 1, 2, 3, 4, 6, 8, 12, 24, 36, 48 and 72 hours post-dose for each treatment period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment A",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment B",
+              "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Humacao plant"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment C",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment D",
+              "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG004",
+              "title": "Treatment E",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG005",
+              "title": "Treatment F",
+              "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            },
+            {
+              "id": "OG006",
+              "title": "Treatment G",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant"
+            },
+            {
+              "id": "OG007",
+              "title": "Treatment H",
+              "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG004",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG005",
+                  "value": "40"
+                },
+                {
+                  "groupId": "OG006",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG007",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Dapagliflozin",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "39"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "21.62",
+                      "spread": "4.617"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20.55",
+                      "spread": "4.506"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "20.32",
+                      "spread": "4.503"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "19.68",
+                      "spread": "3.650"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "21.93",
+                      "spread": "5.747"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "21.22",
+                      "spread": "5.585"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "20.49",
+                      "spread": "5.138"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "20.00",
+                      "spread": "4.974"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Metformin",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "30"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "37"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "93.78",
+                      "spread": "22.71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "94.89",
+                      "spread": "26.81"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "118.1",
+                      "spread": "32.16"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "116.9",
+                      "spread": "36.62"
+                    },
+                    {
+                      "groupId": "OG004",
+                      "value": "123.5",
+                      "spread": "34.68"
+                    },
+                    {
+                      "groupId": "OG005",
+                      "value": "130.5",
+                      "spread": "39.23"
+                    },
+                    {
+                      "groupId": "OG006",
+                      "value": "134.9",
+                      "spread": "37.59"
+                    },
+                    {
+                      "groupId": "OG007",
+                      "value": "140",
+                      "spread": "50.70"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "From screening until 72 hours postdose for each treatment period (ie. visit 1 to visit 6).",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Treatment A",
+          "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Mount Vernon plant",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 40,
+          "otherNumAffected": 2,
+          "otherNumAtRisk": 40
+        },
+        {
+          "id": "EG001",
+          "title": "Treatment B",
+          "description": "Fed - 5/500 mg - Dapagliflozin/metformin XR mg manufactured at Humacao plant",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 38,
+          "otherNumAffected": 5,
+          "otherNumAtRisk": 38
+        },
+        {
+          "id": "EG002",
+          "title": "Treatment C",
+          "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 37,
+          "otherNumAffected": 1,
+          "otherNumAtRisk": 37
+        },
+        {
+          "id": "EG003",
+          "title": "Treatment D",
+          "description": "Fasted - 5/500 mg - Dapagliflozin/metformin XR manufactured at Humacao plant",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 36,
+          "otherNumAffected": 2,
+          "otherNumAtRisk": 36
+        },
+        {
+          "id": "EG004",
+          "title": "Treatment E",
+          "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 39,
+          "otherNumAffected": 2,
+          "otherNumAtRisk": 39
+        },
+        {
+          "id": "EG005",
+          "title": "Treatment F",
+          "description": "Fed - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 40,
+          "otherNumAffected": 4,
+          "otherNumAtRisk": 40
+        },
+        {
+          "id": "EG006",
+          "title": "Treatment G",
+          "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Mount Vernon plant",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 39,
+          "otherNumAffected": 4,
+          "otherNumAtRisk": 39
+        },
+        {
+          "id": "EG007",
+          "title": "Treatment H",
+          "description": "Fasted - 10/1000 mg - Dapagliflozin/metformin XR manufactured at Humacao plant",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 39,
+          "otherNumAffected": 3,
+          "otherNumAtRisk": 39
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 40
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 37
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG004",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 39
+            },
+            {
+              "groupId": "EG005",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 40
+            },
+            {
+              "groupId": "EG006",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 39
+            },
+            {
+              "groupId": "EG007",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 39
+            }
+          ]
+        },
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 40
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 37
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG004",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 39
+            },
+            {
+              "groupId": "EG005",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 40
+            },
+            {
+              "groupId": "EG006",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 39
+            },
+            {
+              "groupId": "EG007",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 39
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 40
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 37
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG004",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 39
+            },
+            {
+              "groupId": "EG005",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 40
+            },
+            {
+              "groupId": "EG006",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 39
+            },
+            {
+              "groupId": "EG007",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 39
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "If a publication (e.g., in a scientific journal) based on the results of this study is envisaged, approval from AstraZeneca will be obtained and a draft manuscript will be submitted to AstraZeneca for scrutiny and comment. The choice of conduit will be mutually agreed on by the Principal Investigator and AstraZeneca."
+      },
+      "pointOfContact": {
+        "title": "Global Clinical Leader",
+        "organization": "AstraZeneca AB",
+        "email": "ClinicalTrialTransparency@astrazeneca.com",
+        "phone": "+46 31 7761000"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-12-11"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003924",
+          "term": "Diabetes Mellitus, Type 2"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C529054",
+          "term": "dapagliflozin"
+        },
+        {
+          "id": "D004341",
+          "term": "Drug Evaluation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000076722",
+          "term": "Drug Development"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D005069",
+          "term": "Evaluation Studies as Topic"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

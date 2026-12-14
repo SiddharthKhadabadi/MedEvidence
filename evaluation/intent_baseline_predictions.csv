@@ -1,0 +1,101 @@
+query,label,split,prediction
+semaglutide research landscape,general,test,general
+Retrieve publications on sitagliptin from 2025 onwards,temporal,test,temporal
+How are canagliflozin and digestive problems connected?,relationship,test,semantic
+Retrieve publications on semaglutide from 2015 onwards,temporal,test,temporal
+Retrieve publications on empagliflozin from 2016 onwards,temporal,test,temporal
+In what ways might metformin influence blood sugar?,semantic,test,semantic
+Tell me whether dapagliflozin helps with body weight,semantic,test,general
+liraglutide research landscape,general,test,general
+metformin quantitative BMI assessment,exact,test,exact
+liraglutide quantitative UACR assessment,exact,test,exact
+metformin quantitative eGFR assessment,exact,test,exact
+In what ways might dapagliflozin influence heart health?,semantic,test,semantic
+Contrast the effects of metformin and liraglutide,relationship,test,general
+Tell me whether semaglutide helps with blood sugar,semantic,test,general
+dapagliflozin research landscape,general,test,general
+sitagliptin quantitative HbA1c assessment,exact,test,exact
+Contrast the effects of empagliflozin and metformin,relationship,test,general
+How are metformin and kidney function connected?,relationship,test,semantic
+canagliflozin quantitative SGLT2 assessment,exact,test,exact
+In what ways might sitagliptin influence blood pressure?,semantic,test,semantic
+Retrieve publications on empagliflozin from 2021 onwards,temporal,test,temporal
+semaglutide medical background,general,test,general
+Tell me whether empagliflozin helps with blood pressure,semantic,test,general
+Historical canagliflozin evidence predating 2026,temporal,test,temporal
+How are dapagliflozin and heart health connected?,relationship,test,semantic
+Reported SGLT2 values for empagliflozin,exact,test,exact
+Historical liraglutide evidence predating 2016,temporal,test,temporal
+sitagliptin medical background,general,test,general
+semaglutide quantitative BMI assessment,exact,test,exact
+How are empagliflozin and digestive problems connected?,relationship,test,semantic
+Reported UACR values for sitagliptin,exact,test,exact
+Retrieve publications on dapagliflozin from 2023 onwards,temporal,test,temporal
+semaglutide scientific literature overview,general,test,general
+In what ways might liraglutide influence digestive problems?,semantic,test,semantic
+tirzepatide scientific literature overview,general,test,general
+canagliflozin quantitative BMI assessment,exact,test,exact
+Contrast the effects of liraglutide and dapagliflozin,relationship,test,general
+Contrast the effects of metformin and canagliflozin,relationship,test,general
+In what ways might dapagliflozin influence kidney function?,semantic,test,semantic
+dapagliflozin quantitative HbA1c assessment,exact,test,exact
+Retrieve publications on semaglutide from 2020 onwards,temporal,test,temporal
+In what ways might tirzepatide influence blood pressure?,semantic,test,semantic
+tirzepatide quantitative eGFR assessment,exact,test,exact
+empagliflozin scientific literature overview,general,test,general
+Tell me whether tirzepatide helps with heart health,semantic,test,general
+semaglutide quantitative eGFR assessment,exact,test,exact
+metformin scientific literature overview,general,test,general
+Tell me whether empagliflozin helps with kidney function,semantic,test,general
+Contrast the effects of dapagliflozin and tirzepatide,relationship,test,general
+Reported BMI values for canagliflozin,exact,test,exact
+In what ways might metformin influence digestive problems?,semantic,test,semantic
+canagliflozin quantitative eGFR assessment,exact,test,exact
+metformin quantitative MACE assessment,exact,test,exact
+In what ways might metformin influence heart health?,semantic,test,semantic
+Reported MACE values for sitagliptin,exact,test,exact
+How are dapagliflozin and kidney function connected?,relationship,test,semantic
+sitagliptin quantitative MACE assessment,exact,test,exact
+Contrast the effects of tirzepatide and semaglutide,relationship,test,general
+In what ways might semaglutide influence blood pressure?,semantic,test,semantic
+empagliflozin research landscape,general,test,general
+Retrieve publications on canagliflozin from 2021 onwards,temporal,test,temporal
+canagliflozin scientific literature overview,general,test,general
+Retrieve publications on canagliflozin from 2017 onwards,temporal,test,temporal
+Historical semaglutide evidence predating 2017,temporal,test,temporal
+Retrieve publications on metformin from 2018 onwards,temporal,test,temporal
+How are tirzepatide and heart health connected?,relationship,test,semantic
+Historical dapagliflozin evidence predating 2021,temporal,test,temporal
+How are semaglutide and digestive problems connected?,relationship,test,semantic
+How are tirzepatide and blood pressure connected?,relationship,test,semantic
+sitagliptin scientific literature overview,general,test,general
+How are liraglutide and body weight connected?,relationship,test,semantic
+Historical canagliflozin evidence predating 2021,temporal,test,temporal
+Retrieve publications on sitagliptin from 2023 onwards,temporal,test,temporal
+Retrieve publications on canagliflozin from 2025 onwards,temporal,test,temporal
+canagliflozin research landscape,general,test,general
+Retrieve publications on semaglutide from 2026 onwards,temporal,test,temporal
+How are canagliflozin and body weight connected?,relationship,test,semantic
+Tell me whether semaglutide helps with digestive problems,semantic,test,general
+tirzepatide medical background,general,test,general
+Historical canagliflozin evidence predating 2016,temporal,test,temporal
+How are tirzepatide and blood sugar connected?,relationship,test,semantic
+metformin research landscape,general,test,general
+In what ways might sitagliptin influence digestive problems?,semantic,test,semantic
+Tell me whether sitagliptin helps with blood pressure,semantic,test,general
+Reported MACE values for canagliflozin,exact,test,exact
+Retrieve publications on tirzepatide from 2018 onwards,temporal,test,temporal
+Tell me whether dapagliflozin helps with kidney function,semantic,test,general
+Reported SGLT2 values for canagliflozin,exact,test,exact
+Tell me whether sitagliptin helps with body weight,semantic,test,general
+dapagliflozin scientific literature overview,general,test,general
+metformin medical background,general,test,general
+Contrast the effects of empagliflozin and dapagliflozin,relationship,test,general
+tirzepatide research landscape,general,test,general
+sitagliptin research landscape,general,test,general
+In what ways might sitagliptin influence kidney function?,semantic,test,semantic
+How are sitagliptin and heart health connected?,relationship,test,semantic
+Contrast the effects of canagliflozin and tirzepatide,relationship,test,general
+Reported UACR values for metformin,exact,test,exact
+dapagliflozin medical background,general,test,general
+Historical metformin evidence predating 2016,temporal,test,temporal

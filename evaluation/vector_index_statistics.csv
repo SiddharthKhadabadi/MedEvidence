@@ -1,0 +1,5 @@
+method,build_time_ms,storage_mb
+Sklearn cosine,0.0,7.712256
+NumPy dot product,0.0,7.712256
+FAISS FlatIP,2.219000001787208,7.712301
+FAISS HNSW,576.2131000010413,9.075262

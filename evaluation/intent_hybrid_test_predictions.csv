@@ -1,0 +1,101 @@
+query,label,split,prediction,classification_method,latency_ms
+semaglutide research landscape,general,test,general,transformer,2.9847000005247537
+Retrieve publications on sitagliptin from 2025 onwards,temporal,test,temporal,rule_based,0.009899998985929415
+How are canagliflozin and digestive problems connected?,relationship,test,semantic,transformer,2.2552999998879386
+Retrieve publications on semaglutide from 2015 onwards,temporal,test,temporal,rule_based,0.00960000033956021
+Retrieve publications on empagliflozin from 2016 onwards,temporal,test,temporal,rule_based,0.002800001311697997
+In what ways might metformin influence blood sugar?,semantic,test,semantic,transformer,2.5159999986499315
+Tell me whether dapagliflozin helps with body weight,semantic,test,semantic,transformer,2.3290000008273637
+liraglutide research landscape,general,test,general,transformer,2.1379999998316634
+metformin quantitative BMI assessment,exact,test,exact,rule_based,0.011399999493733048
+liraglutide quantitative UACR assessment,exact,test,exact,rule_based,0.005899999450775795
+metformin quantitative eGFR assessment,exact,test,exact,rule_based,0.004900000931229442
+In what ways might dapagliflozin influence heart health?,semantic,test,semantic,transformer,2.2730000000592554
+Contrast the effects of metformin and liraglutide,relationship,test,relationship,transformer,2.354600001126528
+Tell me whether semaglutide helps with blood sugar,semantic,test,semantic,transformer,2.1397999989858363
+dapagliflozin research landscape,general,test,general,transformer,2.89370000064082
+sitagliptin quantitative HbA1c assessment,exact,test,exact,rule_based,0.015599998732795939
+Contrast the effects of empagliflozin and metformin,relationship,test,relationship,transformer,2.187000000049011
+How are metformin and kidney function connected?,relationship,test,semantic,transformer,2.1214999997027917
+canagliflozin quantitative SGLT2 assessment,exact,test,exact,rule_based,0.011699999959091656
+In what ways might sitagliptin influence blood pressure?,semantic,test,semantic,transformer,2.174699999159202
+Retrieve publications on empagliflozin from 2021 onwards,temporal,test,temporal,rule_based,0.005599998985417187
+semaglutide medical background,general,test,general,transformer,2.352499999688007
+Tell me whether empagliflozin helps with blood pressure,semantic,test,semantic,transformer,2.4967999997898005
+Historical canagliflozin evidence predating 2026,temporal,test,temporal,rule_based,0.00670000008540228
+How are dapagliflozin and heart health connected?,relationship,test,semantic,transformer,2.744499999607797
+Reported SGLT2 values for empagliflozin,exact,test,exact,rule_based,0.011800000720540993
+Historical liraglutide evidence predating 2016,temporal,test,temporal,rule_based,0.00270000055024866
+sitagliptin medical background,general,test,general,transformer,4.056699999637203
+semaglutide quantitative BMI assessment,exact,test,exact,rule_based,0.01650000012887176
+How are empagliflozin and digestive problems connected?,relationship,test,semantic,transformer,2.6281999998900574
+Reported UACR values for sitagliptin,exact,test,exact,rule_based,0.01179999890155159
+Retrieve publications on dapagliflozin from 2023 onwards,temporal,test,temporal,rule_based,0.002499999027349986
+semaglutide scientific literature overview,general,test,general,transformer,2.132300000084797
+In what ways might liraglutide influence digestive problems?,semantic,test,semantic,transformer,2.158699999199598
+tirzepatide scientific literature overview,general,test,general,transformer,2.160899999580579
+canagliflozin quantitative BMI assessment,exact,test,exact,rule_based,0.01320000046689529
+Contrast the effects of liraglutide and dapagliflozin,relationship,test,relationship,transformer,2.4164999995264225
+Contrast the effects of metformin and canagliflozin,relationship,test,relationship,transformer,2.217499999460415
+In what ways might dapagliflozin influence kidney function?,semantic,test,semantic,transformer,2.1856000003026566
+dapagliflozin quantitative HbA1c assessment,exact,test,exact,rule_based,0.011899999663000926
+Retrieve publications on semaglutide from 2020 onwards,temporal,test,temporal,rule_based,0.002599999788799323
+In what ways might tirzepatide influence blood pressure?,semantic,test,semantic,transformer,2.1784000000479864
+tirzepatide quantitative eGFR assessment,exact,test,exact,rule_based,0.012599999536178075
+empagliflozin scientific literature overview,general,test,general,transformer,2.14609999966342
+Tell me whether tirzepatide helps with heart health,semantic,test,semantic,transformer,2.1500999991985736
+semaglutide quantitative eGFR assessment,exact,test,exact,rule_based,0.011199999789823778
+metformin scientific literature overview,general,test,general,transformer,2.1029999988968484
+Tell me whether empagliflozin helps with kidney function,semantic,test,semantic,transformer,2.147700000932673
+Contrast the effects of dapagliflozin and tirzepatide,relationship,test,relationship,transformer,2.2076999994169455
+Reported BMI values for canagliflozin,exact,test,exact,rule_based,0.011299998732283711
+In what ways might metformin influence digestive problems?,semantic,test,semantic,transformer,2.1337000016501406
+canagliflozin quantitative eGFR assessment,exact,test,exact,rule_based,0.011000000085914508
+metformin quantitative MACE assessment,exact,test,exact,rule_based,0.005799998689326458
+In what ways might metformin influence heart health?,semantic,test,semantic,transformer,2.1505000004253816
+Reported MACE values for sitagliptin,exact,test,exact,rule_based,0.01179999890155159
+How are dapagliflozin and kidney function connected?,relationship,test,semantic,transformer,2.227500001026783
+sitagliptin quantitative MACE assessment,exact,test,exact,rule_based,0.014999999621068127
+Contrast the effects of tirzepatide and semaglutide,relationship,test,relationship,transformer,2.3872000001574634
+In what ways might semaglutide influence blood pressure?,semantic,test,semantic,transformer,2.184099999794853
+empagliflozin research landscape,general,test,general,transformer,2.115500001309556
+Retrieve publications on canagliflozin from 2021 onwards,temporal,test,temporal,rule_based,0.007100001312210225
+canagliflozin scientific literature overview,general,test,general,transformer,2.139500000339467
+Retrieve publications on canagliflozin from 2017 onwards,temporal,test,temporal,rule_based,0.006800000846851617
+Historical semaglutide evidence predating 2017,temporal,test,temporal,rule_based,0.00270000055024866
+Retrieve publications on metformin from 2018 onwards,temporal,test,temporal,rule_based,0.0024000000848900527
+How are tirzepatide and heart health connected?,relationship,test,semantic,transformer,2.2776000005251262
+Historical dapagliflozin evidence predating 2021,temporal,test,temporal,rule_based,0.010300000212737359
+How are semaglutide and digestive problems connected?,relationship,test,semantic,transformer,2.5299000008089934
+How are tirzepatide and blood pressure connected?,relationship,test,semantic,transformer,2.4936999998317333
+sitagliptin scientific literature overview,general,test,general,transformer,2.4348999995709164
+How are liraglutide and body weight connected?,relationship,test,semantic,transformer,2.3930000006657792
+Historical canagliflozin evidence predating 2021,temporal,test,temporal,rule_based,0.011800000720540993
+Retrieve publications on sitagliptin from 2023 onwards,temporal,test,temporal,rule_based,0.0030000010156072676
+Retrieve publications on canagliflozin from 2025 onwards,temporal,test,temporal,rule_based,0.002499999027349986
+canagliflozin research landscape,general,test,general,transformer,2.378699999098899
+Retrieve publications on semaglutide from 2026 onwards,temporal,test,temporal,rule_based,0.009700001101009548
+How are canagliflozin and body weight connected?,relationship,test,semantic,transformer,2.2386999989976175
+Tell me whether semaglutide helps with digestive problems,semantic,test,semantic,transformer,2.3153000001912005
+tirzepatide medical background,general,test,general,transformer,2.146500000890228
+Historical canagliflozin evidence predating 2016,temporal,test,temporal,rule_based,0.0068999997893115506
+How are tirzepatide and blood sugar connected?,relationship,test,semantic,transformer,2.137199999197037
+metformin research landscape,general,test,general,transformer,2.1437000013975194
+In what ways might sitagliptin influence digestive problems?,semantic,test,semantic,transformer,2.151900000171736
+Tell me whether sitagliptin helps with blood pressure,semantic,test,semantic,transformer,2.1128999997017672
+Reported MACE values for canagliflozin,exact,test,exact,rule_based,0.011800000720540993
+Retrieve publications on tirzepatide from 2018 onwards,temporal,test,temporal,rule_based,0.00270000055024866
+Tell me whether dapagliflozin helps with kidney function,semantic,test,semantic,transformer,2.1500999991985736
+Reported SGLT2 values for canagliflozin,exact,test,exact,rule_based,0.014500001270789653
+Tell me whether sitagliptin helps with body weight,semantic,test,semantic,transformer,2.259500000945991
+dapagliflozin scientific literature overview,general,test,general,transformer,2.1617999991576653
+metformin medical background,general,test,general,transformer,2.144899999620975
+Contrast the effects of empagliflozin and dapagliflozin,relationship,test,relationship,transformer,2.284600001075887
+tirzepatide research landscape,general,test,general,transformer,2.1312000008038012
+sitagliptin research landscape,general,test,general,transformer,2.1016000009694835
+In what ways might sitagliptin influence kidney function?,semantic,test,semantic,transformer,2.7652999997371808
+How are sitagliptin and heart health connected?,relationship,test,semantic,transformer,3.8734999998268904
+Contrast the effects of canagliflozin and tirzepatide,relationship,test,relationship,transformer,2.9787000003125286
+Reported UACR values for metformin,exact,test,exact,rule_based,0.012700000297627412
+dapagliflozin medical background,general,test,general,transformer,2.156000000468339
+Historical metformin evidence predating 2016,temporal,test,temporal,rule_based,0.008200000593205914

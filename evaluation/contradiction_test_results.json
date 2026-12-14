@@ -1,0 +1,880 @@
+{
+    "accuracy": 1.0,
+    "test_cases": 13,
+    "results": [
+        {
+            "claim_a": {
+                "statement": "Metformin reduced HbA1c.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Metformin lowered HbA1c.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [],
+            "nli_forward": {
+                "premise": "Metformin reduced HbA1c.",
+                "hypothesis": "Metformin lowered HbA1c.",
+                "label": "entailment",
+                "confidence": 0.9933557510375977,
+                "probabilities": {
+                    "contradiction": 0.001095174695365131,
+                    "entailment": 0.9933557510375977,
+                    "neutral": 0.005549109540879726
+                }
+            },
+            "nli_reverse": {
+                "premise": "Metformin lowered HbA1c.",
+                "hypothesis": "Metformin reduced HbA1c.",
+                "label": "entailment",
+                "confidence": 0.9928245544433594,
+                "probabilities": {
+                    "contradiction": 0.0010930687421932817,
+                    "entailment": 0.9928245544433594,
+                    "neutral": 0.006082393229007721
+                }
+            },
+            "label": "consistent",
+            "reason": "Both statements mutually entail each other according to the model.",
+            "contradiction_score": 0.0010930687421932817,
+            "entailment_score": 0.9928245544433594,
+            "expected_label": "consistent",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Semaglutide reduced body weight.",
+                "drugs": [
+                    "semaglutide"
+                ],
+                "outcomes": [
+                    "body weight"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Semaglutide increased body weight.",
+                "drugs": [
+                    "semaglutide"
+                ],
+                "outcomes": [
+                    "body weight"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "increase",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [],
+            "nli_forward": {
+                "premise": "Semaglutide reduced body weight.",
+                "hypothesis": "Semaglutide increased body weight.",
+                "label": "contradiction",
+                "confidence": 0.9978116154670715,
+                "probabilities": {
+                    "contradiction": 0.9978116154670715,
+                    "entailment": 0.0008997255354188383,
+                    "neutral": 0.001288742758333683
+                }
+            },
+            "nli_reverse": {
+                "premise": "Semaglutide increased body weight.",
+                "hypothesis": "Semaglutide reduced body weight.",
+                "label": "contradiction",
+                "confidence": 0.998358428478241,
+                "probabilities": {
+                    "contradiction": 0.998358428478241,
+                    "entailment": 0.0006675997865386307,
+                    "neutral": 0.000973961316049099
+                }
+            },
+            "label": "potential_contradiction",
+            "reason": "Both NLI directions indicate contradiction. No explicit context difference was detected, but full comparability remains unverified.",
+            "contradiction_score": 0.9978116154670715,
+            "entailment_score": 0.0006675997865386307,
+            "expected_label": "potential_contradiction",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Empagliflozin reduced albuminuria.",
+                "drugs": [
+                    "empagliflozin"
+                ],
+                "outcomes": [
+                    "albuminuria"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Empagliflozin reduced cardiovascular mortality.",
+                "drugs": [
+                    "empagliflozin"
+                ],
+                "outcomes": [
+                    "cardiovascular mortality"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [
+                {
+                    "field": "outcomes",
+                    "claim_a": [
+                        "albuminuria"
+                    ],
+                    "claim_b": [
+                        "cardiovascular mortality"
+                    ]
+                }
+            ],
+            "nli_forward": {
+                "premise": "Empagliflozin reduced albuminuria.",
+                "hypothesis": "Empagliflozin reduced cardiovascular mortality.",
+                "label": "entailment",
+                "confidence": 0.45209795236587524,
+                "probabilities": {
+                    "contradiction": 0.14058265089988708,
+                    "entailment": 0.45209795236587524,
+                    "neutral": 0.4073193669319153
+                }
+            },
+            "nli_reverse": {
+                "premise": "Empagliflozin reduced cardiovascular mortality.",
+                "hypothesis": "Empagliflozin reduced albuminuria.",
+                "label": "entailment",
+                "confidence": 0.8395788669586182,
+                "probabilities": {
+                    "contradiction": 0.0869213193655014,
+                    "entailment": 0.8395788669586182,
+                    "neutral": 0.07349975407123566
+                }
+            },
+            "label": "contextual_difference",
+            "reason": "The statements differ in one or more explicitly identified research conditions.",
+            "expected_label": "contextual_difference",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Metformin reduced HbA1c in older adults.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [
+                    "older_adults"
+                ],
+                "species": [
+                    "human"
+                ],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Metformin reduced HbA1c in children.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [
+                    "children"
+                ],
+                "species": [
+                    "human"
+                ],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [
+                {
+                    "field": "populations",
+                    "claim_a": [
+                        "older_adults"
+                    ],
+                    "claim_b": [
+                        "children"
+                    ]
+                }
+            ],
+            "nli_forward": {
+                "premise": "Metformin reduced HbA1c in older adults.",
+                "hypothesis": "Metformin reduced HbA1c in children.",
+                "label": "contradiction",
+                "confidence": 0.9878275394439697,
+                "probabilities": {
+                    "contradiction": 0.9878275394439697,
+                    "entailment": 0.0013040659250691533,
+                    "neutral": 0.01086839847266674
+                }
+            },
+            "nli_reverse": {
+                "premise": "Metformin reduced HbA1c in children.",
+                "hypothesis": "Metformin reduced HbA1c in older adults.",
+                "label": "contradiction",
+                "confidence": 0.9935762286186218,
+                "probabilities": {
+                    "contradiction": 0.9935762286186218,
+                    "entailment": 0.0005718802567571402,
+                    "neutral": 0.005851995199918747
+                }
+            },
+            "label": "contextual_difference",
+            "reason": "The statements differ in one or more explicitly identified research conditions.",
+            "expected_label": "contextual_difference",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Empagliflozin reduced eGFR during the first week.",
+                "drugs": [
+                    "empagliflozin"
+                ],
+                "outcomes": [
+                    "egfr"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [
+                    7
+                ],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Empagliflozin preserved kidney function over two years.",
+                "drugs": [
+                    "empagliflozin"
+                ],
+                "outcomes": [
+                    "kidney function"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [
+                    730
+                ],
+                "direction": "improvement",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [
+                {
+                    "field": "outcomes",
+                    "claim_a": [
+                        "egfr"
+                    ],
+                    "claim_b": [
+                        "kidney function"
+                    ]
+                },
+                {
+                    "field": "duration",
+                    "claim_a": 7,
+                    "claim_b": 730
+                }
+            ],
+            "nli_forward": {
+                "premise": "Empagliflozin reduced eGFR during the first week.",
+                "hypothesis": "Empagliflozin preserved kidney function over two years.",
+                "label": "contradiction",
+                "confidence": 0.7972180843353271,
+                "probabilities": {
+                    "contradiction": 0.7972180843353271,
+                    "entailment": 0.005578562151640654,
+                    "neutral": 0.19720333814620972
+                }
+            },
+            "nli_reverse": {
+                "premise": "Empagliflozin preserved kidney function over two years.",
+                "hypothesis": "Empagliflozin reduced eGFR during the first week.",
+                "label": "contradiction",
+                "confidence": 0.9290680289268494,
+                "probabilities": {
+                    "contradiction": 0.9290680289268494,
+                    "entailment": 0.0012516212882474065,
+                    "neutral": 0.0696803480386734
+                }
+            },
+            "label": "contextual_difference",
+            "reason": "The statements differ in one or more explicitly identified research conditions.",
+            "expected_label": "contextual_difference",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Semaglutide reduced body weight in mice.",
+                "drugs": [
+                    "semaglutide"
+                ],
+                "outcomes": [
+                    "body weight"
+                ],
+                "populations": [],
+                "species": [
+                    "animal"
+                ],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Semaglutide reduced body weight in humans.",
+                "drugs": [
+                    "semaglutide"
+                ],
+                "outcomes": [
+                    "body weight"
+                ],
+                "populations": [],
+                "species": [
+                    "human"
+                ],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [
+                {
+                    "field": "species",
+                    "claim_a": [
+                        "animal"
+                    ],
+                    "claim_b": [
+                        "human"
+                    ]
+                }
+            ],
+            "nli_forward": {
+                "premise": "Semaglutide reduced body weight in mice.",
+                "hypothesis": "Semaglutide reduced body weight in humans.",
+                "label": "contradiction",
+                "confidence": 0.9041521549224854,
+                "probabilities": {
+                    "contradiction": 0.9041521549224854,
+                    "entailment": 0.014748550951480865,
+                    "neutral": 0.08109932392835617
+                }
+            },
+            "nli_reverse": {
+                "premise": "Semaglutide reduced body weight in humans.",
+                "hypothesis": "Semaglutide reduced body weight in mice.",
+                "label": "contradiction",
+                "confidence": 0.9334697127342224,
+                "probabilities": {
+                    "contradiction": 0.9334697127342224,
+                    "entailment": 0.0013145114062353969,
+                    "neutral": 0.06521578878164291
+                }
+            },
+            "label": "contextual_difference",
+            "reason": "The statements differ in one or more explicitly identified research conditions.",
+            "expected_label": "contextual_difference",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Metformin reduced HbA1c after 12 weeks.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [
+                    84.0
+                ],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Metformin increased HbA1c after 52 weeks.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [
+                    364.0
+                ],
+                "direction": "increase",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [
+                {
+                    "field": "duration",
+                    "claim_a": 84.0,
+                    "claim_b": 364.0
+                }
+            ],
+            "nli_forward": {
+                "premise": "Metformin reduced HbA1c after 12 weeks.",
+                "hypothesis": "Metformin increased HbA1c after 52 weeks.",
+                "label": "contradiction",
+                "confidence": 0.9911041259765625,
+                "probabilities": {
+                    "contradiction": 0.9911041259765625,
+                    "entailment": 0.0009854204254224896,
+                    "neutral": 0.007910452783107758
+                }
+            },
+            "nli_reverse": {
+                "premise": "Metformin increased HbA1c after 52 weeks.",
+                "hypothesis": "Metformin reduced HbA1c after 12 weeks.",
+                "label": "contradiction",
+                "confidence": 0.9903544187545776,
+                "probabilities": {
+                    "contradiction": 0.9903544187545776,
+                    "entailment": 0.0015380574623122811,
+                    "neutral": 0.008107529021799564
+                }
+            },
+            "label": "contextual_difference",
+            "reason": "The statements differ in one or more explicitly identified research conditions.",
+            "expected_label": "contextual_difference",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Metformin monotherapy reduced HbA1c.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "monotherapy",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Metformin combination therapy reduced HbA1c.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "combination",
+                "uncertain": false
+            },
+            "context_differences": [
+                {
+                    "field": "treatment",
+                    "claim_a": "monotherapy",
+                    "claim_b": "combination"
+                }
+            ],
+            "nli_forward": {
+                "premise": "Metformin monotherapy reduced HbA1c.",
+                "hypothesis": "Metformin combination therapy reduced HbA1c.",
+                "label": "contradiction",
+                "confidence": 0.9657208919525146,
+                "probabilities": {
+                    "contradiction": 0.9657208919525146,
+                    "entailment": 0.012680131942033768,
+                    "neutral": 0.021599045023322105
+                }
+            },
+            "nli_reverse": {
+                "premise": "Metformin combination therapy reduced HbA1c.",
+                "hypothesis": "Metformin monotherapy reduced HbA1c.",
+                "label": "contradiction",
+                "confidence": 0.8226954340934753,
+                "probabilities": {
+                    "contradiction": 0.8226954340934753,
+                    "entailment": 0.15779829025268555,
+                    "neutral": 0.01950632967054844
+                }
+            },
+            "label": "contextual_difference",
+            "reason": "The statements differ in one or more explicitly identified research conditions.",
+            "expected_label": "contextual_difference",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Metformin did not reduce HbA1c.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "no_effect_reported",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Metformin reduced HbA1c.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [],
+            "nli_forward": {
+                "premise": "Metformin did not reduce HbA1c.",
+                "hypothesis": "Metformin reduced HbA1c.",
+                "label": "contradiction",
+                "confidence": 0.9816322326660156,
+                "probabilities": {
+                    "contradiction": 0.9816322326660156,
+                    "entailment": 0.007740440778434277,
+                    "neutral": 0.01062732469290495
+                }
+            },
+            "nli_reverse": {
+                "premise": "Metformin reduced HbA1c.",
+                "hypothesis": "Metformin did not reduce HbA1c.",
+                "label": "contradiction",
+                "confidence": 0.9977846741676331,
+                "probabilities": {
+                    "contradiction": 0.9977846741676331,
+                    "entailment": 0.0007877164171077311,
+                    "neutral": 0.0014276392757892609
+                }
+            },
+            "label": "potential_contradiction",
+            "reason": "Both NLI directions indicate contradiction. No explicit context difference was detected, but full comparability remains unverified.",
+            "contradiction_score": 0.9816322326660156,
+            "entailment_score": 0.0007877164171077311,
+            "expected_label": "potential_contradiction",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Semaglutide may reduce body weight.",
+                "drugs": [
+                    "semaglutide"
+                ],
+                "outcomes": [
+                    "body weight"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": true
+            },
+            "claim_b": {
+                "statement": "Semaglutide reduced body weight.",
+                "drugs": [
+                    "semaglutide"
+                ],
+                "outcomes": [
+                    "body weight"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [],
+            "nli_forward": {
+                "premise": "Semaglutide may reduce body weight.",
+                "hypothesis": "Semaglutide reduced body weight.",
+                "label": "entailment",
+                "confidence": 0.8987268805503845,
+                "probabilities": {
+                    "contradiction": 0.021837713196873665,
+                    "entailment": 0.8987268805503845,
+                    "neutral": 0.07943537086248398
+                }
+            },
+            "nli_reverse": {
+                "premise": "Semaglutide reduced body weight.",
+                "hypothesis": "Semaglutide may reduce body weight.",
+                "label": "neutral",
+                "confidence": 0.6020861864089966,
+                "probabilities": {
+                    "contradiction": 0.004095110576599836,
+                    "entailment": 0.39381876587867737,
+                    "neutral": 0.6020861864089966
+                }
+            },
+            "label": "insufficient_information",
+            "reason": "At least one statement contains explicit uncertainty.",
+            "contradiction_score": 0.004095110576599836,
+            "entailment_score": 0.39381876587867737,
+            "expected_label": "insufficient_information",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Metformin reduced HbA1c.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Empagliflozin reduced HbA1c.",
+                "drugs": [
+                    "empagliflozin"
+                ],
+                "outcomes": [
+                    "hba1c"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [
+                {
+                    "field": "drugs",
+                    "claim_a": [
+                        "metformin"
+                    ],
+                    "claim_b": [
+                        "empagliflozin"
+                    ]
+                }
+            ],
+            "nli_forward": {
+                "premise": "Metformin reduced HbA1c.",
+                "hypothesis": "Empagliflozin reduced HbA1c.",
+                "label": "contradiction",
+                "confidence": 0.97059565782547,
+                "probabilities": {
+                    "contradiction": 0.97059565782547,
+                    "entailment": 0.01459108479321003,
+                    "neutral": 0.014813265763223171
+                }
+            },
+            "nli_reverse": {
+                "premise": "Empagliflozin reduced HbA1c.",
+                "hypothesis": "Metformin reduced HbA1c.",
+                "label": "entailment",
+                "confidence": 0.5062289834022522,
+                "probabilities": {
+                    "contradiction": 0.470535010099411,
+                    "entailment": 0.5062289834022522,
+                    "neutral": 0.02323601022362709
+                }
+            },
+            "label": "contextual_difference",
+            "reason": "The statements differ in one or more explicitly identified research conditions.",
+            "expected_label": "contextual_difference",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Metformin increased fasting blood glucose.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "blood glucose"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "increase",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Metformin decreased fasting blood glucose.",
+                "drugs": [
+                    "metformin"
+                ],
+                "outcomes": [
+                    "blood glucose"
+                ],
+                "populations": [],
+                "species": [],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [],
+            "nli_forward": {
+                "premise": "Metformin increased fasting blood glucose.",
+                "hypothesis": "Metformin decreased fasting blood glucose.",
+                "label": "contradiction",
+                "confidence": 0.9984499216079712,
+                "probabilities": {
+                    "contradiction": 0.9984499216079712,
+                    "entailment": 0.00047895844909362495,
+                    "neutral": 0.001071109320037067
+                }
+            },
+            "nli_reverse": {
+                "premise": "Metformin decreased fasting blood glucose.",
+                "hypothesis": "Metformin increased fasting blood glucose.",
+                "label": "contradiction",
+                "confidence": 0.9980348944664001,
+                "probabilities": {
+                    "contradiction": 0.9980348944664001,
+                    "entailment": 0.000735071487724781,
+                    "neutral": 0.00123013521078974
+                }
+            },
+            "label": "potential_contradiction",
+            "reason": "Both NLI directions indicate contradiction. No explicit context difference was detected, but full comparability remains unverified.",
+            "contradiction_score": 0.9980348944664001,
+            "entailment_score": 0.00047895844909362495,
+            "expected_label": "potential_contradiction",
+            "correct": true
+        },
+        {
+            "claim_a": {
+                "statement": "Semaglutide reduced body weight in adults.",
+                "drugs": [
+                    "semaglutide"
+                ],
+                "outcomes": [
+                    "body weight"
+                ],
+                "populations": [
+                    "adults"
+                ],
+                "species": [
+                    "human"
+                ],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "claim_b": {
+                "statement": "Semaglutide reduced body weight in older adults.",
+                "drugs": [
+                    "semaglutide"
+                ],
+                "outcomes": [
+                    "body weight"
+                ],
+                "populations": [
+                    "older_adults"
+                ],
+                "species": [
+                    "human"
+                ],
+                "durations_days": [],
+                "direction": "decrease",
+                "treatment": "unknown",
+                "uncertain": false
+            },
+            "context_differences": [],
+            "nli_forward": {
+                "premise": "Semaglutide reduced body weight in adults.",
+                "hypothesis": "Semaglutide reduced body weight in older adults.",
+                "label": "neutral",
+                "confidence": 0.9802663922309875,
+                "probabilities": {
+                    "contradiction": 0.0007684529991820455,
+                    "entailment": 0.01896512508392334,
+                    "neutral": 0.9802663922309875
+                }
+            },
+            "nli_reverse": {
+                "premise": "Semaglutide reduced body weight in older adults.",
+                "hypothesis": "Semaglutide reduced body weight in adults.",
+                "label": "entailment",
+                "confidence": 0.9872390627861023,
+                "probabilities": {
+                    "contradiction": 0.0019798753783106804,
+                    "entailment": 0.9872390627861023,
+                    "neutral": 0.010780982673168182
+                }
+            },
+            "label": "insufficient_information",
+            "reason": "The available statements do not establish a sufficiently clear logical relationship.",
+            "contradiction_score": 0.0007684529991820455,
+            "entailment_score": 0.01896512508392334,
+            "expected_label": "insufficient_information",
+            "correct": true
+        }
+    ]
+}

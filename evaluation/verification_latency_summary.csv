@@ -1,0 +1,3 @@
+configuration,mean_upstream_ms,mean_verification_or_bypass_ms,mean_generation_ms,mean_downstream_ms,mean_estimated_pipeline_ms,p95_estimated_pipeline_ms,mean_finding_count,mean_additional_retrieval_operations
+with_verification,62.912389999983134,11.844417999818688,0.013149999867891893,11.858543999915128,74.77093399989826,164.81720000083442,1.34,1.04
+without_verification,62.912389999983134,0.01955599982466083,0.015374000067822635,0.03538400022080168,62.947774000203935,114.54384999869941,0.96,0.0

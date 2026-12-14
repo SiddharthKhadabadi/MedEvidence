@@ -1,0 +1,42 @@
+{
+    "base_model": "prajjwal1/bert-tiny",
+    "device": "cuda",
+    "parameter_count": 4386565,
+    "seed": 42,
+    "max_length": 128,
+    "epochs": 10,
+    "batch_size": 16,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "training_examples": 400,
+    "validation_examples": 100,
+    "training_seconds": 6.186418900000717,
+    "best_checkpoint": "C:\\Users\\spk08\\MedEvidence\\models\\intent_checkpoints\\checkpoint-250",
+    "best_validation_f1": 0.7171804062126643,
+    "training_metrics": {
+        "train_runtime": 6.0443,
+        "train_samples_per_second": 661.782,
+        "train_steps_per_second": 41.361,
+        "total_flos": 153554865408.0,
+        "train_loss": 1.2401143798828125,
+        "epoch": 10.0
+    },
+    "validation_metrics": {
+        "eval_loss": 1.0112744569778442,
+        "eval_accuracy": 0.75,
+        "eval_precision": 0.8327985739750445,
+        "eval_recall": 0.75,
+        "eval_f1": 0.7171804062126643,
+        "eval_runtime": 0.0616,
+        "eval_samples_per_second": 1623.591,
+        "eval_steps_per_second": 113.651,
+        "epoch": 10.0
+    },
+    "label2id": {
+        "exact": 0,
+        "semantic": 1,
+        "temporal": 2,
+        "relationship": 3,
+        "general": 4
+    }
+}

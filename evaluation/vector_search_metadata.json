@@ -1,0 +1,18 @@
+{
+    "corpus_size": 5021,
+    "embedding_dimension": 384,
+    "evaluation_queries": 50,
+    "top_k_values": [
+        5,
+        10,
+        20
+    ],
+    "repeats": 5,
+    "cpu_threads": 1,
+    "encoding_device": "cuda",
+    "query_encoding_seconds": 0.4820237999992969,
+    "faiss_version": "1.16.1",
+    "hnsw_m": 32,
+    "hnsw_ef_construction": 200,
+    "hnsw_ef_search": 64
+}

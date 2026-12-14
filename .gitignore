@@ -1,0 +1,50 @@
+﻿# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+token.json
+*.pem
+*.key
+
+# Model caches and training checkpoints
+.cache/
+huggingface/
+checkpoints/
+checkpoint-*/
+models/checkpoints/
+wandb/
+runs/
+
+# Backups and temporary files
+data/backup/
+data/uploads/
+*.bak
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,991 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="jdb70273" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style superscripted?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Diabetes</journal-id><journal-id journal-id-type="iso-abbrev">J Diabetes</journal-id><journal-id journal-id-type="pmc-domain-id">4201</journal-id><journal-id journal-id-type="pmc-domain">jdiabetes</journal-id><journal-id journal-id-type="nlm-id">101504326</journal-id><journal-id journal-id-type="publisher-id">JDB</journal-id><journal-title-group><journal-title>Journal of Diabetes</journal-title></journal-title-group><issn pub-type="ppub">1753-0393</issn><issn pub-type="epub">1753-0407</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13617391</article-id><article-id pub-id-type="pmcid-ver">PMC13617391.1</article-id><article-id pub-id-type="pmcaid">13617391</article-id><article-id pub-id-type="pmcaiid">13617391</article-id><article-id pub-id-type="pmid">42802896</article-id><article-id pub-id-type="doi">10.1111/1753-0407.70273</article-id><article-id pub-id-type="publisher-id">JDB70273</article-id><article-id pub-id-type="other">4606209</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Effectiveness and Safety of Fixed‐Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real‐World Study From China</article-title></title-group><contrib-group><contrib id="jdb70273-cr-0001" contrib-type="author"><name name-style="western"><surname>Ke</surname><given-names initials="W">Weijian</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5158-2245</contrib-id><xref rid="jdb70273-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jdb70273-cr-0002" contrib-type="author"><name name-style="western"><surname>Kong</surname><given-names initials="Y">Yinghong</given-names></name><xref rid="jdb70273-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jdb70273-cr-0003" contrib-type="author"><name name-style="western"><surname>Fu</surname><given-names initials="S">Songbo</given-names></name><xref rid="jdb70273-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jdb70273-cr-0004" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="L">Liyun</given-names></name><xref rid="jdb70273-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jdb70273-cr-0005" contrib-type="author"><name name-style="western"><surname>Pan</surname><given-names initials="Y">Ying</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9935-6194</contrib-id><xref rid="jdb70273-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="jdb70273-cr-0006" contrib-type="author"><name name-style="western"><surname>Zhong</surname><given-names initials="S">Shao</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9054-6554</contrib-id><xref rid="jdb70273-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="jdb70273-cr-0007" contrib-type="author"><name name-style="western"><surname>Jiang</surname><given-names initials="Y">Yanhua</given-names></name><xref rid="jdb70273-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="jdb70273-cr-0008" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="H">Hui</given-names></name><xref rid="jdb70273-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="jdb70273-cr-0009" contrib-type="author"><name name-style="western"><surname>Jiao</surname><given-names initials="X">Xuehua</given-names></name><xref rid="jdb70273-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref><xref rid="jdb70273-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="jdb70273-cr-0010" contrib-type="author"><name name-style="western"><surname>Sha</surname><given-names initials="F">Fuxing</given-names></name><xref rid="jdb70273-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref></contrib><contrib id="jdb70273-cr-0011" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="L">Liwu</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-3489-4169</contrib-id><xref rid="jdb70273-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref></contrib><contrib id="jdb70273-cr-0012" contrib-type="author"><name name-style="western"><surname>Shao</surname><given-names initials="W">Wei</given-names></name><xref rid="jdb70273-aff-0012" ref-type="aff">
+<sup>12</sup>
+</xref></contrib><contrib id="jdb70273-cr-0013" contrib-type="author"><name name-style="western"><surname>Lan</surname><given-names initials="F">Fenghua</given-names></name><xref rid="jdb70273-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="jdb70273-cr-0014" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="X">Xiaoli</given-names></name><xref rid="jdb70273-aff-0014" ref-type="aff">
+<sup>14</sup>
+</xref></contrib><contrib id="jdb70273-cr-0015" contrib-type="author"><name name-style="western"><surname>Yan</surname><given-names initials="B">Bo</given-names></name><xref rid="jdb70273-aff-0015" ref-type="aff">
+<sup>15</sup>
+</xref></contrib><contrib id="jdb70273-cr-0016" contrib-type="author"><name name-style="western"><surname>Zhou</surname><given-names initials="G">Guangju</given-names></name><xref rid="jdb70273-aff-0016" ref-type="aff">
+<sup>16</sup>
+</xref></contrib><contrib id="jdb70273-cr-0017" contrib-type="author"><name name-style="western"><surname>Shi</surname><given-names initials="P">Ping</given-names></name><xref rid="jdb70273-aff-0017" ref-type="aff">
+<sup>17</sup>
+</xref></contrib><contrib id="jdb70273-cr-0018" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="F">Fen</given-names></name><xref rid="jdb70273-aff-0018" ref-type="aff">
+<sup>18</sup>
+</xref></contrib><contrib id="jdb70273-cr-0019" contrib-type="author"><name name-style="western"><surname>He</surname><given-names initials="H">Huike</given-names></name><xref rid="jdb70273-aff-0019" ref-type="aff">
+<sup>19</sup>
+</xref></contrib><contrib id="jdb70273-cr-0020" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="H">Hong</given-names></name><xref rid="jdb70273-aff-0020" ref-type="aff">
+<sup>20</sup>
+</xref></contrib><contrib id="jdb70273-cr-0021" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="G">Guangwu</given-names></name><xref rid="jdb70273-aff-0021" ref-type="aff">
+<sup>21</sup>
+</xref></contrib><contrib id="jdb70273-cr-0022" contrib-type="author"><name name-style="western"><surname>Duan</surname><given-names initials="H">Hongyu</given-names></name><xref rid="jdb70273-aff-0022" ref-type="aff">
+<sup>22</sup>
+</xref></contrib><contrib id="jdb70273-cr-0023" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="F">Fang</given-names></name><xref rid="jdb70273-aff-0023" ref-type="aff">
+<sup>23</sup>
+</xref></contrib><contrib id="jdb70273-cr-0024" contrib-type="author"><name name-style="western"><surname>Gong</surname><given-names initials="W">Weikun</given-names></name><xref rid="jdb70273-aff-0024" ref-type="aff">
+<sup>24</sup>
+</xref></contrib><contrib id="jdb70273-cr-0025" contrib-type="author"><name name-style="western"><surname>Bai</surname><given-names initials="Y">Yuxiao</given-names></name><xref rid="jdb70273-aff-0025" ref-type="aff">
+<sup>25</sup>
+</xref></contrib><contrib id="jdb70273-cr-0026" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="B">Bin</given-names></name><xref rid="jdb70273-aff-0026" ref-type="aff">
+<sup>26</sup>
+</xref></contrib><contrib id="jdb70273-cr-0027" contrib-type="author"><name name-style="western"><surname>Mou</surname><given-names initials="X">Xin</given-names></name><xref rid="jdb70273-aff-0027" ref-type="aff">
+<sup>27</sup>
+</xref></contrib><contrib id="jdb70273-cr-0028" contrib-type="author"><name name-style="western"><surname>He</surname><given-names initials="L">Liying</given-names></name><xref rid="jdb70273-aff-0028" ref-type="aff">
+<sup>28</sup>
+</xref></contrib><contrib id="jdb70273-cr-0029" contrib-type="author"><name name-style="western"><surname>Ma</surname><given-names initials="W">Wukun</given-names></name><xref rid="jdb70273-aff-0029" ref-type="aff">
+<sup>29</sup>
+</xref></contrib><contrib id="jdb70273-cr-0030" contrib-type="author"><name name-style="western"><surname>Song</surname><given-names initials="J">Junhua</given-names></name><xref rid="jdb70273-aff-0030" ref-type="aff">
+<sup>30</sup>
+</xref></contrib><contrib id="jdb70273-cr-0031" contrib-type="author"><name name-style="western"><surname>Zheng</surname><given-names initials="J">Juan</given-names></name><xref rid="jdb70273-aff-0031" ref-type="aff">
+<sup>31</sup>
+</xref></contrib><contrib id="jdb70273-cr-0032" contrib-type="author"><name name-style="western"><surname>Bai</surname><given-names initials="X">Xiaosu</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7450-7934</contrib-id><xref rid="jdb70273-aff-0032" ref-type="aff">
+<sup>32</sup>
+</xref></contrib><contrib id="jdb70273-cr-0033" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="X">Xiaosi</given-names></name><xref rid="jdb70273-aff-0033" ref-type="aff">
+<sup>33</sup>
+</xref></contrib><contrib id="jdb70273-cr-0034" contrib-type="author"><name name-style="western"><surname>Yan</surname><given-names initials="X">Xin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-9482-6980</contrib-id><xref rid="jdb70273-aff-0034" ref-type="aff">
+<sup>34</sup>
+</xref></contrib><contrib id="jdb70273-cr-0035" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="Y">Yanqiu</given-names></name><xref rid="jdb70273-aff-0035" ref-type="aff">
+<sup>35</sup>
+</xref></contrib><contrib id="jdb70273-cr-0036" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="Z">Zhenhua</given-names></name><xref rid="jdb70273-aff-0036" ref-type="aff">
+<sup>36</sup>
+</xref></contrib><contrib id="jdb70273-cr-0037" contrib-type="author"><name name-style="western"><surname>Yuan</surname><given-names initials="J">Juan</given-names></name><xref rid="jdb70273-aff-0037" ref-type="aff">
+<sup>37</sup>
+</xref></contrib><contrib id="jdb70273-cr-0038" contrib-type="author"><name name-style="western"><surname>Lu</surname><given-names initials="W">Wei</given-names></name><xref rid="jdb70273-aff-0037" ref-type="aff">
+<sup>37</sup>
+</xref></contrib><contrib id="jdb70273-cr-0039" contrib-type="author"><name name-style="western"><surname>Liang</surname><given-names initials="Y">Yuan</given-names></name><xref rid="jdb70273-aff-0037" ref-type="aff">
+<sup>37</sup>
+</xref></contrib><contrib id="jdb70273-cr-0040" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="Y">Yufan</given-names></name><xref rid="jdb70273-aff-0038" ref-type="aff">
+<sup>38</sup>
+</xref></contrib><contrib id="jdb70273-cr-0041" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="F">Fenjuan</given-names></name><xref rid="jdb70273-aff-0039" ref-type="aff">
+<sup>39</sup>
+</xref></contrib><contrib id="jdb70273-cr-0042" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="X">Xuefeng</given-names></name><xref rid="jdb70273-aff-0040" ref-type="aff">
+<sup>40</sup>
+</xref></contrib><contrib id="jdb70273-cr-0043" contrib-type="author"><name name-style="western"><surname>Lin</surname><given-names initials="X">Xuan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7272-7271</contrib-id><xref rid="jdb70273-aff-0041" ref-type="aff">
+<sup>41</sup>
+</xref></contrib><contrib id="jdb70273-cr-0044" contrib-type="author"><name name-style="western"><surname>Zhu</surname><given-names initials="H">Hongbin</given-names></name><xref rid="jdb70273-aff-0042" ref-type="aff">
+<sup>42</sup>
+</xref></contrib><contrib id="jdb70273-cr-0045" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="L">Lingling</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2731-4758</contrib-id><xref rid="jdb70273-aff-0043" ref-type="aff">
+<sup>43</sup>
+</xref></contrib><contrib id="jdb70273-cr-0046" contrib-type="author"><name name-style="western"><surname>Lou</surname><given-names initials="X">Xiaojia</given-names></name><xref rid="jdb70273-aff-0044" ref-type="aff">
+<sup>44</sup>
+</xref></contrib><contrib id="jdb70273-cr-0047" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="L">Lingxiao</given-names></name><xref rid="jdb70273-aff-0045" ref-type="aff">
+<sup>45</sup>
+</xref></contrib><contrib id="jdb70273-cr-0048" contrib-type="author"><name name-style="western"><surname>Cui</surname><given-names initials="L">Lijuan</given-names></name><xref rid="jdb70273-aff-0046" ref-type="aff">
+<sup>46</sup>
+</xref></contrib><contrib id="jdb70273-cr-0049" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="L">Lijun</given-names></name><xref rid="jdb70273-aff-0047" ref-type="aff">
+<sup>47</sup>
+</xref></contrib><contrib id="jdb70273-cr-0050" contrib-type="author"><name name-style="western"><surname>Qian</surname><given-names initials="H">Hua</given-names></name><xref rid="jdb70273-aff-0048" ref-type="aff">
+<sup>48</sup>
+</xref></contrib><contrib id="jdb70273-cr-0051" contrib-type="author"><name name-style="western"><surname>Shi</surname><given-names initials="Y">Yuwen</given-names></name><xref rid="jdb70273-aff-0048" ref-type="aff">
+<sup>48</sup>
+</xref></contrib><contrib id="jdb70273-cr-0052" contrib-type="author" corresp="yes"><name name-style="western"><surname>Li</surname><given-names initials="Y">Yanbing</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3782-9210</contrib-id><xref rid="jdb70273-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>liyb@mail.sysu.edu.cn</email></address></contrib></contrib-group><aff id="jdb70273-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The First Affiliated Hospital, Sun Yat‐sen University</institution>
+<city>Guangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Changshu No.2 People's Hospital, Affiliated Changshu Hospital of Nantong University</institution>
+<city>Changshu</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The First Hospital of Lanzhou University</institution>
+<city>Lanzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Yixing People's Hospital</institution>
+<city>Yixing</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Affiliated Kunshan Hospital of Jiangsu University (The First People‘s Hospital of Kunshan)</institution>
+<city>Suzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Iron Coal General Hospital of Liaoning Health Industry Group</institution>
+<city>Tieling</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The Second Hospital &amp; Clinical Medical School, Lanzhou University</institution>
+<city>Lanzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Suzhou Ninth People's Hospital (Suzhou Ninth Hospital Affiliated to Soochow University)</institution>
+<city>Suzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Suzhou Bay Clinical College, Xuzhou Medical University</institution>
+<city>Xuzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Dengzhou People's Hospital</institution>
+<city>Dengzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0011">
+<label>
+<sup>11</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The First Affiliated Hospital of Anhui University of Science and Technology (Huainan First People's Hospital)</institution>
+<city>Huainan</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0012">
+<label>
+<sup>12</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The First People's Hospital of Jiande</institution>
+<city>Jiande</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0013">
+<label>
+<sup>13</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Hangzhou Lin'an District First People's Hospital</institution>
+<city>Hangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0014">
+<label>
+<sup>14</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Zhangjiagang Hospital Affiliated to Soochow University (Zhangjiagang First People's Hospital)</institution>
+<city>Zhangjiagang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0015">
+<label>
+<sup>15</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Mingguang People's Hospital</institution>
+<city>Mingguang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0016">
+<label>
+<sup>16</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Affiliated Hospital of North Sichuan Medical College</institution>
+<city>Nanchong</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0017">
+<label>
+<sup>17</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Dingzhou People's Hospital</institution>
+<city>Dingzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0018">
+<label>
+<sup>18</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Liuyang People's Hospital</institution>
+<city>Liuyang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0019">
+<label>
+<sup>19</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Yiyang County People's Hospital</institution>
+<city>Yiyang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0020">
+<label>
+<sup>20</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Zhangjiagang Hospital of Traditional Chinese Medicine</institution>
+<city>Zhangjiagang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0021">
+<label>
+<sup>21</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Ningbo Medical Center Lihuili Hospital</institution>
+<city>Ningbo</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0022">
+<label>
+<sup>22</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Affiliated Hospital of Shaanxi University of Chinese Medicine</institution>
+<city>Xianyang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0023">
+<label>
+<sup>23</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Wuhan Sixth Hospital (Affiliated Hospital of Jianghan University)</institution>
+<city>Wuhan</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0024">
+<label>
+<sup>24</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology and Metabolism</named-content>
+<institution>The Affiliated People's Hospital of Ningbo University</institution>
+<city>Ningbo</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0025">
+<label>
+<sup>25</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Kaifeng People's Hospital</institution>
+<city>Kaifeng</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0026">
+<label>
+<sup>26</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Beilun District People's Hospital of Ningbo</institution>
+<city>Ningbo</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0027">
+<label>
+<sup>27</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Hangzhou Red Cross Hospital (Zhejiang Hospital of Integrated Traditional Chinese and Western Medicine)</institution>
+<city>Hangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0028">
+<label>
+<sup>28</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Yiwu Central Hospital</institution>
+<city>Yiwu</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0029">
+<label>
+<sup>29</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The People's Hospital of Ruyang County</institution>
+<city>Ruyang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0030">
+<label>
+<sup>30</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The Fourth Hospital of Changsha (Changsha Hospital of Integrated Traditional Chinese and Western Medicine)</institution>
+<city>Changsha</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0031">
+<label>
+<sup>31</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The First People's Hospital of Jiashan (Jiashan Hospital Affiliated to Jiaxing University)</institution>
+<city>Jiaxing</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0032">
+<label>
+<sup>32</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>People's Hospital of Longhua</institution>
+<city>Shenzhen</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0033">
+<label>
+<sup>33</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The Second Hospital of Shijiazhuang</institution>
+<city>Shijiazhuang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0034">
+<label>
+<sup>34</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Wuming Hospital Affiliated to Guangxi Medical University</institution>
+<city>Nanning</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0035">
+<label>
+<sup>35</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The Second Affiliated Hospital of Bengbu Medical University</institution>
+<city>Bengbu</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0036">
+<label>
+<sup>36</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Huantai County People's Hospital of Zibo</institution>
+<city>Zibo</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0037">
+<label>
+<sup>37</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology, Department of Endocrinology</named-content>
+<institution>The First People's Hospital of Guiyang</institution>
+<city>Guiyang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0038">
+<label>
+<sup>38</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine</institution>
+<city>Shanghai</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0039">
+<label>
+<sup>39</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The First People's Hospital of Tongxiang</institution>
+<city>Tongxiang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0040">
+<label>
+<sup>40</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>The Second Affiliated Hospital of Henan University of Science and Technology</institution>
+<city>Luoyang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0041">
+<label>
+<sup>41</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>CR &amp; WISCO General Hospital</institution>
+<city>Wuhan</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0042">
+<label>
+<sup>42</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Dongtai People‘s Hospital</institution>
+<city>Dongtai</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0043">
+<label>
+<sup>43</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Shenzhen Hospital of Southern Medical University</institution>
+<city>Shenzhen</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0044">
+<label>
+<sup>44</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Dongyang People's Hospital</institution>
+<city>Dongyang</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0045">
+<label>
+<sup>45</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Shaoxing Central Hospital</institution>
+<city>Shaoxing</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0046">
+<label>
+<sup>46</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Benxi Steel General Hospital of Liaoning Health Industry Group</institution>
+<city>Benxi</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0047">
+<label>
+<sup>47</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>First People's Hospital of Taizhou City</institution>
+<city>Taizhou</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70273-aff-0048">
+<label>
+<sup>48</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Taizhou Second People‘s Hospital</institution>
+<city>Taizhou</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Yanbing Li (<email>liyb@mail.sysu.edu.cn</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>28</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>10</month><year>2026</year></pub-date><volume>18</volume><issue seq="50">10</issue><issue-id pub-id-type="pmc-issue-id">522358</issue-id><issue-id pub-id-type="doi">10.1111/jdb.v18.10</issue-id><elocation-id>e70273</elocation-id><history>
+<date date-type="rev-recd"><day>23</day><month>6</month><year>2026</year></date>
+<date date-type="received"><day>23</day><month>6</month><year>2026</year></date>
+<date date-type="accepted"><day>25</day><month>8</month><year>2026</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>28</day><month>09</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>29</day><month>09</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-18 17:07:07.380"><day>18</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Journal of Diabetes</italic> published by Ruijin Hospital, Shanghai JiaoTong University School of Medicine and John Wiley &amp; Sons Australia, Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JDB-18-e70273.pdf"><?pdf-name JDB-18-e70273.pdf?><?pdf-size 1021479?><?pdf-md5 f6f8d82096a6614b68f486745bc5d0b6?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:f4f7/13617391/f6f8d82096a6/JDB-18-e70273.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JDB-18-e70273.pdf"/><abstract><title>ABSTRACT</title><sec id="jdb70273-sec-0001"><title>Background</title><p>This study assessed the real‐world effectiveness and safety of a fixed‐dose combination (FDC) of metformin and empagliflozin in Chinese patients with type 2 diabetes mellitus (T2DM).</p></sec><sec id="jdb70273-sec-0002"><title>Methods</title><p>This prospective, multicenter, real‐world study enrolled consecutive patients with T2DM treated with the FDC of metformin and empagliflozin between August 2023 and August 2025 across 50 clinical centers in China. The primary endpoint was the 6‐month glycemic clinical control rate (HbA1c &lt; 7.0%). The safety outcome included adverse events (AEs), major adverse cardiovascular events (MACEs), and major adverse kidney events (MAKEs).</p></sec><sec id="jdb70273-sec-0003"><title>Results</title><p>A total of 2602 adults with T2DM were enrolled. The full‐analysis sets included 1719 patients, respectively. Median age was 54 years, median body mass index (BMI) was 25.7 kg/m<sup>2</sup>, median HbA1c was 8.3%, and median diabetes duration was 3 years; 34% of patients were female. At 6 months, the proportion of patients achieving HbA1c &lt; 7.0% increased from 20.2% to 58.9%, with median HbA1c falling by about 1.1%–1.2%. Treatment also lowered fasting plasma glucose, body weight, and waist and hip circumference, and modestly reduced blood pressure, improving blood pressure control and shifting the BMI distribution toward normal weight. Subgroup analyses showed higher HbA1c target attainment in younger patients, those with lower baseline HbA1c, and those with higher BMI. Most patients remained on metformin/empagliflozin. AEs, MACEs, MAKEs, ketoacidosis, and genitourinary infections were infrequent.</p></sec><sec id="jdb70273-sec-0004"><title>Conclusion</title><p>In this large‐scale, real‐world study in a Chinese population, the empagliflozin and metformin FDC improved long‐term HbA1c control and was well tolerated.</p></sec></abstract><abstract abstract-type="highlights" id="jdb70273-abs-5002"><title>Highlights</title><p>In this large‐scale real‐world Chinese cohort, the empagliflozin and metformin FDC significantly improved glycemic control, raising the proportion of patients achieving HbA1c &lt; 7.0% from 20.2% to 58.9% at 6 months. The therapy also reduced body weight and blood pressure. Adverse events, including ketoacidosis and genitourinary infections, were infrequent, demonstrating favorable tolerability.</p></abstract><abstract abstract-type="graphical"><p>This large‐scale real‐world Chinese study demonstrates glycemic clinical control rates (HbA1c &gt; 7%) at baseline and 6 months across key subgroups, including age, baseline HbA1c, body mass index, and treatment regimen. In this prospective real‐world study of fixed‐dose combination metformin and empagliflozin in Chinese patients with type 2 diabetes, glycemic control improved significantly across all subgroups at 6 months (all <italic toggle="yes">p</italic> &lt; 0.0001), demonstrating consistent clinical effectiveness regardless of patient characteristics.<boxed-text position="anchor" content-type="graphic" id="jdb70273-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JDB-18-e70273-g005.webp"><?image-name JDB-18-e70273-g005.webp?><?image-size 8394?><?image-md5 0d109dc9db5a446d63c4a9758835193d?><?image-image-server-status NEVER_LOAD?><?image-original-height 294?><?image-original-width 394?><?image-scaled-height 294?><?image-scaled-width 394?><?image-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/0d109dc9db5a/JDB-18-e70273-g005.webp?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jdb70273-kwd-0001">China</kwd><kwd id="jdb70273-kwd-0002">empagliflozin</kwd><kwd id="jdb70273-kwd-0003">fixed‐dose combination</kwd><kwd id="jdb70273-kwd-0004">metformin</kwd><kwd id="jdb70273-kwd-0005">real‐world evidence</kwd><kwd id="jdb70273-kwd-0006">type 2 diabetes mellitus</kwd></kwd-group><counts><fig-count count="5"/><table-count count="3"/><page-count count="11"/><word-count count="6900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>October 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:28.09.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="jdb70273-body-0001"><sec id="jdb70273-sec-0005"><label>1</label><title>Introduction</title><p>The global diabetes epidemic represents a major challenge to public health systems worldwide [<xref rid="jdb70273-bib-0001" ref-type="bibr">1</xref>]. Despite the ongoing introduction of new glucose‐lowering agents over the past few years, multiple unmet clinical needs persist in the management of type 2 diabetes mellitus (T2DM) in China [<xref rid="jdb70273-bib-0002" ref-type="bibr">2</xref>]. Although traditional antidiabetic drugs (such as metformin, sulfonylureas, and insulin) are effective in reducing blood glucose, their ability to prevent cardiovascular and renal complications remains limited [<xref rid="jdb70273-bib-0003" ref-type="bibr">3</xref>]. Consequently, the most recent national guidelines strongly recommend that T2DM patients with established atherosclerotic cardiovascular disease (ASCVD) or at high cardiovascular risk should receive glucagon‐like peptide‐1 receptor agonists (GLP‐1 RAs) or sodium‐glucose cotransporter‐2 (SGLT2) inhibitors with proven cardiovascular benefits, in combination with metformin when no contraindications exist, regardless of whether glycated hemoglobin (HbA1c) targets have been achieved [<xref rid="jdb70273-bib-0004" ref-type="bibr">4</xref>, <xref rid="jdb70273-bib-0005" ref-type="bibr">5</xref>]. However, multidrug regimens can reduce adherence, leading to suboptimal glycemic control [<xref rid="jdb70273-bib-0006" ref-type="bibr">6</xref>, <xref rid="jdb70273-bib-0007" ref-type="bibr">7</xref>]. Meanwhile, the rising prevalence of comorbidities, such as overweight, obesity, and metabolic‐associated fatty liver disease (MAFLD), among patients with T2DM [<xref rid="jdb70273-bib-0008" ref-type="bibr">8</xref>, <xref rid="jdb70273-bib-0009" ref-type="bibr">9</xref>, <xref rid="jdb70273-bib-0010" ref-type="bibr">10</xref>] underscores an urgent clinical need for therapies that integrate glucose‐lowering effects with broader metabolic benefits. In this regard, fixed‐dose combination (FDC) therapies, single‐pill formulations combining traditional glucose‐lowering agents with novel drugs such as SGLT2 inhibitors or dipeptidyl peptidase‐4 (DPP‐4) inhibitors, have emerged as a promising strategy to enhance treatment adherence, therapeutic effectiveness, and the management of comorbid metabolic conditions [<xref rid="jdb70273-bib-0011" ref-type="bibr">11</xref>, <xref rid="jdb70273-bib-0012" ref-type="bibr">12</xref>, <xref rid="jdb70273-bib-0013" ref-type="bibr">13</xref>, <xref rid="jdb70273-bib-0014" ref-type="bibr">14</xref>].</p><p>Metformin Hydrochloride and Empagliflozin Tablets is an FDC formulation of empagliflozin and metformin, two agents with complementary mechanisms of action. Metformin, a well‐established insulin sensitizer, lowers blood glucose primarily by suppressing hepatic glucose production, inhibiting intestinal glucose absorption, and enhancing peripheral glucose uptake and utilization [<xref rid="jdb70273-bib-0015" ref-type="bibr">15</xref>]. Empagliflozin, a highly selective SGLT2 inhibitor, exerts its glucose‐lowering effect by blocking SGLT2 activity in the renal proximal tubules, thereby reducing glucose reabsorption and increasing urinary glucose excretion [<xref rid="jdb70273-bib-0016" ref-type="bibr">16</xref>, <xref rid="jdb70273-bib-0017" ref-type="bibr">17</xref>]. In addition to its glycemic benefits, empagliflozin has demonstrated substantial cardio‐renal protective effects in patients with T2DM. The EMPA‐REG OUTCOME trial revealed that empagliflozin significantly reduces cardiovascular mortality, hospitalization for heart failure, and progression to end‐stage kidney disease among patients with established cardiovascular disease [<xref rid="jdb70273-bib-0018" ref-type="bibr">18</xref>]. Similarly, the EMPA‐KIDNEY trial showed a 28% reduction in the composite endpoint of kidney disease progression or cardiovascular death in patients with chronic kidney disease [<xref rid="jdb70273-bib-0019" ref-type="bibr">19</xref>]. Combining these two agents yields dual glucose‐lowering efficacy [<xref rid="jdb70273-bib-0020" ref-type="bibr">20</xref>] while maintaining the proven cardio‐renal benefits of empagliflozin [<xref rid="jdb70273-bib-0021" ref-type="bibr">21</xref>] and meaningful metabolic improvements. Findings from the IMAGIN Pilot Study demonstrated that empagliflozin plus metformin improved hepatic steatosis, liver enzyme profiles, and body weight in patients with T2DM and non‐alcoholic fatty liver disease (NAFLD), outperforming metformin monotherapy across these metabolic outcomes [<xref rid="jdb70273-bib-0022" ref-type="bibr">22</xref>]. Collectively, current evidence strongly supports the empagliflozin–metformin combination, particularly in fixed‐dose form, as a preferred first‐line or early therapeutic option for T2DM management [<xref rid="jdb70273-bib-0023" ref-type="bibr">23</xref>].</p><p>Although Metformin Hydrochloride and Empagliflozin Tablets was approved in China, large‐scale real‐world evidence on its effectiveness and safety among the Chinese population remains limited. Therefore, this study is designed to assess the real‐world effectiveness and safety of this FDC therapy for patients with T2DM in China using a prospective, multicenter, real‐world study design. Moreover, it aims to explore variations in treatment response across patient subgroups with differing baseline characteristics, thereby generating high‐quality real‐world evidence to support clinical guideline development and inform healthcare decision‐making.</p></sec><sec sec-type="methods" id="jdb70273-sec-0006"><label>2</label><title>Methods</title><sec id="jdb70273-sec-0007"><label>2.1</label><title>Study Design and Patients</title><p>This prospective, multicenter, real‐world study enrolled consecutive patients with T2DM who received treatment with the FDC tablet of metformin and empagliflozin between August 2023 and August 2025 across 50 clinical centers in China. The study was conducted in accordance with the Declaration of Helsinki and the International Council for Harmonisation (ICH) Good Clinical Practice guidelines. The study protocol was approved by the Clinical Research and Laboratory Animal Ethics Committee of The First Affiliated Hospital, Sun Yat‐sen University (approval No. 414). Written informed consent was obtained from all participants prior to enrollment. The study was prospectively registered at the Chinese Clinical Trial Register (registration No. ChiCTR2300074612).</p><p>Inclusion criteria were as follows: (1) age ≥ 18 years, irrespective of gender; (2) clinically confirmed diagnosis of T2DM based on the Guidelines for the Prevention and Treatment of T2DM in China (2024 Edition) [<xref rid="jdb70273-bib-0024" ref-type="bibr">24</xref>]; (3) first‐time prescription of the metformin and empagliflozin FDC tablet (500:5 mg, Enshuangping, Hangzhou Zhongmei Huadong Pharmaceutical Co. Ltd., China); (4) availability of a HbA1c result obtained within 2 weeks prior to enrollment; (5) voluntary participation with written informed consent. The exclusion criteria included (1) moderate to severe renal impairment (estimated glomerular filtration rate [eGFR] &lt; 45 mL/min/1.73 m<sup>2</sup>), end‐stage renal disease, or dialysis; (2) acute or chronic metabolic acidosis, including diabetic ketoacidosis; (3) known history of severe hypersensitivity to empagliflozin, metformin, or any excipient of the investigational product; (4) participation in another clinical trial within the past month; or (5) any condition deemed by the investigator to make the patient unsuitable for study participation.</p></sec><sec id="jdb70273-sec-0008"><label>2.2</label><title>Treatment and Follow‐Up</title><p>This study prospectively collected and analyzed case data from eligible patients following screening. The screening period occurred within 14 days prior to the prescription of the metformin and empagliflozin FDC tablet. Baseline data included demographic characteristics, current and past medical history, blood pressure, height, weight, waist and hip circumference, HbA1c, fasting plasma glucose (FPG), 2‐h postprandial plasma glucose (2 h‐PPG), fasting insulin, low‐density lipoprotein cholesterol (LDL‐C), other relevant laboratory parameters, the metformin and empagliflozin FDC tablet regimen, and concomitant medications.</p><p>The treatment period extended from the date of initial prescription to the end of continuous clinical observation (minimum duration: 6 months). Follow‐up assessments were scheduled at 3 months (±28 days) and 6 months (±28 days). At each visit, data were collected on blood pressure, body measurements (height, weight, waist, and hip circumference), laboratory indicators (HbA1c, FPG, 2 h‐PPG, fasting insulin, LDL‐C, and other tests), the metformin and empagliflozin FDC tablet regimen and treatment adherence (evaluated by tracking treatment continuation, adjustments, or interruptions at each scheduled visit), concomitant medication use, and adverse events (AEs).</p></sec><sec id="jdb70273-sec-0009"><label>2.3</label><title>Endpoints</title><p>The primary endpoint was the 6‐month glycemic clinical control rate, defined as the proportion of patients achieving HbA1c &lt; 7.0% [<xref rid="jdb70273-bib-0004" ref-type="bibr">4</xref>, <xref rid="jdb70273-bib-0005" ref-type="bibr">5</xref>, <xref rid="jdb70273-bib-0025" ref-type="bibr">25</xref>]. Secondary endpoints included: (1) change in HbA1c from baseline at 3 and 6 months; (2) glycemic clinical control rate at 3 months; (3) change in FPG from baseline at 3 and 6 months; (4) changes from baseline in body weight, body mass index (BMI), waist circumference, and hip circumference at 3 and 6 months; and (5) changes in blood pressure (BP) from baseline and BP control rate (BP &lt; 130/80 mmHg) at 3 and 6 months.</p><p>In addition, other laboratory parameters were assessed, including 2h‐PPG, fasting insulin, homeostasis model assessment of insulin resistance (HOMA‐IR), homeostasis model assessment of β‐cell function (HOMA‐β), and changes from baseline in C‐peptide, aspartate aminotransferase (AST), alanine aminotransferase (ALT), and other indices, along with patterns of antidiabetic medication use.</p><p>The safety endpoints comprised the incidence of AEs and serious AEs (SAEs), as well as the incidence of major adverse cardiovascular events (MACEs) and major adverse kidney events (MAKEs). MACE was defined as a composite of cardiovascular death, non‐fatal myocardial infarction, or non‐fatal stroke, consistent with commonly used three‐point MACE definitions in cardiovascular outcome studies [<xref rid="jdb70273-bib-0026" ref-type="bibr">26</xref>]. MAKE was defined as a composite outcome of at least a 40% decline in estimated glomerular filtration rate (eGFR) or doubling of serum creatinine, end‐stage kidney disease, initiation of renal replacement therapy, or death due to renal causes [<xref rid="jdb70273-bib-0027" ref-type="bibr">27</xref>].</p></sec><sec id="jdb70273-sec-0010"><label>2.4</label><title>Statistical Analysis</title><p>The full analysis set (FAS) was defined as the analysis population approximating the intention‐to‐treat (ITT) principle, including all patients who received at least one dose of the study drug and had at least one post‐baseline effectiveness assessment. The per‐protocol set (PPS) comprised patients who completed at least 6 months of treatment. The safety set (SS) included all patients who received at least one dose of the study drug and had at least one safety assessment.</p><p>For the primary effectiveness endpoint, missing data were imputed using the last observation carried forward (LOCF) method, whereas missing values for secondary effectiveness and safety endpoints were not imputed. Continuous variables were summarized by number of observations, mean, standard deviation, median, minimum, maximum, interquartile range (IQR), lower quartile (Q1), and upper quartile (Q3). Categorical variables were summarized as counts and percentages. McNemar's test for paired data was used to evaluate changes from baseline in the proportions of patients achieving glycemic and blood pressure control. Changes from baseline in HbA1c, BP, FPG, body weight, BMI, waist circumference, hip circumference, and other laboratory parameters were analyzed using paired <italic toggle="yes">t</italic>‐tests, rank‐sum tests, or chi‐square tests, as appropriate to the data distribution and variable type. All statistical analyses were performed in R. Two‐sided tests were applied for hypothesis testing (unless otherwise specified), with a <italic toggle="yes">p</italic> value &lt; 0.05 considered statistically significant, and 95% confidence intervals were reported. The primary effectiveness endpoint was further evaluated in the following prespecified subgroups: (1) age ≥ 60 years versus &lt; 60 years; (2) baseline HbA1c &lt; 8.5% versus ≥ 8.5%; (3) BMI categories (normal weight: 18.5 kg/m<sup>2</sup> ≤ BMI &lt; 24 kg/m<sup>2</sup>, overweight: 24 kg/m<sup>2</sup> ≤ BMI &lt; 28 kg/m<sup>2</sup>, and obesity: BMI ≥ 28 kg/m<sup>2</sup>); and (4) monotherapy versus combination therapy.</p></sec></sec><sec sec-type="results" id="jdb70273-sec-0011"><label>3</label><title>Results</title><sec id="jdb70273-sec-0012"><label>3.1</label><title>Characteristics of the Patients</title><p>This study enrolled 2602 patients, as depicted in the enrollment flowchart (Figure <xref rid="jdb70273-fig-0001" ref-type="fig">1</xref>). The FAS comprised 1719 patients, the PPS comprised 810 patients, and the SS comprised 2125 patients.</p><fig position="float" fig-type="FIGURE" id="jdb70273-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Study flowchart.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JDB-18-e70273-g004.webp"><?image-name JDB-18-e70273-g004.webp?><?image-size 20718?><?image-md5 a156c57ad151b0bea6109e6f935a2488?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 464?><?image-original-width 1064?><?image-scaled-height 464?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/a156c57ad151/JDB-18-e70273-g004.webp?><?thumb-name JDB-18-e70273-g004.gif?><?thumb-size 3138?><?thumb-md5 185defcc6ec0dd5b3f7732eb09fddca9?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 87?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/185defcc6ec0/JDB-18-e70273-g004.gif?></graphic></fig><p>The baseline characteristics are summarized in Table <xref rid="jdb70273-tbl-0001" ref-type="table">1</xref>. The median age at baseline was 54.0 years (Q1, Q3: 45.0, 61.0), mean body weight was 72.6 ± 12.8 kg, median BMI was 25.7 kg/m<sup>2</sup> (23.8, 27.9), median waist circumference was 92.0 cm (86.0, 98.0), median HbA1c was 8.3% (7.1, 9.9), and median diabetes duration was 3.0 years (0.1, 8.0). A total of 584 patients (34.0%) were female. Baseline comparisons between patients receiving the metformin and empagliflozin FDC tablet monotherapy and those receiving combination therapy are shown in Table <xref rid="jdb70273-supitem-0001" ref-type="supplementary-material">S2</xref>; patients on monotherapy were younger and had lower fasting plasma glucose and HbA1c levels than those on combination therapy, consistent with the preferential use of combination regimens in individuals with poorer baseline glycemic control.</p><table-wrap position="float" id="jdb70273-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Demographic and baseline characteristics.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Characteristics</th><th align="center" valign="bottom" rowspan="1" colspan="1">Total (<italic toggle="yes">n</italic> = 1719)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age, year</td><td align="center" valign="top" rowspan="1" colspan="1">54.00 (45.00, 61.00)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">Sex, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male</td><td align="center" valign="top" rowspan="1" colspan="1">1135 (66.03%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female</td><td align="center" valign="top" rowspan="1" colspan="1">584 (33.97%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Height (cm), mean ± SD</td><td align="center" valign="top" rowspan="1" colspan="1">166.53 ± 8.01</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Weight (kg)</td><td align="center" valign="top" rowspan="1" colspan="1">71.20 (64.00, 80.00)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">BMI categories, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Normal (18.5 ≤ BMI &lt; 24 kg/m<sup>2</sup>)</td><td align="center" valign="top" rowspan="1" colspan="1">457 (26.85%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Overweight (24 ≤ BMI &lt; 28 kg/m<sup>2</sup>)</td><td align="center" valign="top" rowspan="1" colspan="1">831 (48.82%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Obesity (≥ 28 kg/m<sup>2</sup>)</td><td align="center" valign="top" rowspan="1" colspan="1">414 (24.32%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Waist circumference (cm)</td><td align="center" valign="top" rowspan="1" colspan="1">92.00 (86.00, 98.00)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hip circumference (cm)</td><td align="center" valign="top" rowspan="1" colspan="1">98.00 (93.00, 103.00)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Waist‐to‐hip ratio</td><td align="center" valign="top" rowspan="1" colspan="1">0.95 (0.91, 0.99)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Diabetes duration (years)</td><td align="center" valign="top" rowspan="1" colspan="1">3.00 (0.10, 8.00)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">Smoking history, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Never smoked</td><td align="center" valign="top" rowspan="1" colspan="1">1141 (66.38%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Current smoker</td><td align="center" valign="top" rowspan="1" colspan="1">489 (28.45%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Former smoker</td><td align="center" valign="top" rowspan="1" colspan="1">89 (5.18%)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">Drinking history, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Never drinker</td><td align="center" valign="top" rowspan="1" colspan="1">1334 (77.60%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Current drinker</td><td align="center" valign="top" rowspan="1" colspan="1">326 (18.96%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Former drinker</td><td align="center" valign="top" rowspan="1" colspan="1">59 (3.43%)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">History of CVD, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Coronary heart disease</td><td align="center" valign="top" rowspan="1" colspan="1">85 (7.82%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Peripheral vascular disease</td><td align="center" valign="top" rowspan="1" colspan="1">19 (1.75%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Stroke</td><td align="center" valign="top" rowspan="1" colspan="1">30 (2.76%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Heart failure</td><td align="center" valign="top" rowspan="1" colspan="1">4 (0.37%)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">Laboratory parameters</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Fasting plasma glucose (mmol/L)</td><td align="center" valign="top" rowspan="1" colspan="1">8.74 (7.19, 11.16)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">HbA1c (%)</td><td align="center" valign="top" rowspan="1" colspan="1">8.30 (7.10, 9.90)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Total cholesterol (mmol/L)</td><td align="center" valign="top" rowspan="1" colspan="1">4.87 (4.06, 5.66)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Triglycerides (mmol/L)</td><td align="center" valign="top" rowspan="1" colspan="1">1.84 (1.24, 2.86)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">High‐density lipoprotein cholesterol (mmol/L)</td><td align="center" valign="top" rowspan="1" colspan="1">1.12 (0.96, 1.33)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Low‐density lipoprotein cholesterol (mmol/L)</td><td align="center" valign="top" rowspan="1" colspan="1">2.87 (2.26, 3.54)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">eGFR (ml/min/1.73m<sup>2</sup>), mean ± SD</td><td align="center" valign="top" rowspan="1" colspan="1">105.10 ± 18.08</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Diastolic blood pressure (mmHg)</td><td align="center" valign="top" rowspan="1" colspan="1">130.00 (120.00, 138.00)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Systolic blood pressure (mmHg)</td><td align="center" valign="top" rowspan="1" colspan="1">80.00 (75.00, 87.00)</td></tr><tr><td align="left" colspan="2" valign="top" rowspan="1">Baseline glucose‐lowering therapy, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Metformin</td><td align="center" valign="top" rowspan="1" colspan="1">778 (50.00%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">SGLT2i</td><td align="center" valign="top" rowspan="1" colspan="1">266 (17.10%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">DPP‐4i</td><td align="center" valign="top" rowspan="1" colspan="1">289 (18.57%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">AGIs</td><td align="center" valign="top" rowspan="1" colspan="1">486 (31.23%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Insulin secretagogues</td><td align="center" valign="top" rowspan="1" colspan="1">442 (28.41%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">TZDs</td><td align="center" valign="top" rowspan="1" colspan="1">32 (2.06%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">GLP‐1 RA</td><td align="center" valign="top" rowspan="1" colspan="1">251 (16.13%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Insulin</td><td align="center" valign="top" rowspan="1" colspan="1">211 (13.56%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Chinese patent medicine</td><td align="center" valign="top" rowspan="1" colspan="1">93 (5.98%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Other glucose‐lowering drugs</td><td align="center" valign="top" rowspan="1" colspan="1">172 (11.05%)</td></tr></tbody></table><table-wrap-foot id="jdb70273-ntgp-0002"><fn id="jdb70273-note-0002"><p>
+<italic toggle="yes">Note:</italic> Data are shown as median (first quartile, third quartile), unless otherwise specified.</p></fn><fn id="jdb70273-note-0003"><p>Abbreviations: AGIs, alpha‐glucosidase inhibitors; BMI, body mass index; CVD, cardiovascular disease; DPP‐4i, dipeptidyl peptidase‐4 inhibitor; eGFR, estimated glomerular filtration rate; GLP‐1 RA, glucagon‐like peptide‐1 receptor agonist; HbA1c, glycated hemoglobin A1c; SGLT2i, sodium‐glucose cotransporter‐2 inhibitor; TZDs, thiazolidinediones.</p></fn></table-wrap-foot></table-wrap></sec><sec id="jdb70273-sec-0013"><label>3.2</label><title>
+<styled-content style="fixed-case" toggle="no">HbA1c</styled-content>
+</title><p>In the FAS, the proportion of patients achieving the HbA1c target (&lt; 7.0%) increased from 20.2% at baseline to 58.9% at 6 months (McNemar's test, <italic toggle="yes">χ</italic>
+<sup>2</sup> = 570.9, <italic toggle="yes">p</italic> &lt; 0.001), consistent with guideline‐recommended glycemic goals for most adults with T2DM. Among patients not at target at baseline, 717 achieved HbA1c &lt; 7.0% at 6 months, whereas among those at target at baseline, only 53 failed to maintain target at 6 months. Without imputation for the primary effectiveness endpoint, among 1164 patients with evaluable effectiveness data, the HbA1c target achievement rate was 60.5% (<italic toggle="yes">n</italic> = 704). In the PPS (<italic toggle="yes">n</italic> = 810), the HbA1c target achievement rate was 61.0% (<italic toggle="yes">n</italic> = 494) (Figure <xref rid="jdb70273-fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="FIGURE" id="jdb70273-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Glycemic clinical control rate in different analysis sets (the proportion of patients achieving HbA1c &lt; 7.0%) and HbA1c change from baseline (FAS).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JDB-18-e70273-g003.webp"><?image-name JDB-18-e70273-g003.webp?><?image-size 11578?><?image-md5 41e9e8ba2932f5931e0cacc10fd88661?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 377?><?image-original-width 1064?><?image-scaled-height 377?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/41e9e8ba2932/JDB-18-e70273-g003.webp?><?thumb-name JDB-18-e70273-g003.gif?><?thumb-size 2343?><?thumb-md5 2cae6c50b5068990c260fe0ea9f8837d?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 71?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/2cae6c50b506/JDB-18-e70273-g003.gif?></graphic></fig><p>Among 1438 patients with 3‐month primary effectiveness data, the 3‐month HbA1c target achievement rate was 58.07%. As shown in Figure <xref rid="jdb70273-fig-0002" ref-type="fig">2</xref>, median HbA1c decreased from 8.30% (7.10, 9.90) at baseline to 6.80% (6.20, 7.40) at 3 months and 6.70% (6.20, 7.40) at 6 months, corresponding to median reductions of 1.20 and 1.10 percentage points from baseline, respectively.</p></sec><sec id="jdb70273-sec-0014"><label>3.3</label><title>Secondary Effectiveness Indicators</title><p>Changes in FPG, body weight, waist circumference, hip circumference, waist‐to‐hip ratio, and blood pressure at the 3‐ and 6‐month follow‐up visits are summarized in Figure <xref rid="jdb70273-fig-0003" ref-type="fig">3</xref> and Table <xref rid="jdb70273-supitem-0001" ref-type="supplementary-material">S2</xref>. After 3 months of treatment, the median FPG decreased to 6.76 mmol/L, representing a reduction of 1.70 mmol/L from baseline, and by 6 months the median further declined to 6.70 mmol/L, corresponding to a 1.82 mmol/L decrease, indicating a sustained glucose‐lowering effect over time. After 3 months, the median body weight decreased by 1.00 kg, and by 6 months the reduction reached 1.70 kg, suggesting a progressively enhanced weight‐loss effect with longer treatment duration. Waist circumference declined by a median of 1.00 cm at both 3 and 6 months; in some patients, the reduction at 6 months reached 4.00 cm, suggesting a potential decrease in visceral adiposity. In parallel with the weight‐loss pattern, hip circumference decreased by 0.50 and 1.00 cm at 3 and 6 months, respectively. The median waist‐to‐hip ratio showed no marked change from baseline, suggesting that overall fat distribution and the degree of central obesity remained essentially unchanged during the observation period and that weight loss likely reflected a relatively proportional reduction across body regions.</p><fig position="float" fig-type="FIGURE" id="jdb70273-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Secondary effectiveness outcomes.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JDB-18-e70273-g002.webp"><?image-name JDB-18-e70273-g002.webp?><?image-size 24604?><?image-md5 9657194852ee69f926abf857b1a53208?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1267?><?image-original-width 1064?><?image-scaled-height 1267?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/9657194852ee/JDB-18-e70273-g002.webp?><?thumb-name JDB-18-e70273-g002.gif?><?thumb-size 5572?><?thumb-md5 c0b587b8264bb205048adb3b2b13f660?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 200?><?thumb-scaled-width 168?><?thumb-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/c0b587b8264b/JDB-18-e70273-g002.gif?></graphic></fig><p>Compared with baseline, the median reductions in systolic BP (SBP) and diastolic BP (DBP) after 3 months of treatment were −2.0 mmHg and −1.5 mmHg, respectively. After 6 months, the BP‐lowering effect became more evident, with median reductions of −2.0 mmHg for both SBP and DBP, and the interquartile ranges indicated that some individuals experienced greater declines (with maximum SBP reductions of up to −10.0 mmHg). The proportion of patients achieving BP control (&lt; 130/80 mmHg) increased steadily from 30.15% at baseline to 38.90% at 6 months, corresponding to an absolute increase of 8.75% and a relative improvement of 29.0%. Relative to baseline, after 6 months of treatment, the proportion of patients with normal weight (18.5 ≤ BMI &lt; 24 kg/m<sup>2</sup>) rose from 26.72% to 35.05%, whereas the proportion classified as obese (BMI ≥ 28 kg/m<sup>2</sup>) declined from 24.14% to 18.43%. Changes from baseline in 2h‐PPG, fasting insulin, HOMA‐IR, HOMA‐β, C‐peptide, and other laboratory parameters are detailed in Table <xref rid="jdb70273-supitem-0001" ref-type="supplementary-material">S2</xref>.</p></sec><sec id="jdb70273-sec-0015"><label>3.4</label><title>Exploratory Subgroup Analyses</title><p>Analyses were performed for prespecified subgroups defined by age, baseline HbA1c, BMI category, and treatment regimen (monotherapy vs. combination therapy) (Figure <xref rid="jdb70273-fig-0004" ref-type="fig">4</xref>). The 6‐month HbA1c target achievement rate was 62.2% among patients aged &lt; 60 years and 51.7% among those aged ≥ 60 years. The corresponding rates were 61.64% for patients with baseline HbA1c &lt; 8.5% and 49.49% for those with baseline HbA1c ≥ 8.5%, consistent with evidence that higher baseline HbA1c is associated with differential glycemic response patterns to SGLT2 inhibitor‐based therapy. By baseline BMI category, the 6‐month HbA1c target achievement rate was 52.95% in patients with normal BMI, 59.09% in those who were overweight, and 66.18% in those with obesity, aligning with prior observations that individuals with higher BMI may derive greater glycemic benefit from SGLT2 inhibitor combinations. The 6‐month HbA1c target achievement rates of patients in both the monotherapy and combination therapy groups improved compared to baseline. In the monotherapy group, the rate increased from 27.14% at baseline to 70.35%. In the combination therapy group, the rate increased from 19.34% at baseline to 57.37%.</p><fig position="float" fig-type="FIGURE" id="jdb70273-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Subgroup analysis of glycemic clinical control rate (HbA1c &gt; 7%).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="JDB-18-e70273-g001.webp"><?image-name JDB-18-e70273-g001.webp?><?image-size 29386?><?image-md5 e00e706a0627613ecaf31f2c3c1d4581?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 846?><?image-original-width 1064?><?image-scaled-height 846?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/e00e706a0627/JDB-18-e70273-g001.webp?><?thumb-name JDB-18-e70273-g001.gif?><?thumb-size 7758?><?thumb-md5 4f12beb25a111e1fdccabc2d873141ac?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 159?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/f4f7/13617391/4f12beb25a11/JDB-18-e70273-g001.gif?></graphic></fig></sec><sec id="jdb70273-sec-0016"><label>3.5</label><title>Medication Use Pattern of Metformin and Empagliflozin <styled-content style="fixed-case" toggle="no">FDC</styled-content>
+</title><p>During the 6‐month follow‐up, the FDC dosage regimen remained highly stable, with only 4.77% (82/1719) of patients undergoing dosage or frequency adjustments (Table <xref rid="jdb70273-supitem-0001" ref-type="supplementary-material">S3</xref>). Medication usage during the follow‐up period is summarized in Table <xref rid="jdb70273-tbl-0002" ref-type="table">2</xref>. At the 6‐month primary endpoint, 82% of patients in the FAS remained on the metformin/empagliflozin fixed‐dose combination, and 19% of these patients were receiving it concomitantly with insulin. At the 3‐month follow‐up, 92% of patients were still using the metformin/empagliflozin combination, with 24% receiving it in combination with insulin (Table <xref rid="jdb70273-tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="jdb70273-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Medication usage status during the 6 months follow‐up period.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">3 months, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">6 months, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Entire study period, <italic toggle="yes">n</italic> (%)</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="4" valign="top" rowspan="1">Metformin empagliflozin tablet</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic> (missing)</td><td align="center" valign="top" rowspan="1" colspan="1">1719 (0)</td><td align="center" valign="top" rowspan="1" colspan="1">1719 (0)</td><td align="center" valign="top" rowspan="1" colspan="1">1719 (0)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Used</td><td align="center" valign="top" rowspan="1" colspan="1">1622 (94%)</td><td align="center" valign="top" rowspan="1" colspan="1">1413 (82%)</td><td align="center" valign="top" rowspan="1" colspan="1">1719 (100%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Not used</td><td align="center" valign="top" rowspan="1" colspan="1">97 (6%)</td><td align="center" valign="top" rowspan="1" colspan="1">306 (18%)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Combination with Insulin</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic> (missing)</td><td align="center" valign="top" rowspan="1" colspan="1">1622 (97)</td><td align="center" valign="top" rowspan="1" colspan="1">1411 (308)</td><td align="center" valign="top" rowspan="1" colspan="1">1155 (564)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Combined</td><td align="center" valign="top" rowspan="1" colspan="1">384 (24%)</td><td align="center" valign="top" rowspan="1" colspan="1">268 (19%)</td><td align="center" valign="top" rowspan="1" colspan="1">525 (45%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Not combined</td><td align="center" valign="top" rowspan="1" colspan="1">1238 (76%)</td><td align="center" valign="top" rowspan="1" colspan="1">1143 (81%)</td><td align="center" valign="top" rowspan="1" colspan="1">630 (55%)</td></tr><tr><td align="left" colspan="4" valign="top" rowspan="1">Combination with other medications</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic> (missing)</td><td align="center" valign="top" rowspan="1" colspan="1">1620 (99)</td><td align="center" valign="top" rowspan="1" colspan="1">1410 (309)</td><td align="center" valign="top" rowspan="1" colspan="1">1620 (99)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Combined</td><td align="center" valign="top" rowspan="1" colspan="1">1173 (72%)</td><td align="center" valign="top" rowspan="1" colspan="1">1004 (71%)</td><td align="center" valign="top" rowspan="1" colspan="1">1485 (92%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Not combined</td><td align="center" valign="top" rowspan="1" colspan="1">447 (28%)</td><td align="center" valign="top" rowspan="1" colspan="1">406 (29%)</td><td align="center" valign="top" rowspan="1" colspan="1">135 (8%)</td></tr></tbody></table></table-wrap></sec><sec id="jdb70273-sec-0017"><label>3.6</label><title>Safety Evaluation</title><p>A summary of AEs is shown in Table <xref rid="jdb70273-tbl-0003" ref-type="table">3</xref>. In the safety set (SS), 282 patients (13.27%) experienced a total of 434 AEs. Overall, 14 patients (0.66%) reported MACEs, and two patients (0.09%) reported MAKEs. Only one patient (0.05%) developed diabetic ketoacidosis, which was managed by temporary FDC suspension, insulin therapy, and fluid resuscitation. Additionally, mild ketonuria was observed in one patient (0.05%), which required no FDC discontinuation. One patient (0.05%) experienced hypoglycemia. In addition, 12 patients (0.56%) reported urinary tract infections, and nine patients (0.42%) reported genital infections.</p><table-wrap position="float" id="jdb70273-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Summary of AEs reported during 6‐month follow‐up in safety set.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">AE, <italic toggle="yes">n</italic> (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Total (<italic toggle="yes">N</italic> = 2125)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Any AEs</td><td align="center" valign="top" rowspan="1" colspan="1">282 (13.27%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Any SAEs</td><td align="center" valign="top" rowspan="1" colspan="1">36 (1.69)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Discontinuation due to AEs</td><td align="center" valign="top" rowspan="1" colspan="1">44 (2.07%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MACEs</td><td align="center" valign="top" rowspan="1" colspan="1">14 (0.66%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MAKEs</td><td align="center" valign="top" rowspan="1" colspan="1">2 (0.09%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoglycemia</td><td align="center" valign="top" rowspan="1" colspan="1">1 (0.05%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Diabetic ketoacidosis</td><td align="center" valign="top" rowspan="1" colspan="1">1 (0.05%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ketonuria</td><td align="center" valign="top" rowspan="1" colspan="1">1 (0.05%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Urinary tract infections</td><td align="center" valign="top" rowspan="1" colspan="1">12 (0.56%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Genital infections</td><td align="center" valign="top" rowspan="1" colspan="1">9 (0.424%)</td></tr></tbody></table><table-wrap-foot id="jdb70273-ntgp-0003"><fn id="jdb70273-note-0004"><p>Abbreviations: AE, adverse event; MACE, major adverse cardiovascular event; MAKE, major adverse kidney event; SAE, serious adverse event.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="discussion" id="jdb70273-sec-0018"><label>4</label><title>Discussion</title><p>This prospective, multicenter, large‐scale observational real‐world study in Chinese patients with T2DM population showed that switching to the metformin and empagliflozin FDC tablet led to improvements in HbA1c, fasting glucose, body weight, waist circumference, and blood pressure. At 6 months, 58.87% of patients achieved the HbA1c target, with a median HbA1c reduction of 1.10% from baseline. Glycemic improvement was consistent across all age groups, baseline HbA1c strata, and nephropathy status. No new safety signals were observed.</p><p>HbA1c, weight, and BP responses in this real‐world cohort are broadly in line with, though numerically smaller than, those reported in randomized trials and systematic reviews of empagliflozin‐metformin therapy [<xref rid="jdb70273-bib-0020" ref-type="bibr">20</xref>, <xref rid="jdb70273-bib-0028" ref-type="bibr">28</xref>, <xref rid="jdb70273-bib-0029" ref-type="bibr">29</xref>, <xref rid="jdb70273-bib-0030" ref-type="bibr">30</xref>, <xref rid="jdb70273-bib-0031" ref-type="bibr">31</xref>]. In this study, the 6‐month HbA1c target achievement rate approached 59%, with median HbA1c falling by about 1.1%–1.2%, which is directionally consistent with randomized controlled trials (RCTs) of empagliflozin plus metformin. Hadjadj et al. [<xref rid="jdb70273-bib-0020" ref-type="bibr">20</xref>] reported HbA1c reductions of approximately 1.9%–2.1% over 24 weeks in 1364 drug‐naïve patients receiving initial empagliflozin‐metformin combination therapy, along with higher proportions achieving HbA1c &lt; 7% than with either agent alone. Longer‐term add‐on studies similarly showed sustained HbA1c reductions of about 0.6%–0.8% at 76 weeks when empagliflozin was added to metformin, with greater absolute reductions in those with higher baseline HbA1c, mirroring the pattern seen in this study, where patients with baseline HbA1c &lt; 8.5% achieved higher target rates than those with HbA1c ≥ 8.5% [<xref rid="jdb70273-bib-0030" ref-type="bibr">30</xref>, <xref rid="jdb70273-bib-0031" ref-type="bibr">31</xref>]. The modest weight loss (median −1.7 kg at 6 months) and small BP reductions (median SBP/DBP −2.0/−2.0 mmHg) observed here are consistent with the direction of effect in RCTs, but somewhat smaller in magnitude. In initial combination trials, empagliflozin‐metformin twice daily reduced body weight by roughly 2.8–3.8 kg and SBP/DBP by about 2–3/2 mmHg over 24 weeks, and add‐on trials in patients on background metformin (with or without other agents) reported weight losses of 2–4 kg and SBP reductions of 3–5 mmHg over 24–76 weeks. Consistent with the present findings, systematic and narrative reviews of empagliflozin and metformin combinations conclude that this regimen improves glycemic control, promotes weight loss, and modestly reduces BP, thereby offering multidimensional cardiometabolic benefits [<xref rid="jdb70273-bib-0028" ref-type="bibr">28</xref>, <xref rid="jdb70273-bib-0029" ref-type="bibr">29</xref>, <xref rid="jdb70273-bib-0031" ref-type="bibr">31</xref>, <xref rid="jdb70273-bib-0032" ref-type="bibr">32</xref>]. The attenuated absolute effect sizes in this study relative to landmark RCTs are plausibly related to differences in patient selection and treatment background. Unlike drug‐naïve or tightly defined trial populations (often restricted by baseline HbA1c, BMI, and prior therapy), participants in this real‐world cohort had already received systematic treatment before switching to the metformin/empagliflozin fixed‐dose combination, with heterogeneous disease duration, prior drug exposure, and comorbidities. Such clinical complexity may limit the observable incremental reductions in HbA1c and weight and dilute BP effects, even though the directionality of benefit is preserved and target attainment remains high, underscoring the external validity of RCT findings when translated into routine Chinese T2DM practice [<xref rid="jdb70273-bib-0020" ref-type="bibr">20</xref>, <xref rid="jdb70273-bib-0028" ref-type="bibr">28</xref>, <xref rid="jdb70273-bib-0029" ref-type="bibr">29</xref>, <xref rid="jdb70273-bib-0030" ref-type="bibr">30</xref>, <xref rid="jdb70273-bib-0031" ref-type="bibr">31</xref>].</p><p>The subgroup findings suggest that the metformin and empagliflozin FDC tablet provides consistent glycemic benefits across clinically relevant strata, while also revealing patterns that align with known age‐ and obesity‐related pathophysiology in T2DM. Indeed, in this study, HbA1c target attainment remained favorable in both age strata, but younger patients (&lt; 60 years) achieved a higher 6‐month HbA1c control rate than older patients (≥ 60 years), consistent with preserved β‐cell reserve and less advanced insulin resistance. Older adults with T2DM are more often characterized by impaired postprandial glucose handling, sarcopenia, frailty, and multiple comorbidities, all of which complicate treatment intensification and limit achievable HbA1c reductions [<xref rid="jdb70273-bib-0033" ref-type="bibr">33</xref>, <xref rid="jdb70273-bib-0034" ref-type="bibr">34</xref>]. In addition, age‐related loss of muscle mass and function reduces glucose disposal capacity and is associated with poorer glycemic control, helping to explain why elderly patients in routine practice may show attenuated responses compared with younger counterparts despite similar exposure to SGLT2 inhibitor‐based regimens [<xref rid="jdb70273-bib-0035" ref-type="bibr">35</xref>]. Across BMI categories, the metformin and empagliflozin FDC tablet improved HbA1c, with numerically higher target achievement in overweight and obese patients than in those with normal BMI, which is consistent with the mechanistic profile of metformin plus empagliflozin. Obese individuals typically have more severe hepatic and peripheral insulin resistance; metformin preferentially improves hepatic insulin sensitivity and can be particularly effective in insulin‐resistant phenotypes, while empagliflozin promotes glucosuria‐mediated weight loss, reduces visceral adiposity, and enhances peripheral insulin sensitivity. RCTs of empagliflozin‐metformin combinations have shown greater absolute HbA1c and weight reductions in patients with higher baseline BMI, and a recent real‐world study reported similar trends, supporting the notion of synergistic effects of this combination in overweight/obese populations that is reproduced in the present cohort [<xref rid="jdb70273-bib-0020" ref-type="bibr">20</xref>, <xref rid="jdb70273-bib-0031" ref-type="bibr">31</xref>, <xref rid="jdb70273-bib-0036" ref-type="bibr">36</xref>, <xref rid="jdb70273-bib-0037" ref-type="bibr">37</xref>]. Across treatment regimen categories, monotherapy group patients achieved a higher 6‐month HbA1c control rate than combination therapy group patients. A critical factor contributing to this observation is the disparity in baseline characteristics. As shown in Table <xref rid="jdb70273-supitem-0001" ref-type="supplementary-material">S1</xref>, patients in the monotherapy group had lower baseline HbA1c levels compared to those in the combination therapy group. It is well established that baseline HbA1c is a strong predictor of glycemic control; patients with lower baseline values are more likely to achieve the target of &lt; 7.0% [<xref rid="jdb70273-bib-0038" ref-type="bibr">38</xref>, <xref rid="jdb70273-bib-0039" ref-type="bibr">39</xref>].</p><p>The safety findings in this study are consistent with the established safety profile of the empagliflozin and metformin combination therapy, which is generally well tolerated in patients with T2DM. In this cohort, the FDC dosage remained stable, with only 4.77% of patients requiring dosage or frequency modifications during the 6‐month follow‐up, reflecting the practical feasibility of this regimen in routine clinical settings. Furthermore, the overall incidence of adverse events was low; serious cardiovascular and renal events (MACE and MAKE) were infrequent, and only one case of ketoacidosis was reported, with low rates of urinary and genital tract infections, supporting the conclusion that long‐term use of the metformin and empagliflozin FDC tablet in routine clinical practice does not reveal new safety concerns beyond those already recognized for this drug class [<xref rid="jdb70273-bib-0021" ref-type="bibr">21</xref>, <xref rid="jdb70273-bib-0022" ref-type="bibr">22</xref>, <xref rid="jdb70273-bib-0023" ref-type="bibr">23</xref>].</p><p>This study has several important limitations that should be acknowledged. First, as an observational, single‐arm study without randomization or a concurrent control group, it cannot fully exclude confounding or establish causal effects of the metformin and empagliflozin FDC tablet on glycemic or cardiometabolic outcomes. Second, missing primary effectiveness data at 6 months, together with differential discontinuation of the metformin and empagliflozin FDC tablet before the primary endpoint, may have introduced selection bias and potentially led to over‐ or underestimation of treatment effectiveness. Third, changes in clinical outcomes may have been influenced by concomitant modifications in background therapy, lifestyle, or clinical management rather than the medication switch alone. Finally, because patients volunteered to participate and underwent prospective follow‐up, heightened awareness, increased adherence, or other behavior changes related to study participation may limit generalizability to the broader T2DM population in routine practice.</p></sec><sec sec-type="conclusions" id="jdb70273-sec-0019"><label>5</label><title>Conclusion</title><p>In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. Looking ahead, future research should prioritize comparative effectiveness designs that include active control groups and longer follow‐up to clarify the durability of glycemic and extra‐glycemic benefits, as well as potential effects on hard cardiovascular and renal endpoints.</p></sec><sec id="jdb70273-sec-0020"><title>Author Contributions</title><p>Yanbing Li conceptualized and designed the study. All listed authors are participating investigators. Weijian Ke, Yinghong Kong, and Songbo Fu researched data, contributed to discussion, and wrote the initial draft. Liyun Wang and Ying Pan supervised the project, contributed to discussion, and reviewed and edited the draft. All authors approved the final version of the manuscript.</p></sec><sec id="jdb70273-sec-0022"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec id="jdb70273-sec-0023"><title>Ethics Statement</title><p>The study protocol was approved by the Clinical Research and Laboratory Animal Ethics Committee of The First Affiliated Hospital, Sun Yat‐sen University (approval No. 414).</p></sec><sec sec-type="conclusions" id="jdb70273-sec-0024"><title>Consent</title><p>Written informed consent was obtained from all participants prior to enrollment.</p></sec><sec sec-type="COI-statement" id="jdb70273-sec-0025"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jdb70273-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1:</bold> Baseline characteristics of monotherapy and combination therapy subgroups.</p><p>
+<bold>Table S2:</bold> Secondary effectiveness outcomes.</p><p>
+<bold>Table S3:</bold> Summary of baseline prescription, treatment interruptions, and dosage adjustments of the FDC (FAS).</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JDB-18-e70273-s001.docx" position="float" orientation="portrait"><?suppdata-name JDB-18-e70273-s001.docx?><?suppdata-size 33101?><?suppdata-md5 70ab1b4e97479e8c474f43c59b3473ab?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type vnd.openxmlformats-officedocument.wordprocessingml.document?><?suppdata-cloudpmc-urn urn:app:f4f7/13617391/70ab1b4e9747/JDB-18-e70273-s001.docx?></media></supplementary-material></sec></body><back><ack id="jdb70273-sec-0021"><title>Acknowledgments</title><p>The authors have nothing to report.</p></ack><sec sec-type="data-availability" id="jdb70273-sec-0027"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="jdb70273-bibl-0001"><title>References</title><ref id="jdb70273-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jdb70273-cit-0001">
+<collab collab-type="authors">Collaborators GBDD</collab>
+, “<article-title>Global, Regional, and National Burden of Diabetes From 1990 to 2021, With Projections of Prevalence to 2050: A Systematic Analysis for the Global Burden of Disease Study 2021</article-title>,” <source>Lancet</source>
+<volume>402</volume> (<year>2023</year>): <fpage>203</fpage>–<lpage>234</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(23)01301-6</pub-id><pub-id pub-id-type="pmcid">PMC10364581</pub-id><pub-id pub-id-type="pmid">37356446</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jdb70273-cit-0002">
+<string-name name-style="western">
+<given-names>Z. H.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. F.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>Gaps of Medication Treatment Management Between Guidelines and Real‐World for Inpatients With Type 2 Diabetes in China From Pharmacist's Perspective</article-title>,” <source>Frontiers in Endocrinology</source>
+<volume>13</volume> (<year>2022</year>): <elocation-id>900114</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fendo.2022.900114</pub-id><pub-id pub-id-type="pmcid">PMC9190279</pub-id><pub-id pub-id-type="pmid">35707460</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jdb70273-cit-0003">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tsapas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Avgerinos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Karagiannis</surname>
+</string-name>, et al., “<article-title>Comparative Effectiveness of Glucose‐Lowering Drugs for Type 2 Diabetes: A Systematic Review and Network Meta‐Analysis</article-title>,” <source>Annals of Internal Medicine</source>
+<volume>173</volume> (<year>2020</year>): <fpage>278</fpage>–<lpage>286</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.7326/M20-0864</pub-id><pub-id pub-id-type="pmid">32598218</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jdb70273-cit-0004">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Jia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Cai</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Song</surname>
+</string-name>, “<article-title>Guidelines on Primary Healthcare for Type 2 Diabetes in China, 2025</article-title>,” <source>Family Medicine and Community Health</source>
+<volume>13</volume> (<year>2025</year>): <elocation-id>e003765</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/fmch-2025-003765</pub-id><pub-id pub-id-type="pmcid">PMC12766796</pub-id><pub-id pub-id-type="pmid">41469089</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jdb70273-cit-0005">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Guo</surname>
+</string-name> and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Xiao</surname>
+</string-name>, “<article-title>Guideline for the Management of Diabetes Mellitus in the Elderly in China (2024 Edition)</article-title>,” <source>Aging Medicine</source>
+<volume>7</volume> (<year>2024</year>): <fpage>5</fpage>–<lpage>51</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/agm2.12294</pub-id><pub-id pub-id-type="pmcid">PMC10985780</pub-id><pub-id pub-id-type="pmid">38571669</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jdb70273-cit-0006">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Bao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Jian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Peng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xuan</surname>
+</string-name>, “<article-title>PCR71 Assessing Adherence to SGLT2 Inhibitor Add‐On to Metformin Therapy in Chinese T2DM Patients: A Real‐World Retrospective Cohort Study</article-title>,” <source>Value in Health</source>
+<volume>27</volume> (<year>2024</year>): <elocation-id>S308</elocation-id>.</mixed-citation></ref><ref id="jdb70273-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jdb70273-cit-0007">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>McGovern</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Hinton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Calderara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Munro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Whyte</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>de Lusignan</surname>
+</string-name>, “<article-title>A Class Comparison of Medication Persistence in People With Type 2 Diabetes: A Retrospective Observational Study</article-title>,” <source>Diabetes Therapy</source>
+<volume>9</volume> (<year>2018</year>): <fpage>229</fpage>–<lpage>242</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13300-017-0361-5</pub-id><pub-id pub-id-type="pmcid">PMC5801247</pub-id><pub-id pub-id-type="pmid">29302934</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jdb70273-cit-0008">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Yao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Tian</surname>
+</string-name>, et al., “<article-title>Prevalence and Risk Factors of MAFLD and Its Metabolic Comorbidities in Community‐Based Adults in China: A Cross‐Sectional Study</article-title>,” <source>Diabetes and Metabolic Syndrome: Clinical Research and Reviews</source>
+<volume>18</volume> (<year>2024</year>): <elocation-id>102973</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.dsx.2024.102973</pub-id><pub-id pub-id-type="pmid">38493648</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jdb70273-cit-0009">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Ayada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Estimating Global Prevalence of Metabolic Dysfunction‐Associated Fatty Liver Disease in Overweight or Obese Adults</article-title>,” <source>Clinical Gastroenterology and Hepatology</source>
+<volume>20</volume> (<year>2022</year>): <fpage>e573</fpage>–<lpage>e582</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cgh.2021.02.030</pub-id><pub-id pub-id-type="pmid">33618024</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jdb70273-cit-0010">
+<string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Jeeyavudeen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. K. A.</given-names>
+<surname>Khan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Fouda</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Pappachan</surname>
+</string-name>, “<article-title>Management of Metabolic‐Associated Fatty Liver Disease: The Diabetology Perspective</article-title>,” <source>World Journal of Gastroenterology</source>
+<volume>29</volume> (<year>2023</year>): <fpage>126</fpage>–<lpage>143</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3748/wjg.v29.i1.126</pub-id><pub-id pub-id-type="pmcid">PMC9850951</pub-id><pub-id pub-id-type="pmid">36683717</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jdb70273-cit-0011">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kalra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kesavadev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chadha</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. V.</given-names>
+<surname>Kumar</surname>
+</string-name>, “<article-title>Sodium‐Glucose Cotransporter‐2 Inhibitors in Combination With Other Glucose‐Lowering Agents for the Treatment of Type 2 Diabetes Mellitus</article-title>,” <source>Indian Journal of Endocrinology and Metabolism</source>
+<volume>22</volume> (<year>2018</year>): <fpage>827</fpage>–<lpage>836</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/ijem.IJEM_162_17</pub-id><pub-id pub-id-type="pmcid">PMC6330851</pub-id><pub-id pub-id-type="pmid">30766826</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jdb70273-cit-0012">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Scheen</surname>
+</string-name>, “<article-title>DPP‐4 Inhibitor Plus SGLT‐2 Inhibitor as Combination Therapy for Type 2 Diabetes: From Rationale to Clinical Aspects</article-title>,” <source>Expert Opinion on Drug Metabolism &amp; Toxicology</source>
+<volume>12</volume> (<year>2016</year>): <fpage>1407</fpage>–<lpage>1417</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/17425255.2016.1215427</pub-id><pub-id pub-id-type="pmid">27435042</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="jdb70273-cit-0013">
+<string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Davidson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Sloan</surname>
+</string-name>, “<article-title>Fixed‐Dose Combination of Canagliflozin and Metformin for the Treatment of Type 2 Diabetes: An Overview</article-title>,” <source>Advances in Therapy</source>
+<volume>34</volume> (<year>2017</year>): <fpage>41</fpage>–<lpage>59</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12325-016-0434-2</pub-id><pub-id pub-id-type="pmcid">PMC5216068</pub-id><pub-id pub-id-type="pmid">27854055</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jdb70273-cit-0014">
+<string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Vijayakumar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jayram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Meghana Cheekireddy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Himaja</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Dharma Teja</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Narayanasamy</surname>
+</string-name>, “<article-title>Safety, Efficacy, and Bioavailability of Fixed‐Dose Combinations in Type 2 Diabetes Mellitus: A Systematic Updated Review</article-title>,” <source>Current Therapeutic Research, Clinical and Experimental</source>
+<volume>84</volume> (<year>2017</year>): <fpage>4</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.curtheres.2017.01.005</pub-id><pub-id pub-id-type="pmcid">PMC5522976</pub-id><pub-id pub-id-type="pmid">28761573</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jdb70273-cit-0015">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Foretz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Guigas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Viollet</surname>
+</string-name>, “<article-title>Metformin: Update on Mechanisms of Action and Repurposing Potential</article-title>,” <source>Nature Reviews. Endocrinology</source>
+<volume>19</volume> (<year>2023</year>): <fpage>460</fpage>–<lpage>476</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41574-023-00833-4</pub-id><pub-id pub-id-type="pmcid">PMC10153049</pub-id><pub-id pub-id-type="pmid">37130947</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jdb70273-cit-0016">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Niu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Guan</surname>
+</string-name>, et al., “<article-title>Structural Basis of Inhibition of the Human SGLT2‐MAP17 Glucose Transporter</article-title>,” <source>Nature</source>
+<volume>601</volume> (<year>2022</year>): <fpage>280</fpage>–<lpage>284</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-021-04212-9</pub-id><pub-id pub-id-type="pmid">34880493</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jdb70273-cit-0017">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Frampton</surname>
+</string-name>, “<article-title>Empagliflozin: A Review in Type 2 Diabetes</article-title>,” <source>Drugs</source>
+<volume>78</volume> (<year>2018</year>): <fpage>1037</fpage>–<lpage>1048</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40265-018-0937-z</pub-id><pub-id pub-id-type="pmid">29946963</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jdb70273-cit-0018">
+<string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>MacIsaac</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Jerums</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. I.</given-names>
+<surname>Ekinci</surname>
+</string-name>, “<article-title>Cardio‐Renal Protection With Empagliflozin</article-title>,” <source>Annals of Translational Medicine</source>
+<volume>4</volume> (<year>2016</year>): <fpage>409</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.21037/atm.2016.10.36</pub-id><pub-id pub-id-type="pmcid">PMC5107394</pub-id><pub-id pub-id-type="pmid">27867961</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jdb70273-cit-0019">
+<collab collab-type="authors">The E‐KCG</collab>
+, <string-name name-style="western">
+<given-names>W. G.</given-names>
+<surname>Herrington</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Staplin</surname>
+</string-name>, et al., “<article-title>Empagliflozin in Patients With Chronic Kidney Disease</article-title>,” <source>New England Journal of Medicine</source>
+<volume>388</volume> (<year>2023</year>): <fpage>117</fpage>–<lpage>127</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMoa2204233</pub-id><pub-id pub-id-type="pmcid">PMC7614055</pub-id><pub-id pub-id-type="pmid">36331190</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jdb70273-cit-0020">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hadjadj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rosenstock</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Meinicke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Woerle</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>U. C.</given-names>
+<surname>Broedl</surname>
+</string-name>, “<article-title>Initial Combination of Empagliflozin and Metformin in Patients With Type 2 Diabetes</article-title>,” <source>Diabetes Care</source>
+<volume>39</volume> (<year>2016</year>): <fpage>1718</fpage>–<lpage>1728</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/dc16-0522</pub-id><pub-id pub-id-type="pmid">27493136</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jdb70273-cit-0021">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Scheen</surname>
+</string-name>, “<article-title>The Safety of Empagliflozin Plus Metformin for the Treatment of Type 2 Diabetes</article-title>,” <source>Expert Opinion on Drug Safety</source>
+<volume>17</volume> (<year>2018</year>): <fpage>837</fpage>–<lpage>848</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/14740338.2018.1497159</pub-id><pub-id pub-id-type="pmid">30068236</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jdb70273-cit-0022">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Caturano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Galiero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Loffredo</surname>
+</string-name>, et al., “<article-title>Effects of a Combination of Empagliflozin Plus Metformin vs. Metformin Monotherapy on NAFLD Progression in Type 2 Diabetes: The IMAGIN Pilot Study</article-title>,” <source>Biomedicine</source>
+<volume>11</volume> (<year>2023</year>): <elocation-id>322</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/biomedicines11020322</pub-id><pub-id pub-id-type="pmcid">PMC9952909</pub-id><pub-id pub-id-type="pmid">36830859</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jdb70273-cit-0023">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Abushanab</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Liew</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Marquina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Al‐Badriyeh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Ademi</surname>
+</string-name>, “<article-title>Cost‐Effectiveness of Empagliflozin and Metformin Combination Versus Standard Care as First‐Line Therapy in Patients With Type 2 Diabetes Mellitus</article-title>,” <source>Endocrine Practice</source>
+<volume>28</volume> (<year>2022</year>): <fpage>16</fpage>–<lpage>24</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.eprac.2021.07.018</pub-id><pub-id pub-id-type="pmid">34389513</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jdb70273-cit-0024">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhu</surname>
+</string-name>, “<article-title>Guideline for the Prevention and Treatment of Type 2 Diabetes Mellitus in China (2024 Edition)</article-title>,” <source>Chinese Journal of Endocrinology and Metabolism</source>
+<volume>17</volume> (<year>2025</year>): <fpage>16</fpage>–<lpage>139</lpage>.</mixed-citation></ref><ref id="jdb70273-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jdb70273-cit-0025">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Blonde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Brunton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Chava</surname>
+</string-name>, et al., “<article-title>Achievement of Target A1C &lt;7.0% (&lt;53 Mmol/Mol) by U.S. Type 2 Diabetes Patients Treated With Basal Insulin in Both Randomized Controlled Trials and Clinical Practice</article-title>,” <source>Diabetes Spectrum: A Publication of the American Diabetes Association</source>
+<volume>32</volume> (<year>2019</year>): <fpage>93</fpage>–<lpage>103</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/ds17-0082</pub-id><pub-id pub-id-type="pmcid">PMC6528397</pub-id><pub-id pub-id-type="pmid">31168279</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jdb70273-cit-0026">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Fuerte‐Hortigon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chetty</surname>
+</string-name>, et al., “<article-title>Types and Rates of Major Adverse Cardiovascular Events in Antithrombotic Trials: A Systematic Review and Meta‐Analysis</article-title>,” <source>Canadian Journal of Cardiology</source>
+<volume>41</volume> (<year>2025</year>): <fpage>2629</fpage>–<lpage>2643</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cjca.2025.08.358</pub-id><pub-id pub-id-type="pmid">41137817</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jdb70273-cit-0027">
+<string-name name-style="western">
+<given-names>D. Z. I.</given-names>
+<surname>Cherney</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dagogo‐Jack</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. K.</given-names>
+<surname>McGuire</surname>
+</string-name>, et al., “<article-title>Kidney Outcomes Using a Sustained ≥40% Decline in eGFR: A Meta‐Analysis of SGLT2 Inhibitor Trials</article-title>,” <source>Clinical Cardiology</source>
+<volume>44</volume> (<year>2021</year>): <fpage>1139</fpage>–<lpage>1143</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/clc.23665</pub-id><pub-id pub-id-type="pmcid">PMC8364727</pub-id><pub-id pub-id-type="pmid">34129237</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jdb70273-cit-0028">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kedia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kulkarni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ross</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Shivaswamy</surname>
+</string-name>, “<article-title>Spotlight on Empagliflozin/Metformin Fixed‐Dose Combination for the Treatment of Type 2 Diabetes: A Systematic Review</article-title>,” <source>Patient Preference and Adherence</source>
+<volume>10</volume> (<year>2016</year>): <fpage>1999</fpage>–<lpage>2006</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2147/PPA.S85748</pub-id><pub-id pub-id-type="pmcid">PMC5053375</pub-id><pub-id pub-id-type="pmid">27757020</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jdb70273-cit-0029">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Zou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Tan</surname>
+</string-name>, “<article-title>Empagliflozin/Metformin Fixed‐Dose Combination: A Review in Patients With Type 2 Diabetes</article-title>,” <source>Expert Opinion on Pharmacotherapy</source>
+<volume>17</volume> (<year>2016</year>): <fpage>2471</fpage>–<lpage>2477</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/14656566.2016.1258062</pub-id><pub-id pub-id-type="pmid">27819159</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jdb70273-cit-0030">
+<string-name name-style="western">
+<given-names>H.‐U.</given-names>
+<surname>Häring</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Merker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Seewaldt‐Becker</surname>
+</string-name>, et al., “<article-title>Empagliflozin as Add‐On to Metformin in Patients With Type 2 Diabetes: A 24‐Week, Randomized, Double‐Blind, Placebo‐Controlled Trial</article-title>,” <source>Diabetes Care</source>
+<volume>37</volume> (<year>2014</year>): <fpage>1650</fpage>–<lpage>1659</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/dc13-2105</pub-id><pub-id pub-id-type="pmid">24722494</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jdb70273-cit-0031">
+<string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Inzucchi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Davies</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Khunti</surname>
+</string-name>, et al., “<article-title>Empagliflozin Treatment Effects Across Categories of Baseline HbA1c, Body Weight and Blood Pressure as an Add‐On to Metformin in Patients With Type 2 Diabetes</article-title>,” <source>Diabetes, Obesity &amp; Metabolism</source>
+<volume>23</volume> (<year>2021</year>): <fpage>425</fpage>–<lpage>433</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/dom.14234</pub-id><pub-id pub-id-type="pmcid">PMC7839733</pub-id><pub-id pub-id-type="pmid">33084149</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jdb70273-cit-0032">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ozcelik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Celik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Vural</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Aydin</surname>
+</string-name>, “<article-title>The Effect of Low and High Dose Empagliflozin on HbA1c and Lipid Profile in Type 2 Diabetes Mellitus: A Real‐World Data</article-title>,” <source>Northern Clinics of Istanbul</source>
+<volume>7</volume> (<year>2020</year>): <fpage>167</fpage>–<lpage>173</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.14744/nci.2019.22697</pub-id><pub-id pub-id-type="pmcid">PMC7117635</pub-id><pub-id pub-id-type="pmid">32259039</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jdb70273-cit-0033">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Yuan</surname>
+</string-name>, “<article-title>The Association Between Sarcopenia and Diabetes: From Pathophysiology Mechanism to Therapeutic Strategy</article-title>,” <source>Diabetes, Metabolic Syndrome and Obesity: Targets and Therapy</source>
+<volume>16</volume> (<year>2023</year>): <fpage>1541</fpage>–<lpage>1554</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2147/DMSO.S410834</pub-id><pub-id pub-id-type="pmcid">PMC10239259</pub-id><pub-id pub-id-type="pmid">37275941</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jdb70273-cit-0034">
+<string-name name-style="western">
+<given-names>F. A.</given-names>
+<surname>Alfaro‐Alvarado</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. V.</given-names>
+<surname>Rosas‐Barrientos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Ocharan‐Hernández</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Díaz‐Chiguer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Vargas‐De‐León</surname>
+</string-name>, “<article-title>Association Between Sarcopenia and Poor Glycemic Control in Older Adults With Type 2 Diabetes Mellitus</article-title>,” <source>Diseases</source>
+<volume>11</volume> (<year>2023</year>): <fpage>11</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/diseases11040175</pub-id><pub-id pub-id-type="pmcid">PMC10743183</pub-id><pub-id pub-id-type="pmid">38131980</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jdb70273-cit-0035">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>Pathogenesis and Comprehensive Treatment Strategies of Sarcopenia in Elderly Patients With Type 2 Diabetes Mellitus</article-title>,” <source>Frontiers in Endocrinology</source>
+<volume>14</volume> (<year>2024</year>): <elocation-id>1263650</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fendo.2023.1263650</pub-id><pub-id pub-id-type="pmcid">PMC10801049</pub-id><pub-id pub-id-type="pmid">38260146</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jdb70273-cit-0036">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Janić</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Janež</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Šabović</surname>
+</string-name>, et al., “<article-title>Glucometabolic Efficacy of the Empagliflozin/Metformin Combination in People With Type 1 Diabetes and Increased Cardiovascular Risk: A Sub‐Analysis of a Pilot Randomized Controlled Trial</article-title>,” <source>Journal of Clinical Medicine</source>
+<volume>13</volume> (<year>2024</year>): <elocation-id>6860</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jcm13226860</pub-id><pub-id pub-id-type="pmcid">PMC11594502</pub-id><pub-id pub-id-type="pmid">39598003</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jdb70273-cit-0037">
+<string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>van der Aa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A. J.</given-names>
+<surname>Elst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. M. W.</given-names>
+<surname>van de Garde</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. G. A. H.</given-names>
+<surname>van Mil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A. J.</given-names>
+<surname>Knibbe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. M. J.</given-names>
+<surname>van der Vorst</surname>
+</string-name>, “<article-title>Long‐Term Treatment With Metformin in Obese, Insulin‐Resistant Adolescents: Results of a Randomized Double‐Blinded Placebo‐Controlled Trial</article-title>,” <source>Nutrition &amp; Diabetes</source>
+<volume>6</volume> (<year>2016</year>): <elocation-id>e228</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nutd.2016.37</pub-id><pub-id pub-id-type="pmcid">PMC5022149</pub-id><pub-id pub-id-type="pmid">27571249</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="jdb70273-cit-0038">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Riddle</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Vlajnic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Zhou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rosenstock</surname>
+</string-name>, “<article-title>Baseline HbA1c Predicts Attainment of 7.0% HbA1c Target With Structured Titration of Insulin Glargine in Type 2 Diabetes: A Patient‐Level Analysis of 12 Studies</article-title>,” <source>Diabetes, Obesity and Metabolism</source>
+<volume>15</volume> (<year>2013</year>): <fpage>819</fpage>–<lpage>825</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/dom.12096</pub-id><pub-id pub-id-type="pmid">23489438</pub-id></mixed-citation></ref><ref id="jdb70273-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="jdb70273-cit-0039">
+<string-name name-style="western">
+<given-names>W. T.</given-names>
+<surname>Garvey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Cohen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. M.</given-names>
+<surname>Butera</surname>
+</string-name>, et al., “<article-title>Association of Baseline Factors With Glycemic Outcomes in GRADE: A Comparative Effectiveness Randomized Clinical Trial</article-title>,” <source>Diabetes Care</source>
+<volume>47</volume> (<year>2024</year>): <fpage>562</fpage>–<lpage>570</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2337/dc23-1782</pub-id><pub-id pub-id-type="pmcid">PMC10973909</pub-id><pub-id pub-id-type="pmid">38285957</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,301 @@
+query_id,category,answerable,stage,item_count,document_count,abstained,answerability_correct,document_ids,chunk_ids,document_hit,document_recall,passage_hit,passage_recall,complete_document_coverage
+Q001,exact,True,selected_evidence,3,3,0,1,"[""NCT03914326"", ""PMC13301239"", ""PMC13751725""]","[""NCT03914326_results_participantFlowModule_0"", ""PMC13301239_body_2_180"", ""PMC13751725_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q001,exact,True,extracted_claims,1,1,0,1,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q001,exact,True,quality_filtered,1,1,0,1,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q001,exact,True,additional_evidence,14,10,0,1,"[""NCT03914326"", ""PMC11410837"", ""PMC13644152"", ""PMC13658941"", ""PMC13706158"", ""PMC13730995"", ""PMC13751725"", ""PMC13807416"", ""PMC13863169"", ""PMC9840940""]","[""NCT03914326_results_outcomeMeasuresModule_15120"", ""PMC11410837_page_13_720"", ""PMC11410837_page_3_900"", ""PMC13644152_body_11_1800"", ""PMC13644152_body_11_1980"", ""PMC13658941_body_0_0"", ""PMC13706158_body_2_540"", ""PMC13730995_abstract_0"", ""PMC13730995_abstract_360"", ""PMC13730995_body_1_900"", ""PMC13751725_body_0_720"", ""PMC13807416_body_4_0"", ""PMC13863169_body_1_0"", ""PMC9840940_page_7_0""]",1.0,1.0,0.0,0.0,1.0
+Q001,exact,True,verified_findings,1,1,0,1,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q001,exact,True,final_answer,1,1,0,1,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q002,exact,True,selected_evidence,6,5,0,1,"[""PMC13301239"", ""PMC13657616"", ""PMC13751725"", ""PMC13764980"", ""PMC9840940""]","[""PMC13301239_body_4_0"", ""PMC13657616_body_1_900"", ""PMC13751725_body_2_2160"", ""PMC13764980_body_2_0"", ""PMC9840940_page_1_720"", ""PMC9840940_page_8_0""]",1.0,1.0,0.0,0.0,1.0
+Q002,exact,True,extracted_claims,3,2,0,1,"[""PMC13301239"", ""PMC13764980""]","[""PMC13301239_body_4_0"", ""PMC13764980_body_2_0""]",1.0,1.0,0.0,0.0,1.0
+Q002,exact,True,quality_filtered,2,2,0,1,"[""PMC13301239"", ""PMC13764980""]","[""PMC13301239_body_4_0"", ""PMC13764980_body_2_0""]",1.0,1.0,0.0,0.0,1.0
+Q002,exact,True,additional_evidence,25,11,0,1,"[""PMC13301239"", ""PMC13617391"", ""PMC13657616"", ""PMC13658941"", ""PMC13706158"", ""PMC13727606"", ""PMC13730995"", ""PMC13751725"", ""PMC13764980"", ""PMC13863169"", ""PMC9840940""]","[""PMC13301239_abstract_0"", ""PMC13301239_abstract_180"", ""PMC13301239_body_0_900"", ""PMC13301239_body_2_0"", ""PMC13301239_body_3_1620"", ""PMC13617391_abstract_180"", ""PMC13617391_body_2_720"", ""PMC13657616_body_0_360"", ""PMC13658941_abstract_180"", ""PMC13658941_body_1_540"", ""PMC13658941_body_3_3420"", ""PMC13706158_abstract_0"", ""PMC13727606_body_2_6480"", ""PMC13730995_body_1_180"", ""PMC13730995_body_2_0"", ""PMC13751725_abstract_180"", ""PMC13751725_body_4_0"", ""PMC13764980_body_1_0"", ""PMC13764980_body_2_4140"", ""PMC13863169_body_1_900"", ""PMC13863169_body_2_1260"", ""PMC13863169_body_3_360"", ""PMC9840940_page_1_360"", ""PMC9840940_page_2_0"", ""PMC9840940_page_9_1260""]",1.0,1.0,1.0,1.0,1.0
+Q002,exact,True,verified_findings,4,2,0,1,"[""PMC13301239"", ""PMC13764980""]","[""PMC13301239_body_0_900"", ""PMC13301239_body_4_0"", ""PMC13764980_body_2_0""]",1.0,1.0,0.0,0.0,1.0
+Q002,exact,True,final_answer,4,2,0,1,"[""PMC13301239"", ""PMC13764980""]","[""PMC13301239_body_0_900"", ""PMC13301239_body_4_0"", ""PMC13764980_body_2_0""]",1.0,1.0,0.0,0.0,1.0
+Q003,exact,True,selected_evidence,6,5,0,1,"[""PMC13301239"", ""PMC13404957"", ""PMC13658941"", ""PMC13706158"", ""PMC13764980""]","[""PMC13301239_body_1_540"", ""PMC13404957_body_2_180"", ""PMC13404957_body_3_720"", ""PMC13658941_body_1_0"", ""PMC13706158_body_2_1440"", ""PMC13764980_body_3_2160""]",1.0,1.0,0.0,0.0,1.0
+Q003,exact,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q003,exact,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q003,exact,True,additional_evidence,23,12,0,1,"[""NCT04560998"", ""PMC13404957"", ""PMC13493274"", ""PMC13629291"", ""PMC13644152"", ""PMC13658941"", ""PMC13706158"", ""PMC13730995"", ""PMC13764980"", ""PMC13807416"", ""PMC13859439"", ""PMC8510986""]","[""NCT04560998_protocol_identificationModule_0"", ""PMC13404957_body_0_540"", ""PMC13404957_body_13_2520"", ""PMC13493274_body_4_0"", ""PMC13629291_body_6_0"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13658941_abstract_0"", ""PMC13706158_body_0_540"", ""PMC13706158_body_2_720"", ""PMC13730995_body_10_540"", ""PMC13764980_body_0_720"", ""PMC13764980_body_12_0"", ""PMC13764980_body_2_1980"", ""PMC13807416_body_1_5400"", ""PMC13859439_body_10_0"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",1.0,1.0,0.0,0.0,1.0
+Q003,exact,True,verified_findings,1,1,0,1,"[""PMC13706158""]","[""PMC13706158_body_0_540""]",1.0,1.0,0.0,0.0,1.0
+Q003,exact,True,final_answer,1,1,0,1,"[""PMC13706158""]","[""PMC13706158_body_0_540""]",1.0,1.0,0.0,0.0,1.0
+Q004,exact,True,selected_evidence,6,6,0,1,"[""NCT03010683"", ""PMC13493274"", ""PMC13629291"", ""PMC13666335"", ""PMC13751725"", ""PMC13756269""]","[""NCT03010683_protocol_armsInterventionsModule_0"", ""PMC13493274_abstract_360"", ""PMC13629291_body_3_1080"", ""PMC13666335_body_3_720"", ""PMC13751725_body_3_360"", ""PMC13756269_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q004,exact,True,extracted_claims,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q004,exact,True,quality_filtered,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q004,exact,True,additional_evidence,25,12,0,1,"[""NCT03010683"", ""PMC13461527"", ""PMC13493274"", ""PMC13629291"", ""PMC13644152"", ""PMC13658931"", ""PMC13658941"", ""PMC13751725"", ""PMC13756269"", ""PMC13764980"", ""PMC5647555"", ""PMC8510986""]","[""NCT03010683_results_baselineCharacteristicsModule_0"", ""NCT03010683_results_participantFlowModule_0"", ""PMC13461527_body_15_1080"", ""PMC13461527_body_15_3420"", ""PMC13461527_body_15_4320"", ""PMC13493274_abstract_180"", ""PMC13493274_body_12_1260"", ""PMC13629291_body_13_2700"", ""PMC13629291_body_1_180"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13658931_body_5_0"", ""PMC13658931_body_7_0"", ""PMC13658931_body_8_0"", ""PMC13658941_abstract_0"", ""PMC13658941_body_1_0"", ""PMC13658941_body_3_1620"", ""PMC13751725_body_11_2160"", ""PMC13756269_body_5_0"", ""PMC13764980_body_12_0"", ""PMC5647555_page_17_1080"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",1.0,1.0,1.0,1.0,1.0
+Q004,exact,True,verified_findings,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q004,exact,True,final_answer,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q005,exact,True,selected_evidence,3,3,0,1,"[""PMC13666335"", ""PMC13756269"", ""PMC5647555""]","[""PMC13666335_body_2_3420"", ""PMC13756269_body_3_1800"", ""PMC5647555_page_9_900""]",1.0,1.0,0.0,0.0,1.0
+Q005,exact,True,extracted_claims,1,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_3_1800""]",1.0,1.0,0.0,0.0,1.0
+Q005,exact,True,quality_filtered,1,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_3_1800""]",1.0,1.0,0.0,0.0,1.0
+Q005,exact,True,additional_evidence,15,7,0,1,"[""PMC13461527"", ""PMC13635304"", ""PMC13644152"", ""PMC13666335"", ""PMC13756269"", ""PMC5647555"", ""PMC8510986""]","[""PMC13461527_body_3_3780"", ""PMC13461527_body_3_3960"", ""PMC13461527_body_3_4140"", ""PMC13635304_body_2_4140"", ""PMC13635304_body_2_4320"", ""PMC13635304_body_3_180"", ""PMC13644152_body_10_3060"", ""PMC13644152_body_10_4140"", ""PMC13666335_abstract_180"", ""PMC13756269_abstract_0"", ""PMC13756269_abstract_180"", ""PMC13756269_body_3_2340"", ""PMC5647555_page_13_180"", ""PMC5647555_page_16_720"", ""PMC8510986_page_4_180""]",1.0,1.0,0.0,0.0,1.0
+Q005,exact,True,verified_findings,1,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_3_1800""]",1.0,1.0,0.0,0.0,1.0
+Q005,exact,True,final_answer,1,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_3_1800""]",1.0,1.0,0.0,0.0,1.0
+Q006,exact,True,selected_evidence,5,5,0,1,"[""PMC13493274"", ""PMC13617391"", ""PMC13658931"", ""PMC13763589"", ""PMC13863169""]","[""PMC13493274_body_1_1800"", ""PMC13617391_body_3_180"", ""PMC13658931_body_3_1440"", ""PMC13763589_body_2_0"", ""PMC13863169_body_1_1440""]",1.0,1.0,0.0,0.0,1.0
+Q006,exact,True,extracted_claims,2,1,0,1,"[""PMC13493274""]","[""PMC13493274_body_1_1800""]",0.0,0.0,0.0,0.0,0.0
+Q006,exact,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q006,exact,True,additional_evidence,23,9,0,1,"[""PMC13493274"", ""PMC13617391"", ""PMC13629291"", ""PMC13644152"", ""PMC13658931"", ""PMC13719707"", ""PMC13763589"", ""PMC13863169"", ""PMC9840940""]","[""PMC13493274_body_1_0"", ""PMC13493274_body_1_180"", ""PMC13617391_body_3_0"", ""PMC13617391_body_3_360"", ""PMC13629291_body_1_180"", ""PMC13629291_body_2_4140"", ""PMC13629291_body_3_1260"", ""PMC13629291_body_3_1800"", ""PMC13644152_body_10_1980"", ""PMC13644152_body_10_4860"", ""PMC13658931_body_3_1620"", ""PMC13658931_body_3_1800"", ""PMC13658931_body_4_2700"", ""PMC13658931_body_4_2880"", ""PMC13719707_body_3_1080"", ""PMC13763589_body_2_1980"", ""PMC13863169_body_2_2340"", ""PMC13863169_body_3_0"", ""PMC13863169_body_3_180"", ""PMC9840940_page_6_720""]",1.0,1.0,0.0,0.0,1.0
+Q006,exact,True,verified_findings,3,2,0,1,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q006,exact,True,final_answer,3,2,0,1,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q007,exact,True,selected_evidence,6,5,0,1,"[""PMC13301239"", ""PMC13404957"", ""PMC13658941"", ""PMC13706158"", ""PMC13764980""]","[""PMC13301239_body_1_540"", ""PMC13404957_body_2_180"", ""PMC13404957_body_3_720"", ""PMC13658941_body_1_0"", ""PMC13706158_body_2_1440"", ""PMC13764980_body_3_2160""]",1.0,1.0,0.0,0.0,1.0
+Q007,exact,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q007,exact,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q007,exact,True,additional_evidence,23,12,0,1,"[""NCT04560998"", ""PMC13404957"", ""PMC13493274"", ""PMC13629291"", ""PMC13644152"", ""PMC13658941"", ""PMC13706158"", ""PMC13730995"", ""PMC13764980"", ""PMC13807416"", ""PMC13859439"", ""PMC8510986""]","[""NCT04560998_protocol_identificationModule_0"", ""PMC13404957_body_0_540"", ""PMC13404957_body_13_2520"", ""PMC13493274_body_4_0"", ""PMC13629291_body_6_0"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13658941_abstract_0"", ""PMC13706158_body_0_540"", ""PMC13706158_body_2_720"", ""PMC13730995_body_10_540"", ""PMC13764980_body_0_720"", ""PMC13764980_body_12_0"", ""PMC13764980_body_2_1980"", ""PMC13807416_body_1_5400"", ""PMC13859439_body_10_0"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",1.0,1.0,0.0,0.0,1.0
+Q007,exact,True,verified_findings,1,1,0,1,"[""PMC13706158""]","[""PMC13706158_body_0_540""]",1.0,1.0,0.0,0.0,1.0
+Q007,exact,True,final_answer,1,1,0,1,"[""PMC13706158""]","[""PMC13706158_body_0_540""]",1.0,1.0,0.0,0.0,1.0
+Q008,exact,True,selected_evidence,3,3,0,1,"[""PMC13404957"", ""PMC13617391"", ""PMC13719707""]","[""PMC13404957_body_2_1260"", ""PMC13617391_body_1_1440"", ""PMC13719707_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q008,exact,True,extracted_claims,1,1,0,1,"[""PMC13719707""]","[""PMC13719707_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q008,exact,True,quality_filtered,1,1,0,1,"[""PMC13719707""]","[""PMC13719707_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q008,exact,True,additional_evidence,13,6,0,1,"[""PMC13567893"", ""PMC13635304"", ""PMC13719707"", ""PMC13727606"", ""PMC13763589"", ""PMC13863169""]","[""PMC13567893_body_2_2700"", ""PMC13635304_abstract_180"", ""PMC13635304_body_1_2880"", ""PMC13635304_body_2_4320"", ""PMC13719707_body_0_0"", ""PMC13719707_body_2_540"", ""PMC13727606_body_0_0"", ""PMC13727606_body_0_180"", ""PMC13727606_body_5_0"", ""PMC13763589_abstract_180"", ""PMC13763589_body_1_1260"", ""PMC13763589_body_2_1620"", ""PMC13863169_body_1_1440""]",1.0,1.0,0.0,0.0,1.0
+Q008,exact,True,verified_findings,1,1,0,1,"[""PMC13719707""]","[""PMC13719707_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q008,exact,True,final_answer,1,1,0,1,"[""PMC13719707""]","[""PMC13719707_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q009,exact,True,selected_evidence,3,3,0,1,"[""PMC13764980"", ""PMC13807416"", ""PMC9840940""]","[""PMC13764980_body_2_720"", ""PMC13807416_body_2_4320"", ""PMC9840940_page_7_0""]",1.0,1.0,0.0,0.0,1.0
+Q009,exact,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q009,exact,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q009,exact,True,additional_evidence,14,10,0,1,"[""PMC11410837"", ""PMC13301239"", ""PMC13404957"", ""PMC13553360"", ""PMC13644152"", ""PMC13658941"", ""PMC13719707"", ""PMC13727606"", ""PMC13751725"", ""PMC13807416""]","[""PMC11410837_page_13_720"", ""PMC13301239_body_0_900"", ""PMC13404957_body_0_360"", ""PMC13404957_body_0_540"", ""PMC13553360_body_1_1800"", ""PMC13644152_body_1_0"", ""PMC13644152_body_3_0"", ""PMC13644152_body_5_0"", ""PMC13658941_body_0_0"", ""PMC13719707_body_0_0"", ""PMC13727606_body_0_0"", ""PMC13751725_body_2_0"", ""PMC13807416_abstract_180"", ""PMC13807416_body_2_4140""]",1.0,1.0,0.0,0.0,1.0
+Q009,exact,True,verified_findings,2,1,0,1,"[""PMC13301239""]","[""PMC13301239_body_0_900""]",0.0,0.0,0.0,0.0,0.0
+Q009,exact,True,final_answer,2,1,0,1,"[""PMC13301239""]","[""PMC13301239_body_0_900""]",0.0,0.0,0.0,0.0,0.0
+Q010,exact,True,selected_evidence,3,3,0,1,"[""NCT03914326"", ""PMC13730995"", ""PMC13751725""]","[""NCT03914326_results_participantFlowModule_0"", ""PMC13730995_body_0_180"", ""PMC13751725_abstract_180""]",1.0,1.0,0.0,0.0,1.0
+Q010,exact,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q010,exact,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q010,exact,True,additional_evidence,13,9,0,1,"[""PMC11410837"", ""PMC13706158"", ""PMC13730995"", ""PMC13751725"", ""PMC13756269"", ""PMC13764980"", ""PMC13807416"", ""PMC8510986"", ""PMC9840940""]","[""PMC11410837_page_14_1080"", ""PMC11410837_page_16_1620"", ""PMC13706158_abstract_0"", ""PMC13730995_body_10_1080"", ""PMC13730995_body_1_900"", ""PMC13751725_abstract_0"", ""PMC13751725_body_3_0"", ""PMC13756269_body_1_720"", ""PMC13756269_body_2_0"", ""PMC13764980_body_2_360"", ""PMC13807416_body_0_1260"", ""PMC8510986_page_11_2520"", ""PMC9840940_page_7_0""]",1.0,1.0,1.0,1.0,1.0
+Q010,exact,True,verified_findings,2,1,0,1,"[""PMC13751725""]","[""PMC13751725_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q010,exact,True,final_answer,2,1,0,1,"[""PMC13751725""]","[""PMC13751725_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q011,semantic,True,selected_evidence,1,1,0,1,"[""PMC13737824""]","[""PMC13737824_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q011,semantic,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q011,semantic,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q011,semantic,True,additional_evidence,14,8,0,1,"[""NCT03010683"", ""PMC13461527"", ""PMC13629291"", ""PMC13658931"", ""PMC13737824"", ""PMC13756269"", ""PMC13807416"", ""PMC13859439""]","[""NCT03010683_results_outcomeMeasuresModule_2340"", ""PMC13461527_body_3_3960"", ""PMC13461527_body_3_4140"", ""PMC13629291_body_0_360"", ""PMC13629291_body_13_1440"", ""PMC13629291_body_13_720"", ""PMC13658931_body_3_3240"", ""PMC13737824_abstract_0"", ""PMC13737824_abstract_180"", ""PMC13756269_body_4_900"", ""PMC13807416_body_2_5040"", ""PMC13859439_body_1_0"", ""PMC13859439_body_1_900"", ""PMC13859439_body_3_720""]",1.0,1.0,1.0,1.0,1.0
+Q011,semantic,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q011,semantic,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q012,semantic,True,selected_evidence,3,3,0,1,"[""PMC11410837"", ""PMC13404957"", ""PMC13764980""]","[""PMC11410837_page_13_720"", ""PMC13404957_body_3_540"", ""PMC13764980_body_4_0""]",1.0,1.0,0.0,0.0,1.0
+Q012,semantic,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q012,semantic,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q012,semantic,True,additional_evidence,14,11,0,1,"[""PMC11410837"", ""PMC13553360"", ""PMC13627872"", ""PMC13635304"", ""PMC13658931"", ""PMC13727606"", ""PMC13751725"", ""PMC13756269"", ""PMC13764980"", ""PMC5647555"", ""PMC8510986""]","[""PMC11410837_page_3_1080"", ""PMC13553360_body_4_0"", ""PMC13627872_body_3_900"", ""PMC13635304_body_3_720"", ""PMC13658931_body_0_0"", ""PMC13658931_body_8_0"", ""PMC13727606_body_4_720"", ""PMC13751725_body_3_360"", ""PMC13756269_body_1_360"", ""PMC13764980_body_2_3420"", ""PMC13764980_body_3_1980"", ""PMC5647555_page_16_0"", ""PMC8510986_page_1_720"", ""PMC8510986_page_7_0""]",1.0,1.0,0.0,0.0,1.0
+Q012,semantic,True,verified_findings,1,1,0,1,"[""PMC11410837""]","[""PMC11410837_page_3_1080""]",0.0,0.0,0.0,0.0,0.0
+Q012,semantic,True,final_answer,1,1,0,1,"[""PMC11410837""]","[""PMC11410837_page_3_1080""]",0.0,0.0,0.0,0.0,0.0
+Q013,semantic,True,selected_evidence,3,3,0,1,"[""PMC13627872"", ""PMC13727606"", ""PMC8510986""]","[""PMC13627872_body_3_180"", ""PMC13727606_body_1_360"", ""PMC8510986_page_4_900""]",1.0,1.0,0.0,0.0,1.0
+Q013,semantic,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q013,semantic,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q013,semantic,True,additional_evidence,14,9,0,1,"[""PMC13410780"", ""PMC13627872"", ""PMC13657616"", ""PMC13719707"", ""PMC13727606"", ""PMC13737824"", ""PMC13763589"", ""PMC13838263"", ""PMC8510986""]","[""PMC13410780_body_0_540"", ""PMC13410780_body_0_720"", ""PMC13627872_abstract_360"", ""PMC13627872_body_2_2160"", ""PMC13627872_body_3_0"", ""PMC13657616_body_3_0"", ""PMC13719707_body_0_180"", ""PMC13727606_body_1_180"", ""PMC13737824_body_2_1260"", ""PMC13763589_body_2_1800"", ""PMC13763589_body_3_180"", ""PMC13763589_body_3_360"", ""PMC13838263_body_2_6480"", ""PMC8510986_page_10_180""]",1.0,1.0,1.0,1.0,1.0
+Q013,semantic,True,verified_findings,1,1,0,1,"[""PMC13727606""]","[""PMC13727606_body_1_180""]",0.0,0.0,0.0,0.0,0.0
+Q013,semantic,True,final_answer,1,1,0,1,"[""PMC13727606""]","[""PMC13727606_body_1_180""]",0.0,0.0,0.0,0.0,0.0
+Q014,semantic,True,selected_evidence,3,3,0,1,"[""PMC13410780"", ""PMC13727606"", ""PMC13863169""]","[""PMC13410780_abstract_0"", ""PMC13727606_body_1_180"", ""PMC13863169_body_3_540""]",1.0,1.0,0.0,0.0,1.0
+Q014,semantic,True,extracted_claims,3,2,0,1,"[""PMC13727606"", ""PMC13863169""]","[""PMC13727606_body_1_180"", ""PMC13863169_body_3_540""]",0.0,0.0,0.0,0.0,0.0
+Q014,semantic,True,quality_filtered,2,2,0,1,"[""PMC13727606"", ""PMC13863169""]","[""PMC13727606_body_1_180"", ""PMC13863169_body_3_540""]",0.0,0.0,0.0,0.0,0.0
+Q014,semantic,True,additional_evidence,13,8,0,1,"[""PMC13404957"", ""PMC13410780"", ""PMC13553360"", ""PMC13617391"", ""PMC13627872"", ""PMC13657616"", ""PMC13751725"", ""PMC13764980""]","[""PMC13404957_body_0_180"", ""PMC13404957_body_3_360"", ""PMC13410780_body_0_720"", ""PMC13410780_body_0_900"", ""PMC13553360_body_3_180"", ""PMC13617391_body_3_1440"", ""PMC13617391_body_3_720"", ""PMC13627872_body_3_720"", ""PMC13657616_body_3_0"", ""PMC13751725_body_3_360"", ""PMC13764980_body_2_4680"", ""PMC13764980_body_2_5040"", ""PMC13764980_body_3_540""]",1.0,1.0,0.0,0.0,1.0
+Q014,semantic,True,verified_findings,2,2,0,1,"[""PMC13727606"", ""PMC13863169""]","[""PMC13727606_body_1_180"", ""PMC13863169_body_3_540""]",0.0,0.0,0.0,0.0,0.0
+Q014,semantic,True,final_answer,2,2,0,1,"[""PMC13727606"", ""PMC13863169""]","[""PMC13727606_body_1_180"", ""PMC13863169_body_3_540""]",0.0,0.0,0.0,0.0,0.0
+Q015,semantic,True,selected_evidence,2,2,0,1,"[""PMC13410780"", ""PMC13859439""]","[""PMC13410780_body_0_180"", ""PMC13859439_abstract_180""]",1.0,1.0,1.0,1.0,1.0
+Q015,semantic,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q015,semantic,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q015,semantic,True,additional_evidence,13,8,0,1,"[""PMC13301239"", ""PMC13410780"", ""PMC13553360"", ""PMC13617391"", ""PMC13737824"", ""PMC13764980"", ""PMC13807416"", ""PMC13859439""]","[""PMC13301239_body_3_1260"", ""PMC13301239_body_3_1440"", ""PMC13301239_body_3_900"", ""PMC13410780_body_0_360"", ""PMC13410780_body_0_720"", ""PMC13553360_body_2_1440"", ""PMC13617391_body_0_540"", ""PMC13737824_body_4_0"", ""PMC13764980_body_2_4680"", ""PMC13764980_body_3_0"", ""PMC13807416_body_0_0"", ""PMC13859439_abstract_0"", ""PMC13859439_body_1_0""]",1.0,1.0,0.0,0.0,1.0
+Q015,semantic,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q015,semantic,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q016,semantic,True,selected_evidence,3,3,0,1,"[""PMC13493274"", ""PMC13629291"", ""PMC13666335""]","[""PMC13493274_body_3_720"", ""PMC13629291_abstract_360"", ""PMC13666335_body_2_720""]",0.0,0.0,0.0,0.0,0.0
+Q016,semantic,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q016,semantic,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q016,semantic,True,additional_evidence,12,6,0,1,"[""PMC13461527"", ""PMC13629291"", ""PMC13635304"", ""PMC13666335"", ""PMC13756269"", ""PMC5647555""]","[""PMC13461527_body_3_3960"", ""PMC13461527_body_3_4140"", ""PMC13461527_body_3_4320"", ""PMC13629291_body_3_540"", ""PMC13629291_body_3_900"", ""PMC13635304_body_2_3780"", ""PMC13666335_abstract_180"", ""PMC13666335_body_3_0"", ""PMC13756269_abstract_180"", ""PMC13756269_body_1_720"", ""PMC13756269_body_4_360"", ""PMC5647555_page_9_1080""]",1.0,1.0,0.0,0.0,1.0
+Q016,semantic,True,verified_findings,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_1_720"", ""PMC13756269_body_4_360""]",1.0,1.0,0.0,0.0,1.0
+Q016,semantic,True,final_answer,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_1_720"", ""PMC13756269_body_4_360""]",1.0,1.0,0.0,0.0,1.0
+Q017,semantic,True,selected_evidence,3,3,0,1,"[""PMC13617391"", ""PMC13727606"", ""PMC13763589""]","[""PMC13617391_body_2_2160"", ""PMC13727606_body_4_2160"", ""PMC13763589_body_3_1440""]",0.0,0.0,0.0,0.0,0.0
+Q017,semantic,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q017,semantic,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q017,semantic,True,additional_evidence,12,9,0,1,"[""PMC13410780"", ""PMC13567893"", ""PMC13627872"", ""PMC13658931"", ""PMC13658941"", ""PMC13730995"", ""PMC13764980"", ""PMC13859439"", ""PMC13863169""]","[""PMC13410780_body_3_1440"", ""PMC13567893_body_13_180"", ""PMC13627872_body_11_0"", ""PMC13627872_body_15_0"", ""PMC13658931_abstract_0"", ""PMC13658931_abstract_360"", ""PMC13658931_body_0_360"", ""PMC13658941_body_14_360"", ""PMC13730995_body_3_1620"", ""PMC13764980_body_3_1620"", ""PMC13859439_body_6_0"", ""PMC13863169_body_1_900""]",1.0,1.0,0.0,0.0,1.0
+Q017,semantic,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q017,semantic,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q018,semantic,True,selected_evidence,6,6,0,1,"[""PMC11410837"", ""PMC13567893"", ""PMC13617391"", ""PMC13627872"", ""PMC13719707"", ""PMC13727606""]","[""PMC11410837_page_15_720"", ""PMC13567893_body_3_720"", ""PMC13617391_body_4_0"", ""PMC13627872_body_3_0"", ""PMC13719707_body_3_5220"", ""PMC13727606_body_3_2160""]",1.0,1.0,0.0,0.0,1.0
+Q018,semantic,True,extracted_claims,5,2,0,1,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q018,semantic,True,quality_filtered,5,2,0,1,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q018,semantic,True,additional_evidence,25,11,0,1,"[""PMC13404957"", ""PMC13410780"", ""PMC13493274"", ""PMC13567893"", ""PMC13629291"", ""PMC13644152"", ""PMC13719707"", ""PMC13727606"", ""PMC13764980"", ""PMC13859439"", ""PMC8510986""]","[""PMC13404957_body_0_540"", ""PMC13404957_body_3_0"", ""PMC13410780_body_1_0"", ""PMC13493274_body_12_1260"", ""PMC13493274_body_4_0"", ""PMC13567893_body_0_0"", ""PMC13567893_body_2_3420"", ""PMC13629291_body_6_0"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13644152_body_9_0"", ""PMC13719707_body_1_360"", ""PMC13719707_body_3_4860"", ""PMC13727606_body_2_2160"", ""PMC13727606_body_3_1440"", ""PMC13764980_body_12_0"", ""PMC13859439_body_10_0"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",1.0,1.0,0.0,0.0,1.0
+Q018,semantic,True,verified_findings,5,2,0,1,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q018,semantic,True,final_answer,5,2,0,1,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q019,semantic,True,selected_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q019,semantic,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q019,semantic,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q019,semantic,True,additional_evidence,15,8,0,1,"[""PMC13406231"", ""PMC13553360"", ""PMC13635304"", ""PMC13658931"", ""PMC13719707"", ""PMC13737824"", ""PMC13764980"", ""PMC5647555""]","[""PMC13406231_abstract_180"", ""PMC13406231_body_3_0"", ""PMC13406231_body_3_2340"", ""PMC13553360_body_1_720"", ""PMC13635304_body_0_180"", ""PMC13635304_body_1_900"", ""PMC13658931_body_3_3420"", ""PMC13719707_body_0_180"", ""PMC13737824_abstract_180"", ""PMC13737824_abstract_360"", ""PMC13737824_body_3_1260"", ""PMC13764980_body_2_4680"", ""PMC13764980_body_2_5040"", ""PMC13764980_body_2_5400"", ""PMC5647555_page_9_1080""]",1.0,1.0,1.0,1.0,1.0
+Q019,semantic,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q019,semantic,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q020,semantic,True,selected_evidence,6,6,0,1,"[""PMC13301239"", ""PMC13404957"", ""PMC13657616"", ""PMC13658931"", ""PMC13764980"", ""PMC8510986""]","[""PMC13301239_body_1_540"", ""PMC13404957_body_3_720"", ""PMC13657616_body_2_900"", ""PMC13658931_body_4_1800"", ""PMC13764980_body_3_2160"", ""PMC8510986_page_5_360""]",1.0,1.0,0.0,0.0,1.0
+Q020,semantic,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q020,semantic,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q020,semantic,True,additional_evidence,25,14,0,1,"[""NCT02637037"", ""NCT04560998"", ""PMC13404957"", ""PMC13493274"", ""PMC13627872"", ""PMC13629291"", ""PMC13644152"", ""PMC13658931"", ""PMC13658941"", ""PMC13730995"", ""PMC13764980"", ""PMC13807416"", ""PMC13859439"", ""PMC8510986""]","[""NCT02637037_protocol_armsInterventionsModule_360"", ""NCT04560998_protocol_identificationModule_0"", ""PMC13404957_body_0_540"", ""PMC13404957_body_13_2520"", ""PMC13493274_body_4_0"", ""PMC13627872_body_1_180"", ""PMC13629291_body_13_2700"", ""PMC13629291_body_6_0"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13658931_body_4_1980"", ""PMC13658931_body_6_1440"", ""PMC13658941_abstract_0"", ""PMC13730995_body_10_540"", ""PMC13764980_body_0_720"", ""PMC13764980_body_12_0"", ""PMC13764980_body_2_1980"", ""PMC13807416_body_1_5400"", ""PMC13859439_body_10_0"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",0.0,0.0,0.0,0.0,0.0
+Q020,semantic,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q020,semantic,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q021,temporal,True,selected_evidence,3,3,0,1,"[""PMC13301239"", ""PMC13730995"", ""PMC13807416""]","[""PMC13301239_body_2_540"", ""PMC13730995_body_3_0"", ""PMC13807416_body_2_4860""]",1.0,1.0,0.0,0.0,1.0
+Q021,temporal,True,extracted_claims,1,1,0,1,"[""PMC13301239""]","[""PMC13301239_body_2_540""]",0.0,0.0,0.0,0.0,0.0
+Q021,temporal,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q021,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q021,temporal,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q021,temporal,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q022,temporal,True,selected_evidence,3,3,0,1,"[""PMC13617391"", ""PMC13763589"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13763589_body_2_1080"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q022,temporal,True,extracted_claims,3,2,0,1,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q022,temporal,True,quality_filtered,2,2,0,1,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q022,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q022,temporal,True,verified_findings,2,2,0,1,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q022,temporal,True,final_answer,2,2,0,1,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q023,temporal,True,selected_evidence,3,3,0,1,"[""PMC13567893"", ""PMC13727606"", ""PMC13763589""]","[""PMC13567893_body_2_2700"", ""PMC13727606_body_3_720"", ""PMC13763589_body_3_540""]",1.0,1.0,0.0,0.0,1.0
+Q023,temporal,True,extracted_claims,1,1,0,1,"[""PMC13567893""]","[""PMC13567893_body_2_2700""]",0.0,0.0,0.0,0.0,0.0
+Q023,temporal,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q023,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q023,temporal,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q023,temporal,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q024,temporal,True,selected_evidence,3,3,0,1,"[""PMC13461527"", ""PMC13635304"", ""PMC13666335""]","[""PMC13461527_body_3_3960"", ""PMC13635304_body_2_4320"", ""PMC13666335_body_3_1260""]",1.0,1.0,0.0,0.0,1.0
+Q024,temporal,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q024,temporal,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q024,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q024,temporal,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q024,temporal,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q025,temporal,True,selected_evidence,3,3,0,1,"[""PMC13657616"", ""PMC13807416"", ""PMC13838263""]","[""PMC13657616_body_1_900"", ""PMC13807416_body_1_5760"", ""PMC13838263_abstract_0""]",1.0,1.0,0.0,0.0,1.0
+Q025,temporal,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q025,temporal,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q025,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q025,temporal,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q025,temporal,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q026,temporal,True,selected_evidence,3,3,0,1,"[""PMC13301239"", ""PMC13658941"", ""PMC13730995""]","[""PMC13301239_body_2_180"", ""PMC13658941_body_3_180"", ""PMC13730995_body_2_1260""]",1.0,1.0,0.0,0.0,1.0
+Q026,temporal,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q026,temporal,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q026,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q026,temporal,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q026,temporal,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q027,temporal,True,selected_evidence,3,3,0,1,"[""PMC13301239"", ""PMC13730995"", ""PMC13751725""]","[""PMC13301239_body_3_1080"", ""PMC13730995_body_0_180"", ""PMC13751725_body_2_3240""]",1.0,1.0,0.0,0.0,1.0
+Q027,temporal,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q027,temporal,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q027,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q027,temporal,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q027,temporal,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q028,temporal,True,selected_evidence,3,3,0,1,"[""PMC13567893"", ""PMC13719707"", ""PMC13763589""]","[""PMC13567893_body_2_2700"", ""PMC13719707_body_3_2880"", ""PMC13763589_body_2_2520""]",1.0,1.0,0.0,0.0,1.0
+Q028,temporal,True,extracted_claims,2,2,0,1,"[""PMC13567893"", ""PMC13763589""]","[""PMC13567893_body_2_2700"", ""PMC13763589_body_2_2520""]",0.0,0.0,0.0,0.0,0.0
+Q028,temporal,True,quality_filtered,2,2,0,1,"[""PMC13567893"", ""PMC13763589""]","[""PMC13567893_body_2_2700"", ""PMC13763589_body_2_2520""]",0.0,0.0,0.0,0.0,0.0
+Q028,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q028,temporal,True,verified_findings,2,2,0,1,"[""PMC13567893"", ""PMC13763589""]","[""PMC13567893_body_2_2700"", ""PMC13763589_body_2_2520""]",0.0,0.0,0.0,0.0,0.0
+Q028,temporal,True,final_answer,2,2,0,1,"[""PMC13567893"", ""PMC13763589""]","[""PMC13567893_body_2_2700"", ""PMC13763589_body_2_2520""]",0.0,0.0,0.0,0.0,0.0
+Q029,temporal,True,selected_evidence,5,5,0,1,"[""PMC13627872"", ""PMC13657616"", ""PMC13706158"", ""PMC13763589"", ""PMC13764980""]","[""PMC13627872_body_3_0"", ""PMC13657616_abstract_360"", ""PMC13706158_body_1_360"", ""PMC13763589_body_1_0"", ""PMC13764980_body_2_4500""]",1.0,1.0,1.0,1.0,1.0
+Q029,temporal,True,extracted_claims,1,1,0,1,"[""PMC13657616""]","[""PMC13657616_abstract_360""]",1.0,1.0,1.0,1.0,1.0
+Q029,temporal,True,quality_filtered,1,1,0,1,"[""PMC13657616""]","[""PMC13657616_abstract_360""]",1.0,1.0,1.0,1.0,1.0
+Q029,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q029,temporal,True,verified_findings,1,1,0,1,"[""PMC13657616""]","[""PMC13657616_abstract_360""]",1.0,1.0,1.0,1.0,1.0
+Q029,temporal,True,final_answer,1,1,0,1,"[""PMC13657616""]","[""PMC13657616_abstract_360""]",1.0,1.0,1.0,1.0,1.0
+Q030,temporal,True,selected_evidence,3,3,0,1,"[""PMC13666335"", ""PMC13706158"", ""PMC13751725""]","[""PMC13666335_body_3_1440"", ""PMC13706158_body_3_1440"", ""PMC13751725_body_2_3420""]",0.0,0.0,0.0,0.0,0.0
+Q030,temporal,True,extracted_claims,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q030,temporal,True,quality_filtered,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q030,temporal,True,additional_evidence,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q030,temporal,True,verified_findings,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q030,temporal,True,final_answer,0,0,1,0,[],[],0.0,0.0,0.0,0.0,0.0
+Q031,relationship,True,selected_evidence,6,6,0,1,"[""PMC13301239"", ""PMC13617391"", ""PMC13730995"", ""PMC13763589"", ""PMC13807416"", ""PMC13863169""]","[""PMC13301239_body_4_0"", ""PMC13617391_body_3_360"", ""PMC13730995_body_3_0"", ""PMC13763589_body_2_0"", ""PMC13807416_body_2_4860"", ""PMC13863169_abstract_360""]",1.0,1.0,1.0,0.5,1.0
+Q031,relationship,True,extracted_claims,3,3,0,1,"[""PMC13301239"", ""PMC13617391"", ""PMC13863169""]","[""PMC13301239_body_4_0"", ""PMC13617391_body_3_360"", ""PMC13863169_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q031,relationship,True,quality_filtered,2,2,0,1,"[""PMC13301239"", ""PMC13863169""]","[""PMC13301239_body_4_0"", ""PMC13863169_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q031,relationship,True,additional_evidence,23,9,0,1,"[""PMC11410837"", ""PMC13301239"", ""PMC13617391"", ""PMC13730995"", ""PMC13737824"", ""PMC13764980"", ""PMC13859439"", ""PMC13863169"", ""PMC9840940""]","[""PMC11410837_page_10_0"", ""PMC11410837_page_10_180"", ""PMC11410837_page_8_720"", ""PMC13301239_abstract_0"", ""PMC13301239_body_3_1260"", ""PMC13617391_abstract_180"", ""PMC13617391_body_3_0"", ""PMC13730995_abstract_0"", ""PMC13730995_body_2_1080"", ""PMC13730995_body_2_1260"", ""PMC13737824_body_3_360"", ""PMC13764980_body_2_180"", ""PMC13764980_body_2_5400"", ""PMC13859439_body_12_1440"", ""PMC13863169_body_2_1260"", ""PMC13863169_body_3_0"", ""PMC9840940_page_6_540"", ""PMC9840940_page_7_0"", ""PMC9840940_page_7_1080"", ""PMC9840940_page_7_360"", ""PMC9840940_page_7_900""]",1.0,1.0,0.0,0.0,1.0
+Q031,relationship,True,verified_findings,2,2,0,1,"[""PMC13301239"", ""PMC13863169""]","[""PMC13301239_body_4_0"", ""PMC13863169_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q031,relationship,True,final_answer,2,2,0,1,"[""PMC13301239"", ""PMC13863169""]","[""PMC13301239_body_4_0"", ""PMC13863169_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q032,relationship,True,selected_evidence,3,3,0,1,"[""PMC13617391"", ""PMC13629291"", ""PMC13756269""]","[""PMC13617391_body_3_900"", ""PMC13629291_body_4_0"", ""PMC13756269_body_4_360""]",1.0,1.0,0.0,0.0,1.0
+Q032,relationship,True,extracted_claims,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_3_900"", ""PMC13756269_body_4_360""]",1.0,0.5,0.0,0.0,0.0
+Q032,relationship,True,quality_filtered,1,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_4_360""]",1.0,0.5,0.0,0.0,0.0
+Q032,relationship,True,additional_evidence,13,8,0,1,"[""PMC13301239"", ""PMC13461527"", ""PMC13629291"", ""PMC13635304"", ""PMC13658941"", ""PMC13751725"", ""PMC13756269"", ""PMC5647555""]","[""PMC13301239_body_3_720"", ""PMC13461527_body_15_0"", ""PMC13629291_abstract_360"", ""PMC13629291_body_3_540"", ""PMC13635304_body_3_180"", ""PMC13658941_body_3_1440"", ""PMC13751725_body_0_720"", ""PMC13751725_body_4_0"", ""PMC13756269_abstract_0"", ""PMC13756269_body_1_720"", ""PMC5647555_page_15_180"", ""PMC5647555_page_7_540"", ""PMC5647555_page_8_360""]",1.0,1.0,1.0,0.5,1.0
+Q032,relationship,True,verified_findings,1,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_4_360""]",1.0,0.5,0.0,0.0,0.0
+Q032,relationship,True,final_answer,1,1,0,1,"[""PMC13756269""]","[""PMC13756269_body_4_360""]",1.0,0.5,0.0,0.0,0.0
+Q033,relationship,True,selected_evidence,9,9,0,1,"[""PMC11410837"", ""PMC13301239"", ""PMC13404957"", ""PMC13617391"", ""PMC13627872"", ""PMC13658931"", ""PMC13763589"", ""PMC13764980"", ""PMC8510986""]","[""PMC11410837_page_15_720"", ""PMC13301239_body_1_540"", ""PMC13404957_body_3_720"", ""PMC13617391_body_4_0"", ""PMC13627872_body_3_0"", ""PMC13658931_body_4_1260"", ""PMC13763589_body_2_900"", ""PMC13764980_body_3_2160"", ""PMC8510986_page_5_360""]",1.0,0.5,0.0,0.0,0.0
+Q033,relationship,True,extracted_claims,2,1,0,1,"[""PMC13617391""]","[""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q033,relationship,True,quality_filtered,2,1,0,1,"[""PMC13617391""]","[""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q033,relationship,True,additional_evidence,37,14,0,1,"[""NCT04560998"", ""PMC13404957"", ""PMC13410780"", ""PMC13493274"", ""PMC13629291"", ""PMC13644152"", ""PMC13658931"", ""PMC13658941"", ""PMC13730995"", ""PMC13763589"", ""PMC13764980"", ""PMC13807416"", ""PMC13859439"", ""PMC8510986""]","[""NCT04560998_protocol_identificationModule_0"", ""PMC13404957_body_0_540"", ""PMC13404957_body_13_2520"", ""PMC13404957_body_3_0"", ""PMC13410780_body_1_0"", ""PMC13493274_body_12_1260"", ""PMC13493274_body_4_0"", ""PMC13629291_body_13_2700"", ""PMC13629291_body_6_0"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13644152_body_9_0"", ""PMC13658931_body_4_3240"", ""PMC13658941_abstract_0"", ""PMC13730995_body_10_540"", ""PMC13763589_body_0_180"", ""PMC13763589_body_2_0"", ""PMC13764980_body_0_720"", ""PMC13764980_body_12_0"", ""PMC13764980_body_2_1980"", ""PMC13807416_body_1_5400"", ""PMC13859439_body_10_0"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_360"", ""PMC8510986_page_6_540""]",1.0,1.0,0.0,0.0,1.0
+Q033,relationship,True,verified_findings,3,2,0,1,"[""PMC13617391"", ""PMC13763589""]","[""PMC13617391_body_4_0"", ""PMC13763589_body_0_180""]",1.0,0.5,0.0,0.0,0.0
+Q033,relationship,True,final_answer,3,2,0,1,"[""PMC13617391"", ""PMC13763589""]","[""PMC13617391_body_4_0"", ""PMC13763589_body_0_180""]",1.0,0.5,0.0,0.0,0.0
+Q034,relationship,True,selected_evidence,6,6,0,1,"[""PMC11410837"", ""PMC13567893"", ""PMC13617391"", ""PMC13627872"", ""PMC13719707"", ""PMC13727606""]","[""PMC11410837_page_15_720"", ""PMC13567893_body_3_720"", ""PMC13617391_body_4_0"", ""PMC13627872_body_3_0"", ""PMC13719707_body_3_5220"", ""PMC13727606_body_3_2160""]",1.0,1.0,0.0,0.0,1.0
+Q034,relationship,True,extracted_claims,5,2,0,1,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q034,relationship,True,quality_filtered,5,2,0,1,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q034,relationship,True,additional_evidence,25,11,0,1,"[""PMC13404957"", ""PMC13410780"", ""PMC13493274"", ""PMC13567893"", ""PMC13629291"", ""PMC13644152"", ""PMC13719707"", ""PMC13727606"", ""PMC13764980"", ""PMC13859439"", ""PMC8510986""]","[""PMC13404957_body_0_540"", ""PMC13404957_body_3_0"", ""PMC13410780_body_1_0"", ""PMC13493274_body_12_1260"", ""PMC13493274_body_4_0"", ""PMC13567893_body_0_0"", ""PMC13567893_body_2_3420"", ""PMC13629291_body_6_0"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13644152_body_9_0"", ""PMC13719707_body_1_360"", ""PMC13719707_body_3_4860"", ""PMC13727606_body_2_2160"", ""PMC13727606_body_3_1440"", ""PMC13764980_body_12_0"", ""PMC13859439_body_10_0"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",1.0,1.0,0.0,0.0,1.0
+Q034,relationship,True,verified_findings,5,2,0,1,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q034,relationship,True,final_answer,5,2,0,1,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q035,relationship,True,selected_evidence,12,12,0,1,"[""NCT03010683"", ""PMC11410837"", ""PMC13301239"", ""PMC13404957"", ""PMC13493274"", ""PMC13617391"", ""PMC13627872"", ""PMC13629291"", ""PMC13666335"", ""PMC13751725"", ""PMC13756269"", ""PMC13764980""]","[""NCT03010683_protocol_armsInterventionsModule_0"", ""PMC11410837_page_15_720"", ""PMC13301239_body_1_540"", ""PMC13404957_body_3_720"", ""PMC13493274_abstract_360"", ""PMC13617391_body_4_0"", ""PMC13627872_body_3_0"", ""PMC13629291_body_3_1080"", ""PMC13666335_body_3_720"", ""PMC13751725_body_3_360"", ""PMC13756269_abstract_360"", ""PMC13764980_body_3_2160""]",1.0,1.0,0.0,0.0,1.0
+Q035,relationship,True,extracted_claims,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q035,relationship,True,quality_filtered,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q035,relationship,True,additional_evidence,50,18,0,1,"[""NCT03010683"", ""NCT04560998"", ""PMC13404957"", ""PMC13410780"", ""PMC13461527"", ""PMC13493274"", ""PMC13629291"", ""PMC13644152"", ""PMC13658931"", ""PMC13658941"", ""PMC13730995"", ""PMC13751725"", ""PMC13756269"", ""PMC13764980"", ""PMC13807416"", ""PMC13859439"", ""PMC5647555"", ""PMC8510986""]","[""NCT03010683_results_baselineCharacteristicsModule_0"", ""NCT03010683_results_participantFlowModule_0"", ""NCT04560998_protocol_identificationModule_0"", ""PMC13404957_body_0_540"", ""PMC13404957_body_13_2520"", ""PMC13404957_body_3_0"", ""PMC13410780_body_1_0"", ""PMC13461527_body_15_1080"", ""PMC13461527_body_15_3420"", ""PMC13461527_body_15_4320"", ""PMC13493274_abstract_180"", ""PMC13493274_body_12_1260"", ""PMC13493274_body_4_0"", ""PMC13629291_body_13_2700"", ""PMC13629291_body_1_180"", ""PMC13629291_body_6_0"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13644152_body_9_0"", ""PMC13658931_body_5_0"", ""PMC13658931_body_7_0"", ""PMC13658931_body_8_0"", ""PMC13658941_abstract_0"", ""PMC13658941_body_1_0"", ""PMC13658941_body_3_1620"", ""PMC13730995_body_10_540"", ""PMC13751725_body_11_2160"", ""PMC13756269_body_5_0"", ""PMC13764980_body_0_720"", ""PMC13764980_body_12_0"", ""PMC13764980_body_2_1980"", ""PMC13807416_body_1_5400"", ""PMC13859439_body_10_0"", ""PMC5647555_page_17_1080"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",1.0,1.0,1.0,0.5,1.0
+Q035,relationship,True,verified_findings,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q035,relationship,True,final_answer,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q036,relationship,True,selected_evidence,6,6,0,1,"[""PMC13301239"", ""PMC13404957"", ""PMC13629291"", ""PMC13666335"", ""PMC13756269"", ""PMC13764980""]","[""PMC13301239_body_1_540"", ""PMC13404957_body_3_720"", ""PMC13629291_body_3_1080"", ""PMC13666335_body_3_720"", ""PMC13756269_abstract_360"", ""PMC13764980_body_3_2160""]",1.0,0.5,1.0,0.5,0.0
+Q036,relationship,True,extracted_claims,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q036,relationship,True,quality_filtered,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q036,relationship,True,additional_evidence,24,14,0,1,"[""NCT04560998"", ""PMC13404957"", ""PMC13461527"", ""PMC13493274"", ""PMC13629291"", ""PMC13644152"", ""PMC13658931"", ""PMC13658941"", ""PMC13730995"", ""PMC13756269"", ""PMC13764980"", ""PMC13807416"", ""PMC5647555"", ""PMC8510986""]","[""NCT04560998_protocol_identificationModule_0"", ""PMC13404957_body_0_540"", ""PMC13404957_body_13_2520"", ""PMC13461527_body_15_1080"", ""PMC13461527_body_15_3420"", ""PMC13461527_body_15_4320"", ""PMC13493274_body_4_0"", ""PMC13629291_body_13_2700"", ""PMC13629291_body_1_180"", ""PMC13644152_body_0_0"", ""PMC13658931_body_5_0"", ""PMC13658931_body_7_0"", ""PMC13658931_body_8_0"", ""PMC13658941_abstract_0"", ""PMC13730995_body_10_540"", ""PMC13756269_body_5_0"", ""PMC13764980_body_0_720"", ""PMC13764980_body_2_1980"", ""PMC13807416_body_1_5400"", ""PMC5647555_page_17_1080"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",1.0,0.5,0.0,0.0,0.0
+Q036,relationship,True,verified_findings,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q036,relationship,True,final_answer,2,1,0,1,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q037,relationship,True,selected_evidence,6,6,0,1,"[""PMC11410837"", ""PMC13617391"", ""PMC13627872"", ""PMC13629291"", ""PMC13666335"", ""PMC13756269""]","[""PMC11410837_page_15_720"", ""PMC13617391_body_4_0"", ""PMC13627872_body_3_0"", ""PMC13629291_body_3_1080"", ""PMC13666335_body_3_720"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q037,relationship,True,extracted_claims,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q037,relationship,True,quality_filtered,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q037,relationship,True,additional_evidence,25,12,0,1,"[""PMC13404957"", ""PMC13410780"", ""PMC13461527"", ""PMC13493274"", ""PMC13629291"", ""PMC13644152"", ""PMC13658931"", ""PMC13756269"", ""PMC13764980"", ""PMC13859439"", ""PMC5647555"", ""PMC8510986""]","[""PMC13404957_body_0_540"", ""PMC13404957_body_3_0"", ""PMC13410780_body_1_0"", ""PMC13461527_body_15_1080"", ""PMC13461527_body_15_3420"", ""PMC13461527_body_15_4320"", ""PMC13493274_body_12_1260"", ""PMC13493274_body_4_0"", ""PMC13629291_body_13_2700"", ""PMC13629291_body_1_180"", ""PMC13629291_body_6_0"", ""PMC13644152_body_0_0"", ""PMC13644152_body_3_0"", ""PMC13644152_body_9_0"", ""PMC13658931_body_5_0"", ""PMC13658931_body_7_0"", ""PMC13658931_body_8_0"", ""PMC13756269_body_5_0"", ""PMC13764980_body_12_0"", ""PMC13859439_body_10_0"", ""PMC5647555_page_17_1080"", ""PMC8510986_page_5_720"", ""PMC8510986_page_6_540""]",1.0,0.5,0.0,0.0,0.0
+Q037,relationship,True,verified_findings,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q037,relationship,True,final_answer,4,2,0,1,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q038,relationship,True,selected_evidence,11,8,0,1,"[""PMC13301239"", ""PMC13567893"", ""PMC13627872"", ""PMC13657616"", ""PMC13719707"", ""PMC13727606"", ""PMC13751725"", ""PMC13763589""]","[""PMC13301239_body_0_0"", ""PMC13567893_body_0_0"", ""PMC13627872_body_1_900"", ""PMC13657616_abstract_360"", ""PMC13657616_body_0_720"", ""PMC13719707_abstract_0"", ""PMC13719707_body_1_360"", ""PMC13727606_body_1_180"", ""PMC13751725_body_2_0"", ""PMC13763589_body_0_180"", ""PMC13763589_body_2_0""]",1.0,1.0,1.0,0.5,1.0
+Q038,relationship,True,extracted_claims,9,7,0,1,"[""PMC13301239"", ""PMC13567893"", ""PMC13657616"", ""PMC13719707"", ""PMC13727606"", ""PMC13751725"", ""PMC13763589""]","[""PMC13301239_body_0_0"", ""PMC13567893_body_0_0"", ""PMC13657616_abstract_360"", ""PMC13719707_abstract_0"", ""PMC13719707_body_1_360"", ""PMC13727606_body_1_180"", ""PMC13751725_body_2_0"", ""PMC13763589_body_0_180""]",1.0,1.0,1.0,0.5,1.0
+Q038,relationship,True,quality_filtered,6,4,0,1,"[""PMC13657616"", ""PMC13719707"", ""PMC13727606"", ""PMC13751725""]","[""PMC13657616_abstract_360"", ""PMC13719707_abstract_0"", ""PMC13719707_body_1_360"", ""PMC13727606_body_1_180"", ""PMC13751725_body_2_0""]",1.0,1.0,1.0,0.5,1.0
+Q038,relationship,True,additional_evidence,37,12,0,1,"[""PMC13301239"", ""PMC13567893"", ""PMC13627872"", ""PMC13635304"", ""PMC13657616"", ""PMC13658931"", ""PMC13666335"", ""PMC13719707"", ""PMC13727606"", ""PMC13730995"", ""PMC13751725"", ""PMC8510986""]","[""PMC13301239_body_0_900"", ""PMC13567893_abstract_0"", ""PMC13567893_body_12_360"", ""PMC13567893_body_12_540"", ""PMC13567893_body_3_1260"", ""PMC13627872_body_14_360"", ""PMC13635304_body_1_1980"", ""PMC13657616_body_0_0"", ""PMC13657616_body_0_180"", ""PMC13657616_body_0_360"", ""PMC13657616_body_0_540"", ""PMC13657616_body_1_540"", ""PMC13657616_body_3_540"", ""PMC13658931_body_4_1800"", ""PMC13658931_body_4_1980"", ""PMC13666335_body_0_0"", ""PMC13719707_body_3_5220"", ""PMC13727606_abstract_0"", ""PMC13727606_body_1_0"", ""PMC13727606_body_2_1620"", ""PMC13730995_body_3_540"", ""PMC13751725_body_1_900"", ""PMC8510986_page_5_360"", ""PMC8510986_page_5_540"", ""PMC8510986_page_6_360""]",1.0,1.0,0.0,0.0,1.0
+Q038,relationship,True,verified_findings,6,4,0,1,"[""PMC13657616"", ""PMC13719707"", ""PMC13727606"", ""PMC13751725""]","[""PMC13657616_abstract_360"", ""PMC13719707_abstract_0"", ""PMC13719707_body_1_360"", ""PMC13727606_body_1_180"", ""PMC13751725_body_2_0""]",1.0,1.0,1.0,0.5,1.0
+Q038,relationship,True,final_answer,6,4,0,1,"[""PMC13657616"", ""PMC13719707"", ""PMC13727606"", ""PMC13751725""]","[""PMC13657616_abstract_360"", ""PMC13719707_abstract_0"", ""PMC13719707_body_1_360"", ""PMC13727606_body_1_180"", ""PMC13751725_body_2_0""]",1.0,1.0,1.0,0.5,1.0
+Q039,relationship,True,selected_evidence,8,8,0,1,"[""PMC13493274"", ""PMC13553360"", ""PMC13617391"", ""PMC13657616"", ""PMC13658931"", ""PMC13763589"", ""PMC13764980"", ""PMC13863169""]","[""PMC13493274_body_1_1800"", ""PMC13553360_body_2_1440"", ""PMC13617391_body_3_180"", ""PMC13657616_body_2_0"", ""PMC13658931_body_3_1440"", ""PMC13763589_body_2_0"", ""PMC13764980_body_2_0"", ""PMC13863169_body_1_1440""]",1.0,0.5,0.0,0.0,0.0
+Q039,relationship,True,extracted_claims,5,3,0,1,"[""PMC13493274"", ""PMC13553360"", ""PMC13764980""]","[""PMC13493274_body_1_1800"", ""PMC13553360_body_2_1440"", ""PMC13764980_body_2_0""]",0.0,0.0,0.0,0.0,0.0
+Q039,relationship,True,quality_filtered,1,1,0,1,"[""PMC13764980""]","[""PMC13764980_body_2_0""]",0.0,0.0,0.0,0.0,0.0
+Q039,relationship,True,additional_evidence,35,15,0,1,"[""PMC11410837"", ""PMC13301239"", ""PMC13493274"", ""PMC13553360"", ""PMC13617391"", ""PMC13629291"", ""PMC13644152"", ""PMC13658931"", ""PMC13706158"", ""PMC13719707"", ""PMC13730995"", ""PMC13763589"", ""PMC13764980"", ""PMC13863169"", ""PMC9840940""]","[""PMC11410837_page_6_0"", ""PMC11410837_page_7_180"", ""PMC11410837_page_8_180"", ""PMC13301239_abstract_180"", ""PMC13493274_body_1_0"", ""PMC13493274_body_1_180"", ""PMC13553360_body_2_1620"", ""PMC13553360_body_4_180"", ""PMC13617391_body_3_0"", ""PMC13617391_body_3_360"", ""PMC13629291_body_1_180"", ""PMC13629291_body_2_4140"", ""PMC13629291_body_3_1260"", ""PMC13629291_body_3_1800"", ""PMC13644152_body_10_1980"", ""PMC13644152_body_10_4860"", ""PMC13658931_body_3_1620"", ""PMC13658931_body_3_1800"", ""PMC13658931_body_4_2700"", ""PMC13658931_body_4_2880"", ""PMC13706158_body_2_180"", ""PMC13719707_body_3_1080"", ""PMC13730995_abstract_0"", ""PMC13730995_body_1_900"", ""PMC13730995_body_3_1080"", ""PMC13763589_body_2_1980"", ""PMC13764980_body_2_5400"", ""PMC13863169_body_2_2340"", ""PMC13863169_body_3_0"", ""PMC13863169_body_3_180"", ""PMC9840940_page_6_720""]",1.0,1.0,1.0,0.5,1.0
+Q039,relationship,True,verified_findings,4,3,0,1,"[""PMC13617391"", ""PMC13764980"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13764980_body_2_0"", ""PMC13863169_body_3_0""]",1.0,0.5,0.0,0.0,0.0
+Q039,relationship,True,final_answer,4,3,0,1,"[""PMC13617391"", ""PMC13764980"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13764980_body_2_0"", ""PMC13863169_body_3_0""]",1.0,0.5,0.0,0.0,0.0
+Q040,relationship,True,selected_evidence,3,3,0,1,"[""PMC13567893"", ""PMC13617391"", ""PMC13627872""]","[""PMC13567893_body_3_900"", ""PMC13617391_body_1_0"", ""PMC13627872_body_5_0""]",1.0,0.5,0.0,0.0,0.0
+Q040,relationship,True,extracted_claims,1,1,0,1,"[""PMC13567893""]","[""PMC13567893_body_3_900""]",0.0,0.0,0.0,0.0,0.0
+Q040,relationship,True,quality_filtered,1,1,0,1,"[""PMC13567893""]","[""PMC13567893_body_3_900""]",0.0,0.0,0.0,0.0,0.0
+Q040,relationship,True,additional_evidence,13,7,0,1,"[""PMC13404957"", ""PMC13410780"", ""PMC13627872"", ""PMC13658931"", ""PMC13727606"", ""PMC13764980"", ""PMC13859439""]","[""PMC13404957_abstract_360"", ""PMC13410780_body_0_180"", ""PMC13627872_body_14_3060"", ""PMC13627872_body_3_1440"", ""PMC13658931_body_5_180"", ""PMC13658931_body_6_2160"", ""PMC13727606_body_1_540"", ""PMC13727606_body_1_720"", ""PMC13727606_body_4_720"", ""PMC13764980_body_0_720"", ""PMC13859439_abstract_0"", ""PMC13859439_body_0_180"", ""PMC13859439_body_2_360""]",1.0,1.0,0.0,0.0,1.0
+Q040,relationship,True,verified_findings,1,1,0,1,"[""PMC13567893""]","[""PMC13567893_body_3_900""]",0.0,0.0,0.0,0.0,0.0
+Q040,relationship,True,final_answer,1,1,0,1,"[""PMC13567893""]","[""PMC13567893_body_3_900""]",0.0,0.0,0.0,0.0,0.0
+Q041,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q041,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q041,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q041,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q041,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q041,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q042,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q042,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q042,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q042,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q042,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q042,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q043,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q043,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q043,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q043,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q043,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q043,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q044,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q044,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q044,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q044,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q044,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q044,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q045,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q045,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q045,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q045,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q045,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q045,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q046,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q046,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q046,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q046,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q046,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q046,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q047,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q047,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q047,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q047,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q047,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q047,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q048,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q048,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q048,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q048,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q048,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q048,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q049,unanswerable,False,selected_evidence,0,0,1,1,[],[],,,,,
+Q049,unanswerable,False,extracted_claims,0,0,1,1,[],[],,,,,
+Q049,unanswerable,False,quality_filtered,0,0,1,1,[],[],,,,,
+Q049,unanswerable,False,additional_evidence,0,0,1,1,[],[],,,,,
+Q049,unanswerable,False,verified_findings,0,0,1,1,[],[],,,,,
+Q049,unanswerable,False,final_answer,0,0,1,1,[],[],,,,,
+Q050,unanswerable,False,selected_evidence,3,3,0,0,"[""PMC11410837"", ""PMC13751725"", ""PMC9840940""]","[""PMC11410837_page_16_2340"", ""PMC13751725_body_4_0"", ""PMC9840940_page_9_1260""]",,,,,
+Q050,unanswerable,False,extracted_claims,1,1,0,0,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",,,,,
+Q050,unanswerable,False,quality_filtered,1,1,0,0,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",,,,,
+Q050,unanswerable,False,additional_evidence,15,9,0,0,"[""PMC13404957"", ""PMC13461527"", ""PMC13644152"", ""PMC13658931"", ""PMC13658941"", ""PMC13719707"", ""PMC13727606"", ""PMC13730995"", ""PMC13764980""]","[""PMC13404957_body_0_360"", ""PMC13404957_body_0_540"", ""PMC13461527_body_14_0"", ""PMC13461527_body_16_0"", ""PMC13644152_body_3_0"", ""PMC13658931_body_1_720"", ""PMC13658931_body_1_900"", ""PMC13658931_body_8_0"", ""PMC13658941_body_0_0"", ""PMC13719707_body_4_900"", ""PMC13727606_body_2_7380"", ""PMC13730995_body_10_540"", ""PMC13764980_body_0_720"", ""PMC13764980_body_2_8100"", ""PMC13764980_body_3_2160""]",,,,,
+Q050,unanswerable,False,verified_findings,1,1,0,0,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",,,,,
+Q050,unanswerable,False,final_answer,1,1,0,0,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",,,,,

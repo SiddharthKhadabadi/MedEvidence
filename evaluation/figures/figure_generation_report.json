@@ -1,0 +1,26 @@
+{
+    "planned_figures": 14,
+    "generated_figures": 14,
+    "generated_files": [
+        "01_document_formats",
+        "02_document_categories",
+        "03_classifier_comparison",
+        "04_classifier_confusion_matrices",
+        "05_retrieval_performance",
+        "06_retrieval_depth",
+        "07_retrieval_latency",
+        "08_pipeline_evidence_loss",
+        "09_verification_ablation",
+        "10_answerability_confusion",
+        "11_preliminary_factual_correctness",
+        "12_vector_search",
+        "13_vector_index_cost",
+        "14_verification_latency"
+    ],
+    "failed_figures": [],
+    "formats": [
+        "png",
+        "pdf"
+    ],
+    "png_dpi": 300
+}

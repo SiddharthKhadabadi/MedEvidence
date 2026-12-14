@@ -1,0 +1,11 @@
+{
+    "device": "cuda",
+    "test_examples": 100,
+    "model_loading_seconds": 0.25888969999869005,
+    "baseline_validation_accuracy": 0.9,
+    "both_correct": 58,
+    "corrected_by_transformer": 17,
+    "new_transformer_errors": 13,
+    "both_incorrect": 12,
+    "average_transformer_confidence": 0.40521478921175
+}

@@ -1,0 +1,1192 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02632747",
+      "orgStudyIdInfo": {
+        "id": "1245.100"
+      },
+      "organization": {
+        "fullName": "Boehringer Ingelheim",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Empagliflozin and ACEi- Effects on Hyperfiltration: BETWEEN Study",
+      "officialTitle": "A Double-blind, Placebo Controlled, Cross-over Renal Mechanistic Trial to Assess the Effect of Adding Empagliflozin Versus Placebo on Renal Hyperfiltration on a Background of the Angiotensin Converting Enzyme Inhibitor (ACEi) Ramipril: BETWEEN Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2016-05-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-12-19",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-07-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-12-15",
+      "studyFirstSubmitQcDate": "2015-12-15",
+      "studyFirstPostDateStruct": {
+        "date": "2015-12-17",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2020-07-02",
+      "resultsFirstSubmitQcDate": "2020-07-23",
+      "resultsFirstPostDateStruct": {
+        "date": "2020-07-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-07-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-07-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Boehringer Ingelheim",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Eli Lilly and Company",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a randomized, double-blind, double-dummy, placebo-controlled, cross over design trial with empagliflozin compared to placebo that is added to open-label ramipril."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetes Mellitus, Type 1",
+        "Diabetes Mellitus, Type 2",
+        "Obesity"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 31,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Sequence A",
+          "type": "EXPERIMENTAL",
+          "description": "Empagliflozin followed by a wash-out followed by empagliflozin matching placebo on a background of open label ramipril.",
+          "interventionNames": [
+            "Drug: Empagliflozin",
+            "Drug: Placebo (matching empagliflozin)",
+            "Drug: ramipril"
+          ]
+        },
+        {
+          "label": "Sequence B",
+          "type": "EXPERIMENTAL",
+          "description": "Empagliflozin matching placebo followed a wash-out followed by empagliflozin on a background of open label ramipril.",
+          "interventionNames": [
+            "Drug: Empagliflozin",
+            "Drug: Placebo (matching empagliflozin)",
+            "Drug: ramipril"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Empagliflozin",
+          "description": "Empagliflozin will be taken once daily",
+          "armGroupLabels": [
+            "Sequence A",
+            "Sequence B"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (matching empagliflozin)",
+          "description": "Placebo will be taken once daily",
+          "armGroupLabels": [
+            "Sequence A",
+            "Sequence B"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "ramipril",
+          "description": "Ramipril will be taken once or twice daily",
+          "armGroupLabels": [
+            "Sequence A",
+            "Sequence B"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Glomerular Filtration Rate (GFR) Under Euglycaemic Conditions After 4 Weeks of Treatment With Either Empagliflozin Added to Ramipril or Placebo Added to Ramipril.",
+          "description": "Glomerular filtration rate (GFR) under euglycaemic conditions after 4 weeks of treatment with either empagliflozin added to ramipril or placebo added to ramipril.\n\nThe pre-specified statistical analysis was not conducted, because data are too sparse in the subgroup of hyperfilterers.",
+          "timeFrame": "At week 4 and at week 12"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Filtration Status (Glomerular Filtration Rate (GFR) < 120 mL/Min/1.73m², Yes/no) After 4 Weeks of Treatment With Either Empagliflozin Added to Ramipril or Placebo Added to Ramipril",
+          "description": "Filtration status (Glomerular Filtration Rate (GFR) \\< 120 mL/min/1.73m²) after 4 weeks of treatment with either empagliflozin added to ramipril or placebo added to ramipril. Filtration status is defined as whether a patient has normal Filtration status (GFR \\< mL/min/1.73m², \"yes\") or not (GFR ≥ mL/min/1.73m², \"no\").\n\nThe pre-specified statistical analysis was not conducted, because data are too sparse in the subgroup of hyperfilterers.",
+          "timeFrame": "At week 4 and at week 12."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n* Signed and dated written informed consent.\n* Male or female patients diagnosed with type 1 diabetes (T1D) at least 6 months prior to informed consent or type 2 diabetes (T2D) or non-diabetic obese patients.\n* T1D patients must use and be willing of and be willing to continue throughout the duration of the trial either:\n* multiple daily injections of insulin OR\n* continuous sub-cutaneous insulin infusion of any insulin type, with at least 3 months experience\n* For patients with T1D or T2D,HbA1c of 6.5 - 11%\n* Age at least 18 years of age\n* Body mass index of \\>=18.5 kg/m\\^2\n* Estimated glomerular filtration rate greater than or equal to 60 ml/min/1.73m2\n* Blood pressure greater than 90 /60 mmHg and less than or equal to 140 / 90 mmHg\n* Use of a highly effective method of contraception.\n* Further inclusion criteria apply\n\nExclusion criteria:\n\n* For patients with T1D, treatment with an antihyperglycaemic agent within 3 months prior to visit 1\n* occurrence of severe hypoglycaemia within 3 months prior to visit 1\n* hypoglycaemic unawareness within 3 months prior to visit 1\n* occurrence of diabetic ketoacidosis within 3 months of visit 1 and until visit 3 Further exclusion criteria apply",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Boehringer Ingelheim",
+          "affiliation": "Boehringer Ingelheim",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Toronto General Hospital",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5G 2N2",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "35862082",
+          "type": "DERIVED",
+          "citation": "Lytvyn Y, Kimura K, Peter N, Lai V, Tse J, Cham L, Perkins BA, Soleymanlou N, Cherney DZI. Renal and Vascular Effects of Combined SGLT2 and Angiotensin-Converting Enzyme Inhibition. Circulation. 2022 Aug 9;146(6):450-462. doi: 10.1161/CIRCULATIONAHA.122.059150. Epub 2022 Jul 11."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Related Info",
+          "url": "https://trials.boehringer-ingelheim.com"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Participants who successfully completed the 4 weeks open-label ramipril run-in period and meet all of the inclusion, and non of the exclusion criteria were randomized into the trial, with no stratification to one of two sequences.",
+      "recruitmentDetails": "A randomized, double-blinded, placebo-controlled, crossover trial to compare the effect of empagliflozin versus placebo when added to ramipril on reducing glomerular hyperfiltration in patients with type 1 Diabetes mellitus (T1D), Type 2 Diabetes (T2D), or obesity.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Sequence A: 25 mg Empagliflozin / Placebo",
+          "description": "During dosing Period 1, participants were administered 1 tablet of 25 milligram (mg) empagliflozin once daily as single oral dose for 4 weeks added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg ramipril or to their maximum tolerated dose. This was followed by a 4-week wash-out period with background treatment of open-label ramipril administered orally as capsule once or twice daily as prescribed by the investigator,and then followed by 4 weeks of dosing period 2 of 1 tablet matching placebo administered once daily as single oral dose added to open-label Ramipril."
+        },
+        {
+          "id": "FG001",
+          "title": "Sequence B: Placebo / 25 mg Empagliflozin",
+          "description": "During dosing Period 1, participants were administered 1 tablet of matching placebo once daily as single oral dose for 4 weeks added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg ramipril or to their maximum tolerated dose. This was followed by a 4-week wash-out period with background treatment of open-label ramipril administered orally as capsule once or twice daily as prescribed by the investigator,and then followed by 4 weeks of dosing period 2 of 1 tablet of 25 mg empagliflozin administered once daily as single oral dose added to open-label Ramipril."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Treatment Period 1",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Wash-out Period",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "15"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Treatment Period 2",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "15"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "15"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Full Analysis Set (FAS): The FAS consists of all patients who were randomised, treated with at least one dose of empagliflozin/placebo and provided randomisation baseline (visit 8) and at least one post-randomisation glomerular filtration rate (GFR) measurement.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Sequence A: 25 mg Empagliflozin / Placebo",
+          "description": "During dosing Period 1, participants were administered 1 tablet of 25 milligram (mg) empagliflozin once daily as single oral dose for 4 weeks added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg ramipril or to their maximum tolerated dose. This was followed by a 4-week wash-out period with background treatment of open-label ramipril administered orally as capsule once or twice daily as prescribed by the investigator,and then followed by 4 weeks of dosing period 2 of 1 tablet matching placebo administered once daily as single oral dose added to open-label Ramipril."
+        },
+        {
+          "id": "BG001",
+          "title": "Sequence B: Placebo / 25 mg Empagliflozin",
+          "description": "During dosing Period 1, participants were administered 1 tablet of matching placebo once daily as single oral dose for 4 weeks added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg ramipril or to their maximum tolerated dose. This was followed by a 4-week wash-out period with background treatment of open-label ramipril administered orally as capsule once or twice daily as prescribed by the investigator,and then followed by 4 weeks of dosing period 2 of 1 tablet of 25 mg empagliflozin administered once daily as single oral dose added to open-label Ramipril."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "16"
+            },
+            {
+              "groupId": "BG001",
+              "value": "14"
+            },
+            {
+              "groupId": "BG002",
+              "value": "30"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "26.5",
+                      "spread": "4.2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "27.0",
+                      "spread": "5.0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "26.7",
+                      "spread": "4.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "17"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "29"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "25"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Glomerular filtration rate (GFR) at baseline",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "milliliter (mL) /minutes (min) /1.73m²",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "113.6",
+                      "spread": "9.4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "115.7",
+                      "spread": "14.0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "114.6",
+                      "spread": "11.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Glomerular Filtration Rate (GFR) Under Euglycaemic Conditions After 4 Weeks of Treatment With Either Empagliflozin Added to Ramipril or Placebo Added to Ramipril.",
+          "description": "Glomerular filtration rate (GFR) under euglycaemic conditions after 4 weeks of treatment with either empagliflozin added to ramipril or placebo added to ramipril.\n\nThe pre-specified statistical analysis was not conducted, because data are too sparse in the subgroup of hyperfilterers.",
+          "populationDescription": "Hyperfilterers: Patients before ramipril monotherapy with GFR ≥ 135 mL/min/1.73m², as measured at screening (visit 4).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "milliliter (mL) /minutes (min) /1.73m²",
+          "timeFrame": "At week 4 and at week 12",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "25 mg Empagliflozin",
+              "description": "Participants were administered 1 tablet of 25 milligram (mg) empagliflozin once daily as single oral dose, added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg Ramipril or to their maximum tolerated dose."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Participants were administered 1 tablet of matching placebo administered once daily as single oral dose, added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg Ramipril or to their maximum tolerated dose."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "2"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "124.0",
+                      "spread": "10.61"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "132.5",
+                      "spread": "7.78"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Filtration Status (Glomerular Filtration Rate (GFR) < 120 mL/Min/1.73m², Yes/no) After 4 Weeks of Treatment With Either Empagliflozin Added to Ramipril or Placebo Added to Ramipril",
+          "description": "Filtration status (Glomerular Filtration Rate (GFR) \\< 120 mL/min/1.73m²) after 4 weeks of treatment with either empagliflozin added to ramipril or placebo added to ramipril. Filtration status is defined as whether a patient has normal Filtration status (GFR \\< mL/min/1.73m², \"yes\") or not (GFR ≥ mL/min/1.73m², \"no\").\n\nThe pre-specified statistical analysis was not conducted, because data are too sparse in the subgroup of hyperfilterers.",
+          "populationDescription": "Hyperfilterers: Patients before ramipril monotherapy with GFR ≥ 135 mL/min/1.73m², as measured at screening (visit 4).",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At week 4 and at week 12.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "25 mg Empagliflozin",
+              "description": "Participants were administered 1 tablet of 25 milligram (mg) empagliflozin once daily as single oral dose, added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg Ramipril or to their maximum tolerated dose."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Participants were administered 1 tablet of matching placebo administered once daily as single oral dose, added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg Ramipril or to their maximum tolerated dose."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "2"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Yes",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "No",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "From drug administration until 7 days after the last dose of treatment, up to 91 days.",
+      "description": "Treated Set (TS): All participants who were randomized and treated with at least one dose of double-blind study medication (empagliflozin, placebo).",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "25 mg Empagliflozin",
+          "description": "Participants were administered 1 tablet of 25 milligram (mg) empagliflozin once daily as single oral dose, added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg Ramipril or to their maximum tolerated dose.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 31,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 31,
+          "otherNumAffected": 15,
+          "otherNumAtRisk": 31
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "description": "Participants were administered 1 tablet of matching placebo administered once daily as single oral dose, added to open-label Ramipril, where participants had been dose escalated from 1.25, 5, 7.5, or 10 mg, up to 10 mg Ramipril or to their maximum tolerated dose.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 30,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 30,
+          "otherNumAffected": 13,
+          "otherNumAtRisk": 30
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Intestinal obstruction",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 30
+            }
+          ]
+        },
+        {
+          "term": "Testicular rupture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 30
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 30
+            }
+          ]
+        },
+        {
+          "term": "Thirst",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 30
+            }
+          ]
+        },
+        {
+          "term": "Nasopharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 7,
+              "numAtRisk": 30
+            }
+          ]
+        },
+        {
+          "term": "Ketosis",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 6,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 30
+            }
+          ]
+        },
+        {
+          "term": "Dizziness",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 30
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 30
+            }
+          ]
+        },
+        {
+          "term": "Cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 30
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "Investigators shall provide BI with a copy of any publication or presentation for review prior to any submission. Such review will be done with regard to proprietary information, information related to patentable inventions, medical, scientific, and statistical accuracy within 60 days.\n\nBI may request a delay of the publication in order to protect BI's intellectual property rights."
+      },
+      "pointOfContact": {
+        "title": "Boehringer Ingelheim, Call Centre",
+        "organization": "Boehringer Ingelheim",
+        "email": "clintriage.rdg@boehringer-ingelheim.com",
+        "phone": "1-800-243-0127"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2018-07-03",
+          "uploadDate": "2020-07-01T10:07",
+          "filename": "Prot_000.pdf",
+          "size": 780948
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2019-10-09",
+          "uploadDate": "2020-07-01T10:07",
+          "filename": "SAP_001.pdf",
+          "size": 416583
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-12-11"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003922",
+          "term": "Diabetes Mellitus, Type 1"
+        },
+        {
+          "id": "D003924",
+          "term": "Diabetes Mellitus, Type 2"
+        },
+        {
+          "id": "D009765",
+          "term": "Obesity"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D050177",
+          "term": "Overweight"
+        },
+        {
+          "id": "D044343",
+          "term": "Overnutrition"
+        },
+        {
+          "id": "D009748",
+          "term": "Nutrition Disorders"
+        },
+        {
+          "id": "D001835",
+          "term": "Body Weight"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C570240",
+          "term": "empagliflozin"
+        },
+        {
+          "id": "D017257",
+          "term": "Ramipril"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

@@ -1,0 +1,14 @@
+{
+  "total_candidate_claims": 66,
+  "total_accepted_claims": 48,
+  "total_rejected_claims": 18,
+  "rejection_reasons": {
+    "irrelevant_to_target_research_step": 11,
+    "incomplete_sentence": 8,
+    "no_unambiguous_drug": 2,
+    "possible_method_or_objective": 1
+  },
+  "verification_statuses": {
+    "source_supported_only": 67
+  }
+}

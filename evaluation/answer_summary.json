@@ -1,0 +1,19 @@
+{
+  "total_queries": 50,
+  "answerable_queries": 40,
+  "unanswerable_queries": 10,
+  "overall_answerability_accuracy": 0.74,
+  "answerable_response_rate": 0.7,
+  "negative_control_abstention_rate": 0.9,
+  "document_hit_rate": 0.4,
+  "passage_hit_rate": 0.1,
+  "mean_document_recall": 0.3375,
+  "mean_passage_recall": 0.0625,
+  "multi_document_complete_coverage": 0.1,
+  "total_recovered_claims": 19,
+  "total_additional_retrieval_operations": 52,
+  "mean_latency_ms": 67.72393200000806,
+  "median_latency_ms": 53.41409999891766,
+  "p95_latency_ms": 154.81189000129234,
+  "evaluation_seconds": 3.3888065999999526
+}

@@ -1,0 +1,101 @@
+query,label,split
+semaglutide treatment literature,general,validation
+Evidence about dapagliflozin published until 2020,temporal,validation
+Association between sitagliptin and heart health,relationship,validation
+Evidence about metformin published until 2025,temporal,validation
+Evidence about sitagliptin published until 2021,temporal,validation
+Does taking empagliflozin change blood pressure?,semantic,validation
+Could empagliflozin help patients with blood sugar?,semantic,validation
+metformin research summary,general,validation
+liraglutide UACR endpoint data,exact,validation
+liraglutide eGFR endpoint data,exact,validation
+SGLT2 levels following empagliflozin administration,exact,validation
+Could liraglutide help patients with body weight?,semantic,validation
+Association between empagliflozin and body weight,relationship,validation
+Does taking tirzepatide change heart health?,semantic,validation
+dapagliflozin treatment literature,general,validation
+sitagliptin UACR endpoint data,exact,validation
+Association between metformin and blood pressure,relationship,validation
+Association between semaglutide and body weight,relationship,validation
+eGFR levels following liraglutide administration,exact,validation
+Could liraglutide help patients with heart health?,semantic,validation
+Find empagliflozin articles dating from 2025,temporal,validation
+liraglutide research summary,general,validation
+Does taking semaglutide change blood sugar?,semantic,validation
+Find dapagliflozin articles dating from 2024,temporal,validation
+How does tirzepatide differ from liraglutide?,relationship,validation
+UACR levels following tirzepatide administration,exact,validation
+Evidence about metformin published until 2023,temporal,validation
+sitagliptin research summary,general,validation
+metformin MACE endpoint data,exact,validation
+How does empagliflozin differ from metformin?,relationship,validation
+MACE levels following empagliflozin administration,exact,validation
+Evidence about canagliflozin published until 2021,temporal,validation
+liraglutide treatment literature,general,validation
+Could liraglutide help patients with blood sugar?,semantic,validation
+dapagliflozin research summary,general,validation
+MACE levels following liraglutide administration,exact,validation
+How does dapagliflozin differ from canagliflozin?,relationship,validation
+How does metformin differ from canagliflozin?,relationship,validation
+Could semaglutide help patients with heart health?,semantic,validation
+dapagliflozin BMI endpoint data,exact,validation
+Evidence about metformin published until 2016,temporal,validation
+Could tirzepatide help patients with blood pressure?,semantic,validation
+BMI levels following metformin administration,exact,validation
+metformin background information,general,validation
+Does taking tirzepatide change kidney function?,semantic,validation
+sitagliptin SGLT2 endpoint data,exact,validation
+canagliflozin background information,general,validation
+Does taking canagliflozin change heart health?,semantic,validation
+How does liraglutide differ from sitagliptin?,relationship,validation
+MACE levels following canagliflozin administration,exact,validation
+Does taking liraglutide change kidney function?,semantic,validation
+HbA1c levels following dapagliflozin administration,exact,validation
+canagliflozin eGFR endpoint data,exact,validation
+Could canagliflozin help patients with heart health?,semantic,validation
+dapagliflozin HbA1c endpoint data,exact,validation
+Association between canagliflozin and kidney function,relationship,validation
+liraglutide SGLT2 endpoint data,exact,validation
+Association between empagliflozin and blood sugar,relationship,validation
+Does taking sitagliptin change kidney function?,semantic,validation
+liraglutide background information,general,validation
+Find sitagliptin articles dating from 2020,temporal,validation
+empagliflozin research summary,general,validation
+Find semaglutide articles dating from 2023,temporal,validation
+Evidence about tirzepatide published until 2020,temporal,validation
+Find canagliflozin articles dating from 2021,temporal,validation
+Association between tirzepatide and body weight,relationship,validation
+Evidence about metformin published until 2024,temporal,validation
+How does sitagliptin differ from liraglutide?,relationship,validation
+Association between liraglutide and heart health,relationship,validation
+tirzepatide background information,general,validation
+How does sitagliptin differ from canagliflozin?,relationship,validation
+Evidence about metformin published until 2018,temporal,validation
+Evidence about canagliflozin published until 2022,temporal,validation
+Find sitagliptin articles dating from 2015,temporal,validation
+dapagliflozin background information,general,validation
+Find liraglutide articles dating from 2020,temporal,validation
+How does liraglutide differ from semaglutide?,relationship,validation
+Could canagliflozin help patients with digestive problems?,semantic,validation
+empagliflozin treatment literature,general,validation
+Evidence about empagliflozin published until 2020,temporal,validation
+Association between canagliflozin and heart health,relationship,validation
+empagliflozin background information,general,validation
+Does taking canagliflozin change blood pressure?,semantic,validation
+Could semaglutide help patients with blood pressure?,semantic,validation
+BMI levels following dapagliflozin administration,exact,validation
+Evidence about semaglutide published until 2026,temporal,validation
+Does taking sitagliptin change blood sugar?,semantic,validation
+HbA1c levels following sitagliptin administration,exact,validation
+Could tirzepatide help patients with digestive problems?,semantic,validation
+canagliflozin treatment literature,general,validation
+semaglutide background information,general,validation
+How does canagliflozin differ from empagliflozin?,relationship,validation
+tirzepatide treatment literature,general,validation
+semaglutide research summary,general,validation
+Could semaglutide help patients with blood sugar?,semantic,validation
+Association between semaglutide and digestive problems,relationship,validation
+How does metformin differ from dapagliflozin?,relationship,validation
+BMI levels following semaglutide administration,exact,validation
+canagliflozin research summary,general,validation
+Evidence about tirzepatide published until 2015,temporal,validation

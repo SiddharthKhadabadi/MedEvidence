@@ -1,0 +1,3659 @@
+﻿query_id,category,query,answerable,configuration,reference_answer,generated_answer,finding_count,abstained,answerability_correct,document_count,reference_count,missing_steps,generation_latency_ms,cited_document_ids,cited_chunk_ids,document_hit,document_recall,passage_hit,passage_recall,complete_document_coverage
+Q001,exact,What was oral semaglutide treatment persistence at 24 months in the Italian cohort?,True,without_verification,68.5%.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What was oral semaglutide treatment persistence at 24 months in the Italian cohort?
+
+## Unverified candidate findings
+
+
+### What was oral semaglutide treatment persistence at 24 months in the Italian cohort?
+
+- Semaglutide-induced reductions in circulating levels of hs-CRP and BMI were linked to the reduction in the risk of CoI. [E1]
+  - Verification: not independently verified
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Oral semaglutide vs DPP-4 inhibitors in reducing risk of cognitive impairment in elderly patients with HFpEF and obesity. (2026). Document: PMC13751725. Chunk: PMC13751725_body_4_0. Source: https://europepmc.org/articles/PMC13751725
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.24299999859067611,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q001,exact,What was oral semaglutide treatment persistence at 24 months in the Italian cohort?,True,with_verification,68.5%.,"# Research investigation
+
+**Question:** What was oral semaglutide treatment persistence at 24 months in the Italian cohort?
+
+## Source-supported findings
+
+
+### What was oral semaglutide treatment persistence at 24 months in the Italian cohort?
+
+- Semaglutide-induced reductions in circulating levels of hs-CRP and BMI were linked to the reduction in the risk of CoI. [E1]
+  - Verification: source supported only
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Oral semaglutide vs DPP-4 inhibitors in reducing risk of cognitive impairment in elderly patients with HFpEF and obesity. (2026). Document: PMC13751725. Chunk: PMC13751725_body_4_0. Source: https://europepmc.org/articles/PMC13751725
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.017800000932766125,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q002,exact,What systolic blood pressure change was reported in the 70-adult semaglutide obesity cohort?,True,without_verification,Reduction of 7.5 mmHg.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What systolic blood pressure change was reported in the 70-adult semaglutide obesity cohort?
+
+## Unverified candidate findings
+
+
+### semaglutide blood pressure
+
+Insufficient evidence was identified for this research step.
+
+### semaglutide obesity
+
+- Conclusions In conclusion, semaglutide treatment was associated with significant improvements in body weight, glycemic control, body composition, insulin resistance, and cardiometabolic risk markers in people with obesity, with and without T2DM. [E4]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+- In the STEP program, once-weekly subcutaneous semaglutide 2.4 mg produced substantial and clinically meaningful weight loss in adults with overweight or obesity, together with improvements in several cardiometabolic risk factors. [E5]
+  - Verification: not independently verified
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide blood pressure
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E4] Effects of Semaglutide on Cardiometabolic Risk in People with Obesity, With and Without Type 2 Diabetes: A Retrospective Observational Study (2026). Document: PMC13301239. Chunk: PMC13301239_body_4_0. Source: https://europepmc.org/articles/PMC13301239
+- [E5] Probiotics and Semaglutide Therapy: Mechanistic Perspectives and Potential Interactions in Gut Microbiota, Gastrointestinal Function, and Metabolic Health. (2026). Document: PMC13764980. Chunk: PMC13764980_body_2_0. Source: https://europepmc.org/articles/PMC13764980
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,1,0.12820000119972974,"[""PMC13301239"", ""PMC13764980""]","[""PMC13301239_body_4_0"", ""PMC13764980_body_2_0""]",1.0,1.0,0.0,0.0,1.0
+Q002,exact,What systolic blood pressure change was reported in the 70-adult semaglutide obesity cohort?,True,with_verification,Reduction of 7.5 mmHg.,"# Research investigation
+
+**Question:** What systolic blood pressure change was reported in the 70-adult semaglutide obesity cohort?
+
+## Source-supported findings
+
+
+### semaglutide blood pressure
+
+- Semaglutide also lowers blood pressure and improves lipid profiles by reducing triglycerides, small dense LDL particles, and postprandial lipemia, thereby further reducing atherogenic risk [ 12 ]. [V1-1]
+  - Verification: source supported only
+- Semaglutide improves renal function through multiple mechanisms, including weight loss, reduced blood pressure, improved glycemic control, and direct anti-inflammatory effects on the renal microvasculature. [V1-1]
+  - Verification: source supported only
+
+### semaglutide obesity
+
+- Conclusions In conclusion, semaglutide treatment was associated with significant improvements in body weight, glycemic control, body composition, insulin resistance, and cardiometabolic risk markers in people with obesity, with and without T2DM. [E4]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+- In the STEP program, once-weekly subcutaneous semaglutide 2.4 mg produced substantial and clinically meaningful weight loss in adults with overweight or obesity, together with improvements in several cardiometabolic risk factors. [E5]
+  - Verification: source supported only
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V1-1] Effects of Semaglutide on Cardiometabolic Risk in People with Obesity, With and Without Type 2 Diabetes: A Retrospective Observational Study (2026). Document: PMC13301239. Chunk: PMC13301239_body_0_900. Source: https://europepmc.org/articles/PMC13301239
+- [E4] Effects of Semaglutide on Cardiometabolic Risk in People with Obesity, With and Without Type 2 Diabetes: A Retrospective Observational Study (2026). Document: PMC13301239. Chunk: PMC13301239_body_4_0. Source: https://europepmc.org/articles/PMC13301239
+- [E5] Probiotics and Semaglutide Therapy: Mechanistic Perspectives and Potential Interactions in Gut Microbiota, Gastrointestinal Function, and Metabolic Health. (2026). Document: PMC13764980. Chunk: PMC13764980_body_2_0. Source: https://europepmc.org/articles/PMC13764980
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",4,0,1,2,3,0,0.03899999865097925,"[""PMC13301239"", ""PMC13764980""]","[""PMC13301239_body_0_900"", ""PMC13301239_body_4_0"", ""PMC13764980_body_2_0""]",1.0,1.0,0.0,0.0,1.0
+Q003,exact,What was the cholelithiasis hazard ratio for semaglutide versus tirzepatide in TriNetX?,True,without_verification,1.11.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What was the cholelithiasis hazard ratio for semaglutide versus tirzepatide in TriNetX?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### tirzepatide research
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+- Insufficient evidence for: tirzepatide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,2,0.023799999326001853,[],[],0.0,0.0,0.0,0.0,0.0
+Q003,exact,What was the cholelithiasis hazard ratio for semaglutide versus tirzepatide in TriNetX?,True,with_verification,1.11.,"# Research investigation
+
+**Question:** What was the cholelithiasis hazard ratio for semaglutide versus tirzepatide in TriNetX?
+
+## Source-supported findings
+
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### tirzepatide research
+
+- Tirzepatide produces greater weight loss and metabolic improvement than earlier GLP-1RAs, effects that may differentially influence biliary physiology and gallstone risk [ 14 ]. [V2-2]
+  - Verification: source supported only
+  - Limitation: Explicit uncertainty in the source
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V2-2] Biliary and Pancreatic Safety of Incretin-Based Therapies in Obesity and Type 2 Diabetes: A Propensity-Matched Real-World Comparison of Tirzepatide, Semaglutide, and DPP-4 Inhibitors. (2026). Document: PMC13706158. Chunk: PMC13706158_body_0_540. Source: https://europepmc.org/articles/PMC13706158
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,1,0.018500002624932677,"[""PMC13706158""]","[""PMC13706158_body_0_540""]",1.0,1.0,0.0,0.0,1.0
+Q004,exact,What was the probability of cost-effectiveness of liraglutide plus metformin in the Chinese economic model?,True,without_verification,63.6% at the specified threshold.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What was the probability of cost-effectiveness of liraglutide plus metformin in the Chinese economic model?
+
+## Unverified candidate findings
+
+
+### liraglutide research
+
+Insufficient evidence was identified for this research step.
+
+### metformin research
+
+- Additionally, metformin use was associated with a lower risk of cardiovascular events and cardiovascular mortality at 2 years (HR: 0.50; 95% CI 0.30 to 0.84). [E4]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+- Additionally, metformin was associated with lower risk of cardiovascular events and mortality. [E4]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: liraglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E4] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_abstract_360. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,1,1,1,0.11040000026696362,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q004,exact,What was the probability of cost-effectiveness of liraglutide plus metformin in the Chinese economic model?,True,with_verification,63.6% at the specified threshold.,"# Research investigation
+
+**Question:** What was the probability of cost-effectiveness of liraglutide plus metformin in the Chinese economic model?
+
+## Source-supported findings
+
+
+### liraglutide research
+
+Insufficient evidence was identified for this research step.
+
+### metformin research
+
+- Additionally, metformin use was associated with a lower risk of cardiovascular events and cardiovascular mortality at 2 years (HR: 0.50; 95% CI 0.30 to 0.84). [E4]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+- Additionally, metformin was associated with lower risk of cardiovascular events and mortality. [E4]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: liraglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E4] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_abstract_360. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,1,1,1,0.01840000186348334,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q005,exact,What was the cardiovascular event and mortality hazard ratio for metformin users in SCOPE?,True,without_verification,0.50 at two years.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What was the cardiovascular event and mortality hazard ratio for metformin users in SCOPE?
+
+## Unverified candidate findings
+
+
+### What was the cardiovascular event and mortality hazard ratio for metformin users in SCOPE?
+
+- All-cause mortality was higher in patients without metformin use and associated medication (10.5% vs 4.6%, p=0.021). [E1]
+  - Verification: not independently verified
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_body_3_1800. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.10320000001229346,"[""PMC13756269""]","[""PMC13756269_body_3_1800""]",1.0,1.0,0.0,0.0,1.0
+Q005,exact,What was the cardiovascular event and mortality hazard ratio for metformin users in SCOPE?,True,with_verification,0.50 at two years.,"# Research investigation
+
+**Question:** What was the cardiovascular event and mortality hazard ratio for metformin users in SCOPE?
+
+## Source-supported findings
+
+
+### What was the cardiovascular event and mortality hazard ratio for metformin users in SCOPE?
+
+- All-cause mortality was higher in patients without metformin use and associated medication (10.5% vs 4.6%, p=0.021). [E1]
+  - Verification: source supported only
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_body_3_1800. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.01340000017080456,"[""PMC13756269""]","[""PMC13756269_body_3_1800""]",1.0,1.0,0.0,0.0,1.0
+Q006,exact,What percentage of the Chinese metformin empagliflozin FDC cohort achieved HbA1c below 7% at six months?,True,without_verification,"58.9%, versus 20.2% initially.","**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What percentage of the Chinese metformin empagliflozin FDC cohort achieved HbA1c below 7% at six months?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### metformin hba1c
+
+Insufficient evidence was identified for this research step.
+
+### empagliflozin hba1c
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: metformin hba1c
+- Insufficient evidence for: empagliflozin hba1c
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,2,0.01979999797185883,[],[],0.0,0.0,0.0,0.0,0.0
+Q006,exact,What percentage of the Chinese metformin empagliflozin FDC cohort achieved HbA1c below 7% at six months?,True,with_verification,"58.9%, versus 20.2% initially.","# Research investigation
+
+**Question:** What percentage of the Chinese metformin empagliflozin FDC cohort achieved HbA1c below 7% at six months?
+
+## Source-supported findings
+
+
+### metformin hba1c
+
+- 4 Discussion This prospective, multicenter, large‐scale observational real‐world study in Chinese patients with T2DM population showed that switching to the metformin and empagliflozin FDC tablet led to improvements in HbA1c, fasting glucose, body weight, waist circumference, and blood pressure. [V1-3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+### empagliflozin hba1c
+
+- 4 Discussion This prospective, multicenter, large‐scale observational real‐world study in Chinese patients with T2DM population showed that switching to the metformin and empagliflozin FDC tablet led to improvements in HbA1c, fasting glucose, body weight, waist circumference, and blood pressure. [V2-1]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- In the present cohort, empagliflozin initiation was associated with clinically meaningful reductions in HbA1c and fasting blood glucose, accompanied by modest but consistent reductions in body weight and blood pressure. [V2-2]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V1-3] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_3_0. Source: https://europepmc.org/articles/PMC13617391
+- [V2-1] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_3_0. Source: https://europepmc.org/articles/PMC13617391
+- [V2-2] Evaluating the Safety and Effectiveness of Empagliflozin (Empiget™) in Type-2 Diabetes Patients: A Post-Marketing Surveillance Study in Sri Lanka (2026). Document: PMC13863169. Chunk: PMC13863169_body_3_0. Source: https://europepmc.org/articles/PMC13863169
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",3,0,1,2,3,0,0.04160000025876798,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q007,exact,What was the cholecystitis hazard ratio for semaglutide versus tirzepatide?,True,without_verification,1.22.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What was the cholecystitis hazard ratio for semaglutide versus tirzepatide?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### tirzepatide research
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+- Insufficient evidence for: tirzepatide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,2,0.016900001355679706,[],[],0.0,0.0,0.0,0.0,0.0
+Q007,exact,What was the cholecystitis hazard ratio for semaglutide versus tirzepatide?,True,with_verification,1.22.,"# Research investigation
+
+**Question:** What was the cholecystitis hazard ratio for semaglutide versus tirzepatide?
+
+## Source-supported findings
+
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### tirzepatide research
+
+- Tirzepatide produces greater weight loss and metabolic improvement than earlier GLP-1RAs, effects that may differentially influence biliary physiology and gallstone risk [ 14 ]. [V2-2]
+  - Verification: source supported only
+  - Limitation: Explicit uncertainty in the source
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V2-2] Biliary and Pancreatic Safety of Incretin-Based Therapies in Obesity and Type 2 Diabetes: A Propensity-Matched Real-World Comparison of Tirzepatide, Semaglutide, and DPP-4 Inhibitors. (2026). Document: PMC13706158. Chunk: PMC13706158_body_0_540. Source: https://europepmc.org/articles/PMC13706158
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,1,0.014299999747890979,"[""PMC13706158""]","[""PMC13706158_body_0_540""]",1.0,1.0,0.0,0.0,1.0
+Q008,exact,What was the age interaction p-value for combination therapy in CONFIDENCE?,True,without_verification,0.28.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What was the age interaction p-value for combination therapy in CONFIDENCE?
+
+## Unverified candidate findings
+
+
+### What was the age interaction p-value for combination therapy in CONFIDENCE?
+
+- Conclusions The UACR-lowering response of finerenone and empagliflozin scaled linearly with age (10% per decade) and sex (∼20% more among women). [E1]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Sexual dimorphism and age effects in CKD and type 2 diabetes in the CONFIDENCE trial. (2026). Document: PMC13719707. Chunk: PMC13719707_abstract_360. Source: https://europepmc.org/articles/PMC13719707
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.07680000271648169,"[""PMC13719707""]","[""PMC13719707_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q008,exact,What was the age interaction p-value for combination therapy in CONFIDENCE?,True,with_verification,0.28.,"# Research investigation
+
+**Question:** What was the age interaction p-value for combination therapy in CONFIDENCE?
+
+## Source-supported findings
+
+
+### What was the age interaction p-value for combination therapy in CONFIDENCE?
+
+- Conclusions The UACR-lowering response of finerenone and empagliflozin scaled linearly with age (10% per decade) and sex (∼20% more among women). [E1]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Sexual dimorphism and age effects in CKD and type 2 diabetes in the CONFIDENCE trial. (2026). Document: PMC13719707. Chunk: PMC13719707_abstract_360. Source: https://europepmc.org/articles/PMC13719707
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.014900000678608194,"[""PMC13719707""]","[""PMC13719707_abstract_360""]",1.0,1.0,0.0,0.0,1.0
+Q009,exact,What was the bioavailability of BGS-formulated semaglutide?,True,without_verification,1.02 ± 0.05%.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What was the bioavailability of BGS-formulated semaglutide?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What was the bioavailability of BGS-formulated semaglutide?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What was the bioavailability of BGS-formulated semaglutide?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.01939999856404029,[],[],0.0,0.0,0.0,0.0,0.0
+Q009,exact,What was the bioavailability of BGS-formulated semaglutide?,True,with_verification,1.02 ± 0.05%.,"# Research investigation
+
+**Question:** What was the bioavailability of BGS-formulated semaglutide?
+
+## Source-supported findings
+
+
+### What was the bioavailability of BGS-formulated semaglutide?
+
+- Semaglutide also lowers blood pressure and improves lipid profiles by reducing triglycerides, small dense LDL particles, and postprandial lipemia, thereby further reducing atherogenic risk [ 12 ]. [V1-10]
+  - Verification: source supported only
+- Semaglutide improves renal function through multiple mechanisms, including weight loss, reduced blood pressure, improved glycemic control, and direct anti-inflammatory effects on the renal microvasculature. [V1-10]
+  - Verification: source supported only
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V1-10] Effects of Semaglutide on Cardiometabolic Risk in People with Obesity, With and Without Type 2 Diabetes: A Retrospective Observational Study (2026). Document: PMC13301239. Chunk: PMC13301239_body_0_900. Source: https://europepmc.org/articles/PMC13301239
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,1,1,0,0.015700003132224083,"[""PMC13301239""]","[""PMC13301239_body_0_900""]",0.0,0.0,0.0,0.0,0.0
+Q010,exact,How many elderly outpatients were recruited in the oral semaglutide versus DPP4i cognitive impairment study?,True,without_verification,246.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** How many elderly outpatients were recruited in the oral semaglutide versus DPP4i cognitive impairment study?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### How many elderly outpatients were recruited in the oral semaglutide versus DPP4i cognitive impairment study?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: How many elderly outpatients were recruited in the oral semaglutide versus DPP4i cognitive impairment study?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.018799997633323073,[],[],0.0,0.0,0.0,0.0,0.0
+Q010,exact,How many elderly outpatients were recruited in the oral semaglutide versus DPP4i cognitive impairment study?,True,with_verification,246.,"# Research investigation
+
+**Question:** How many elderly outpatients were recruited in the oral semaglutide versus DPP4i cognitive impairment study?
+
+## Source-supported findings
+
+
+### How many elderly outpatients were recruited in the oral semaglutide versus DPP4i cognitive impairment study?
+
+- In fact, our study observed a greater and more sustained reduction in HbA1c levels and HOMA in the oral semaglutide group versus the DPP4i group. [V1-2]
+  - Verification: source supported only
+- This was accompanied by a more pronounced reduction in BMI in patients receiving oral semaglutide (see Table 2 ). [V1-2]
+  - Verification: source supported only
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V1-2] Oral semaglutide vs DPP-4 inhibitors in reducing risk of cognitive impairment in elderly patients with HFpEF and obesity. (2026). Document: PMC13751725. Chunk: PMC13751725_body_3_0. Source: https://europepmc.org/articles/PMC13751725
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,1,1,0,0.01469999915570952,"[""PMC13751725""]","[""PMC13751725_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q011,semantic,Did metformin bring jaw bone measures completely back to normal in diabetic rats?,True,without_verification,"No, only partial restoration.","**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Did metformin bring jaw bone measures completely back to normal in diabetic rats?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### Did metformin bring jaw bone measures completely back to normal in diabetic rats?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Did metformin bring jaw bone measures completely back to normal in diabetic rats?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.012900000001536682,[],[],0.0,0.0,0.0,0.0,0.0
+Q011,semantic,Did metformin bring jaw bone measures completely back to normal in diabetic rats?,True,with_verification,"No, only partial restoration.","# Research investigation
+
+**Question:** Did metformin bring jaw bone measures completely back to normal in diabetic rats?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### Did metformin bring jaw bone measures completely back to normal in diabetic rats?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Did metformin bring jaw bone measures completely back to normal in diabetic rats?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.004400000761961564,[],[],0.0,0.0,0.0,0.0,0.0
+Q012,semantic,Is there firm evidence that probiotics interact meaningfully with semaglutide?,True,without_verification,No; further studies are needed.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Is there firm evidence that probiotics interact meaningfully with semaglutide?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### Is there firm evidence that probiotics interact meaningfully with semaglutide?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Is there firm evidence that probiotics interact meaningfully with semaglutide?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.009599996701581404,[],[],0.0,0.0,0.0,0.0,0.0
+Q012,semantic,Is there firm evidence that probiotics interact meaningfully with semaglutide?,True,with_verification,No; further studies are needed.,"# Research investigation
+
+**Question:** Is there firm evidence that probiotics interact meaningfully with semaglutide?
+
+## Source-supported findings
+
+
+### Is there firm evidence that probiotics interact meaningfully with semaglutide?
+
+- Oral semaglutide was effective at improving lowering medication or medication for obesity within 60 glycaemic control compared with placebo and active days before screening, except for short-term (14 days) insucomparators, with a safety profile consistent with the GLP- lin use; renal impairment (eGFR <60 ml/min per 1.73 m2); 1RA class; gastrointestinal symptoms were the most common history/presence of pancreatitis (acute or chronic); history/ adverse events (AEs) [7, 8, 25–30]. [V1-14]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V1-14] Efficacy and safety of oral semaglutide monotherapy vs placebo in a predominantly Chinese population with type 2 diabetes (PIONEER 11): a double-blind, Phase IIIa, randomised trial (2024). Document: PMC11410837. Chunk: PMC11410837_page_3_1080. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11410837/
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.011000000085914508,"[""PMC11410837""]","[""PMC11410837_page_3_1080""]",0.0,0.0,0.0,0.0,0.0
+Q013,semantic,Did the empagliflozin TMAO trial establish a statistically reliable increase?,True,without_verification,No; the trend was not statistically significant.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Did the empagliflozin TMAO trial establish a statistically reliable increase?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### Did the empagliflozin TMAO trial establish a statistically reliable increase?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Did the empagliflozin TMAO trial establish a statistically reliable increase?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.021299998479662463,[],[],0.0,0.0,0.0,0.0,0.0
+Q013,semantic,Did the empagliflozin TMAO trial establish a statistically reliable increase?,True,with_verification,No; the trend was not statistically significant.,"# Research investigation
+
+**Question:** Did the empagliflozin TMAO trial establish a statistically reliable increase?
+
+## Source-supported findings
+
+
+### Did the empagliflozin TMAO trial establish a statistically reliable increase?
+
+- In 800 adults with CKD and T2D, the combination of finerenone plus empagliflozin produced a 52% reduction in UACR at day 180, compared with 32% for finerenone alone and 29% for empagliflozin alone. [V1-12]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V1-12] Combination finerenone and empagliflozin for chronic kidney disease with type 2 diabetes: a target trial emulation. (2026). Document: PMC13727606. Chunk: PMC13727606_body_1_180. Source: https://europepmc.org/articles/PMC13727606
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.008899998647393659,"[""PMC13727606""]","[""PMC13727606_body_1_180""]",0.0,0.0,0.0,0.0,0.0
+Q014,semantic,Can the renal pelvis cancer cell experiment establish clinical benefit of empagliflozin in humans?,True,without_verification,No; in vivo and clinical investigations are needed.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Can the renal pelvis cancer cell experiment establish clinical benefit of empagliflozin in humans?
+
+## Unverified candidate findings
+
+
+### Can the renal pelvis cancer cell experiment establish clinical benefit of empagliflozin in humans?
+
+- supporting the renal safety profile of empagliflozin when used in patients with preserved baseline kidney function. [E2]
+  - Verification: not independently verified
+- In 800 adults with CKD and T2D, the combination of finerenone plus empagliflozin produced a 52% reduction in UACR at day 180, compared with 32% for finerenone alone and 29% for empagliflozin alone. [E3]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E2] Evaluating the Safety and Effectiveness of Empagliflozin (Empiget™) in Type-2 Diabetes Patients: A Post-Marketing Surveillance Study in Sri Lanka (2026). Document: PMC13863169. Chunk: PMC13863169_body_3_540. Source: https://europepmc.org/articles/PMC13863169
+- [E3] Combination finerenone and empagliflozin for chronic kidney disease with type 2 diabetes: a target trial emulation. (2026). Document: PMC13727606. Chunk: PMC13727606_body_1_180. Source: https://europepmc.org/articles/PMC13727606
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,0,0.0698000003467314,"[""PMC13727606"", ""PMC13863169""]","[""PMC13727606_body_1_180"", ""PMC13863169_body_3_540""]",0.0,0.0,0.0,0.0,0.0
+Q014,semantic,Can the renal pelvis cancer cell experiment establish clinical benefit of empagliflozin in humans?,True,with_verification,No; in vivo and clinical investigations are needed.,"# Research investigation
+
+**Question:** Can the renal pelvis cancer cell experiment establish clinical benefit of empagliflozin in humans?
+
+## Source-supported findings
+
+
+### Can the renal pelvis cancer cell experiment establish clinical benefit of empagliflozin in humans?
+
+- supporting the renal safety profile of empagliflozin when used in patients with preserved baseline kidney function. [E2]
+  - Verification: source supported only
+- In 800 adults with CKD and T2D, the combination of finerenone plus empagliflozin produced a 52% reduction in UACR at day 180, compared with 32% for finerenone alone and 29% for empagliflozin alone. [E3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E2] Evaluating the Safety and Effectiveness of Empagliflozin (Empiget™) in Type-2 Diabetes Patients: A Post-Marketing Surveillance Study in Sri Lanka (2026). Document: PMC13863169. Chunk: PMC13863169_body_3_540. Source: https://europepmc.org/articles/PMC13863169
+- [E3] Combination finerenone and empagliflozin for chronic kidney disease with type 2 diabetes: a target trial emulation. (2026). Document: PMC13727606. Chunk: PMC13727606_body_1_180. Source: https://europepmc.org/articles/PMC13727606
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,0,0.013200002285884693,"[""PMC13727606"", ""PMC13863169""]","[""PMC13727606_body_1_180"", ""PMC13863169_body_3_540""]",0.0,0.0,0.0,0.0,0.0
+Q015,semantic,Did loss of FGF21 weaken the metabolic benefits of empagliflozin in diabetic mice?,True,without_verification,"Yes, benefits were largely abrogated in knockout mice.","**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Did loss of FGF21 weaken the metabolic benefits of empagliflozin in diabetic mice?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### Did loss of FGF21 weaken the metabolic benefits of empagliflozin in diabetic mice?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Did loss of FGF21 weaken the metabolic benefits of empagliflozin in diabetic mice?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.011000000085914508,[],[],0.0,0.0,0.0,0.0,0.0
+Q015,semantic,Did loss of FGF21 weaken the metabolic benefits of empagliflozin in diabetic mice?,True,with_verification,"Yes, benefits were largely abrogated in knockout mice.","# Research investigation
+
+**Question:** Did loss of FGF21 weaken the metabolic benefits of empagliflozin in diabetic mice?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### Did loss of FGF21 weaken the metabolic benefits of empagliflozin in diabetic mice?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Did loss of FGF21 weaken the metabolic benefits of empagliflozin in diabetic mice?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0038000034692231566,[],[],0.0,0.0,0.0,0.0,0.0
+Q016,semantic,Did metformin users in SCOPE have a clear advantage in grip strength?,True,without_verification,No significant difference.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Did metformin users in SCOPE have a clear advantage in grip strength?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### Did metformin users in SCOPE have a clear advantage in grip strength?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Did metformin users in SCOPE have a clear advantage in grip strength?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.010299998393747956,[],[],0.0,0.0,0.0,0.0,0.0
+Q016,semantic,Did metformin users in SCOPE have a clear advantage in grip strength?,True,with_verification,No significant difference.,"# Research investigation
+
+**Question:** Did metformin users in SCOPE have a clear advantage in grip strength?
+
+## Source-supported findings
+
+
+### Did metformin users in SCOPE have a clear advantage in grip strength?
+
+- Metformin has previously been found to improve physical activities such as gait speed, hand grip strength and Short Physical Performance Battery (SPPB); however, findings have also shown no effect. 25 26 The improved hand grip strength in the metformin group may be due to its potential muscle-protective effects but could also be due to its effect on inflammation and oxidative stress. 26 Given that older adults with T2D are at heightened risk of multimorbidity, functional decline, cognitive impairment and cardiovascular events, it is crucial to examine how metformin use relates to these outcomes. [V1-3]
+  - Verification: source supported only
+  - Limitation: Explicit uncertainty in the source
+- Moreover, handgrip strength, an indicator of muscle strength and sarcopenia, showed no significant differences at baseline or over time, indicating that metformin’s benefits may not extend to physical performance or muscle strength in this group of older individuals with T2D. [V1-5]
+  - Verification: source supported only
+  - Limitation: Explicit uncertainty in the source
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V1-3] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_body_1_720. Source: https://europepmc.org/articles/PMC13756269
+- [V1-5] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_body_4_360. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,1,2,0,0.01979999797185883,"[""PMC13756269""]","[""PMC13756269_body_1_720"", ""PMC13756269_body_4_360""]",1.0,1.0,0.0,0.0,1.0
+Q017,semantic,Can genetic testing routinely guide SGLT2 inhibitor selection based on the pharmacogenomics review?,True,without_verification,Evidence is preliminary and insufficient for routine genotype-based therapy.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Can genetic testing routinely guide SGLT2 inhibitor selection based on the pharmacogenomics review?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### Can genetic testing routinely guide SGLT2 inhibitor selection based on the pharmacogenomics review?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Can genetic testing routinely guide SGLT2 inhibitor selection based on the pharmacogenomics review?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.01049999991664663,[],[],0.0,0.0,0.0,0.0,0.0
+Q017,semantic,Can genetic testing routinely guide SGLT2 inhibitor selection based on the pharmacogenomics review?,True,with_verification,Evidence is preliminary and insufficient for routine genotype-based therapy.,"# Research investigation
+
+**Question:** Can genetic testing routinely guide SGLT2 inhibitor selection based on the pharmacogenomics review?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### Can genetic testing routinely guide SGLT2 inhibitor selection based on the pharmacogenomics review?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Can genetic testing routinely guide SGLT2 inhibitor selection based on the pharmacogenomics review?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0034999975468963385,[],[],0.0,0.0,0.0,0.0,0.0
+Q018,semantic,Does the finerenone empagliflozin target trial emulation exactly reproduce CONFIDENCE?,True,without_verification,"No; sequential initiation within 90 days was allowed, unlike simultaneous initiation.","**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Does the finerenone empagliflozin target trial emulation exactly reproduce CONFIDENCE?
+
+## Unverified candidate findings
+
+
+### finerenone research
+
+- The hyperkalemia incidence rates suggest that, among recipients without eGFR decline ≥30%, the addition of empagliflozin to finerenone may provide a degree of protection against the risk of hyperkalemia associated with nonsteroidal mineralocorticoid receptor antagonist therapy. [E3]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Explicit uncertainty in the source
+  - Limitation: Association does not establish causation
+- In practice, careful monitoring of potassium would be prudent in patients with an eGFR decline ≥30% following the initiation of treatment with finerenone, either alone or with an SGLT2i. [E3]
+  - Verification: not independently verified
+- Our exploratory causal mediation analysis showed that the mechanisms for UACR reduction differed markedly between empagliflozin and finerenone. [E3]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E6]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E6]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E3] Acute eGFR Changes and Their Mediation of Albuminuria Reduction with Empagliflozin and Finerenone. (2026). Document: PMC13567893. Chunk: PMC13567893_body_3_720. Source: https://europepmc.org/articles/PMC13567893
+- [E6] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",5,0,1,2,2,0,0.14830000145593658,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q018,semantic,Does the finerenone empagliflozin target trial emulation exactly reproduce CONFIDENCE?,True,with_verification,"No; sequential initiation within 90 days was allowed, unlike simultaneous initiation.","# Research investigation
+
+**Question:** Does the finerenone empagliflozin target trial emulation exactly reproduce CONFIDENCE?
+
+## Source-supported findings
+
+
+### finerenone research
+
+- The hyperkalemia incidence rates suggest that, among recipients without eGFR decline ≥30%, the addition of empagliflozin to finerenone may provide a degree of protection against the risk of hyperkalemia associated with nonsteroidal mineralocorticoid receptor antagonist therapy. [E3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Explicit uncertainty in the source
+  - Limitation: Association does not establish causation
+- In practice, careful monitoring of potassium would be prudent in patients with an eGFR decline ≥30% following the initiation of treatment with finerenone, either alone or with an SGLT2i. [E3]
+  - Verification: source supported only
+- Our exploratory causal mediation analysis showed that the mechanisms for UACR reduction differed markedly between empagliflozin and finerenone. [E3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E6]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E6]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E3] Acute eGFR Changes and Their Mediation of Albuminuria Reduction with Empagliflozin and Finerenone. (2026). Document: PMC13567893. Chunk: PMC13567893_body_3_720. Source: https://europepmc.org/articles/PMC13567893
+- [E6] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",5,0,1,2,2,0,0.023799999326001853,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q019,semantic,Did maternal metformin exposure compromise microbial community richness in non-diabetic mice?,True,without_verification,No.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Did maternal metformin exposure compromise microbial community richness in non-diabetic mice?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### Did maternal metformin exposure compromise microbial community richness in non-diabetic mice?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Did maternal metformin exposure compromise microbial community richness in non-diabetic mice?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.011200001608813182,[],[],0.0,0.0,0.0,0.0,0.0
+Q019,semantic,Did maternal metformin exposure compromise microbial community richness in non-diabetic mice?,True,with_verification,No.,"# Research investigation
+
+**Question:** Did maternal metformin exposure compromise microbial community richness in non-diabetic mice?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### Did maternal metformin exposure compromise microbial community richness in non-diabetic mice?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: Did maternal metformin exposure compromise microbial community richness in non-diabetic mice?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0040000013541430235,[],[],0.0,0.0,0.0,0.0,0.0
+Q020,semantic,Can the short semaglutide dapagliflozin retrospective study prove lasting kidney benefit?,True,without_verification,"No; short observation, retrospective design and modest sample.","**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Can the short semaglutide dapagliflozin retrospective study prove lasting kidney benefit?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### dapagliflozin research
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+- Insufficient evidence for: dapagliflozin research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,2,0.008699997124494985,[],[],0.0,0.0,0.0,0.0,0.0
+Q020,semantic,Can the short semaglutide dapagliflozin retrospective study prove lasting kidney benefit?,True,with_verification,"No; short observation, retrospective design and modest sample.","# Research investigation
+
+**Question:** Can the short semaglutide dapagliflozin retrospective study prove lasting kidney benefit?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### dapagliflozin research
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+- Insufficient evidence for: dapagliflozin research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,2,0.0041000021155923605,[],[],0.0,0.0,0.0,0.0,0.0
+Q021,temporal,"In the 2026 Italian oral semaglutide cohort, how much did body weight change over 24 months?",True,without_verification,Decreased 5.7 kg.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 Italian oral semaglutide cohort, how much did body weight change over 24 months?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### In the 2026 Italian oral semaglutide cohort, how much did body weight change over 24 months?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 Italian oral semaglutide cohort, how much did body weight change over 24 months?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.008899998647393659,[],[],0.0,0.0,0.0,0.0,0.0
+Q021,temporal,"In the 2026 Italian oral semaglutide cohort, how much did body weight change over 24 months?",True,with_verification,Decreased 5.7 kg.,"# Research investigation
+
+**Question:** In the 2026 Italian oral semaglutide cohort, how much did body weight change over 24 months?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### In the 2026 Italian oral semaglutide cohort, how much did body weight change over 24 months?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 Italian oral semaglutide cohort, how much did body weight change over 24 months?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0030000010156072676,[],[],0.0,0.0,0.0,0.0,0.0
+Q022,temporal,"In the 2026 Sri Lankan empagliflozin surveillance study, how did median HbA1c change over six months?",True,without_verification,8.9% to 7.4%.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 Sri Lankan empagliflozin surveillance study, how did median HbA1c change over six months?
+
+## Unverified candidate findings
+
+
+### In the 2026 Sri Lankan empagliflozin surveillance study, how did median HbA1c change over six months?
+
+- In the present cohort, empagliflozin initiation was associated with clinically meaningful reductions in HbA1c and fasting blood glucose, accompanied by modest but consistent reductions in body weight and blood pressure. [E1]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+- 4 Discussion This prospective, multicenter, large‐scale observational real‐world study in Chinese patients with T2DM population showed that switching to the metformin and empagliflozin FDC tablet led to improvements in HbA1c, fasting glucose, body weight, waist circumference, and blood pressure. [E3]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Evaluating the Safety and Effectiveness of Empagliflozin (Empiget™) in Type-2 Diabetes Patients: A Post-Marketing Surveillance Study in Sri Lanka (2026). Document: PMC13863169. Chunk: PMC13863169_body_3_0. Source: https://europepmc.org/articles/PMC13863169
+- [E3] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_3_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,0,0.06270000085351057,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q022,temporal,"In the 2026 Sri Lankan empagliflozin surveillance study, how did median HbA1c change over six months?",True,with_verification,8.9% to 7.4%.,"# Research investigation
+
+**Question:** In the 2026 Sri Lankan empagliflozin surveillance study, how did median HbA1c change over six months?
+
+## Source-supported findings
+
+
+### In the 2026 Sri Lankan empagliflozin surveillance study, how did median HbA1c change over six months?
+
+- In the present cohort, empagliflozin initiation was associated with clinically meaningful reductions in HbA1c and fasting blood glucose, accompanied by modest but consistent reductions in body weight and blood pressure. [E1]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+- 4 Discussion This prospective, multicenter, large‐scale observational real‐world study in Chinese patients with T2DM population showed that switching to the metformin and empagliflozin FDC tablet led to improvements in HbA1c, fasting glucose, body weight, waist circumference, and blood pressure. [E3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Evaluating the Safety and Effectiveness of Empagliflozin (Empiget™) in Type-2 Diabetes Patients: A Post-Marketing Surveillance Study in Sri Lanka (2026). Document: PMC13863169. Chunk: PMC13863169_body_3_0. Source: https://europepmc.org/articles/PMC13863169
+- [E3] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_3_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,0,0.0121000011858996,"[""PMC13617391"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13863169_body_3_0""]",1.0,1.0,0.0,0.0,1.0
+Q023,temporal,"In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?",True,without_verification,No.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### empagliflozin uacr. Date constraint: In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+
+Insufficient evidence was identified for this research step.
+
+### canagliflozin uacr. Date constraint: In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: empagliflozin uacr. Date constraint: In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+- Insufficient evidence for: canagliflozin uacr. Date constraint: In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,2,0.012600001355167478,[],[],0.0,0.0,0.0,0.0,0.0
+Q023,temporal,"In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?",True,with_verification,No.,"# Research investigation
+
+**Question:** In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### empagliflozin uacr. Date constraint: In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+
+Insufficient evidence was identified for this research step.
+
+### canagliflozin uacr. Date constraint: In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: empagliflozin uacr. Date constraint: In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+- Insufficient evidence for: canagliflozin uacr. Date constraint: In the 2026 empagliflozin canagliflozin cohort, was the 12-month UACR advantage sustained at 18 months?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,2,0.004600002284860238,[],[],0.0,0.0,0.0,0.0,0.0
+Q024,temporal,"In the 2026 metformin lung cancer meta-analysis, what was the hazard ratio for use longer than three years?",True,without_verification,0.87.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 metformin lung cancer meta-analysis, what was the hazard ratio for use longer than three years?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### In the 2026 metformin lung cancer meta-analysis, what was the hazard ratio for use longer than three years?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 metformin lung cancer meta-analysis, what was the hazard ratio for use longer than three years?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.008699997124494985,[],[],0.0,0.0,0.0,0.0,0.0
+Q024,temporal,"In the 2026 metformin lung cancer meta-analysis, what was the hazard ratio for use longer than three years?",True,with_verification,0.87.,"# Research investigation
+
+**Question:** In the 2026 metformin lung cancer meta-analysis, what was the hazard ratio for use longer than three years?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### In the 2026 metformin lung cancer meta-analysis, what was the hazard ratio for use longer than three years?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 metformin lung cancer meta-analysis, what was the hazard ratio for use longer than three years?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0034000004234258085,[],[],0.0,0.0,0.0,0.0,0.0
+Q025,temporal,"In the 2026 claudication review, what maximum walking distance improvement was reported for semaglutide at 52 weeks?",True,without_verification,39.9 m.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 claudication review, what maximum walking distance improvement was reported for semaglutide at 52 weeks?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### In the 2026 claudication review, what maximum walking distance improvement was reported for semaglutide at 52 weeks?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 claudication review, what maximum walking distance improvement was reported for semaglutide at 52 weeks?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.00799999907030724,[],[],0.0,0.0,0.0,0.0,0.0
+Q025,temporal,"In the 2026 claudication review, what maximum walking distance improvement was reported for semaglutide at 52 weeks?",True,with_verification,39.9 m.,"# Research investigation
+
+**Question:** In the 2026 claudication review, what maximum walking distance improvement was reported for semaglutide at 52 weeks?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### In the 2026 claudication review, what maximum walking distance improvement was reported for semaglutide at 52 weeks?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 claudication review, what maximum walking distance improvement was reported for semaglutide at 52 weeks?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0030000010156072676,[],[],0.0,0.0,0.0,0.0,0.0
+Q026,temporal,"In the 2026 Italian semaglutide study, what proportion achieved the composite endpoint at 24 months?",True,without_verification,44.0%.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 Italian semaglutide study, what proportion achieved the composite endpoint at 24 months?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### In the 2026 Italian semaglutide study, what proportion achieved the composite endpoint at 24 months?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 Italian semaglutide study, what proportion achieved the composite endpoint at 24 months?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.008999999408842996,[],[],0.0,0.0,0.0,0.0,0.0
+Q026,temporal,"In the 2026 Italian semaglutide study, what proportion achieved the composite endpoint at 24 months?",True,with_verification,44.0%.,"# Research investigation
+
+**Question:** In the 2026 Italian semaglutide study, what proportion achieved the composite endpoint at 24 months?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### In the 2026 Italian semaglutide study, what proportion achieved the composite endpoint at 24 months?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 Italian semaglutide study, what proportion achieved the composite endpoint at 24 months?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0036999990697950125,[],[],0.0,0.0,0.0,0.0,0.0
+Q027,temporal,"In the 2026 cognitive impairment cohort, how many new cases occurred after one year with oral semaglutide versus DPP4i?",True,without_verification,33 versus 73.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 cognitive impairment cohort, how many new cases occurred after one year with oral semaglutide versus DPP4i?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### In the 2026 cognitive impairment cohort, how many new cases occurred after one year with oral semaglutide versus DPP4i?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 cognitive impairment cohort, how many new cases occurred after one year with oral semaglutide versus DPP4i?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.010200001270277426,[],[],0.0,0.0,0.0,0.0,0.0
+Q027,temporal,"In the 2026 cognitive impairment cohort, how many new cases occurred after one year with oral semaglutide versus DPP4i?",True,with_verification,33 versus 73.,"# Research investigation
+
+**Question:** In the 2026 cognitive impairment cohort, how many new cases occurred after one year with oral semaglutide versus DPP4i?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### In the 2026 cognitive impairment cohort, how many new cases occurred after one year with oral semaglutide versus DPP4i?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 cognitive impairment cohort, how many new cases occurred after one year with oral semaglutide versus DPP4i?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0036999990697950125,[],[],0.0,0.0,0.0,0.0,0.0
+Q028,temporal,"In the 2026 CONFIDENCE analysis, how much greater was UACR reduction in women at day 180?",True,without_verification,18.6%.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 CONFIDENCE analysis, how much greater was UACR reduction in women at day 180?
+
+## Unverified candidate findings
+
+
+### In the 2026 CONFIDENCE analysis, how much greater was UACR reduction in women at day 180?
+
+- Regarding the albuminuria response, a ≥30% reduction in UACR was observed in 23.6%, 32.3%, 44.6%, 43.7%, and 39.3% of patients in the empagliflozin group at 3, 6, 12, 15, and 18 months, respectively. [E1]
+  - Verification: not independently verified
+- At day 180, the reduction in UACR with combination therapy was 29% (95% CI, 15 to 40) greater than with finerenone alone. [E2]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Longitudinal Changes in Albuminuria and Estimated Glomerular Filtration Rate in Patients with Type 2 Diabetes Treated with Empagliflozin or Canagliflozin: A Real-World Cohort Study. (2026). Document: PMC13763589. Chunk: PMC13763589_body_2_2520. Source: https://europepmc.org/articles/PMC13763589
+- [E2] Acute eGFR Changes and Their Mediation of Albuminuria Reduction with Empagliflozin and Finerenone. (2026). Document: PMC13567893. Chunk: PMC13567893_body_2_2700. Source: https://europepmc.org/articles/PMC13567893
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,0,0.08040000102482736,"[""PMC13567893"", ""PMC13763589""]","[""PMC13567893_body_2_2700"", ""PMC13763589_body_2_2520""]",0.0,0.0,0.0,0.0,0.0
+Q028,temporal,"In the 2026 CONFIDENCE analysis, how much greater was UACR reduction in women at day 180?",True,with_verification,18.6%.,"# Research investigation
+
+**Question:** In the 2026 CONFIDENCE analysis, how much greater was UACR reduction in women at day 180?
+
+## Source-supported findings
+
+
+### In the 2026 CONFIDENCE analysis, how much greater was UACR reduction in women at day 180?
+
+- Regarding the albuminuria response, a ≥30% reduction in UACR was observed in 23.6%, 32.3%, 44.6%, 43.7%, and 39.3% of patients in the empagliflozin group at 3, 6, 12, 15, and 18 months, respectively. [E1]
+  - Verification: source supported only
+- At day 180, the reduction in UACR with combination therapy was 29% (95% CI, 15 to 40) greater than with finerenone alone. [E2]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Longitudinal Changes in Albuminuria and Estimated Glomerular Filtration Rate in Patients with Type 2 Diabetes Treated with Empagliflozin or Canagliflozin: A Real-World Cohort Study. (2026). Document: PMC13763589. Chunk: PMC13763589_body_2_2520. Source: https://europepmc.org/articles/PMC13763589
+- [E2] Acute eGFR Changes and Their Mediation of Albuminuria Reduction with Empagliflozin and Finerenone. (2026). Document: PMC13567893. Chunk: PMC13567893_body_2_2700. Source: https://europepmc.org/articles/PMC13567893
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,0,0.015399997209897265,"[""PMC13567893"", ""PMC13763589""]","[""PMC13567893_body_2_2700"", ""PMC13763589_body_2_2520""]",0.0,0.0,0.0,0.0,0.0
+Q029,temporal,"In the 2026 semaglutide dapagliflozin study, was an increase in recorded adverse events detected during eight weeks?",True,without_verification,No increase detected; not proof of long-term safety.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 semaglutide dapagliflozin study, was an increase in recorded adverse events detected during eight weeks?
+
+## Unverified candidate findings
+
+
+### semaglutide research. Date constraint: In the 2026 semaglutide dapagliflozin study, was an increase in recorded adverse events detected during eight weeks?
+
+- In patients with T2DM complicated by CKD, semaglutide combined with dapagliflozin was associated with greater short-term improvements in glycemic control, inflammatory markers, and renal function-related indicators, as well as a higher exploratory clinical response rate, than either monotherapy. [E1]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+### dapagliflozin research. Date constraint: In the 2026 semaglutide dapagliflozin study, was an increase in recorded adverse events detected during eight weeks?
+
+- In patients with T2DM complicated by CKD, semaglutide combined with dapagliflozin was associated with greater short-term improvements in glycemic control, inflammatory markers, and renal function-related indicators, as well as a higher exploratory clinical response rate, than either monotherapy. [E1]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Short-term clinical efficacy and recorded adverse events of semaglutide combined with dapagliflozin in patients with type 2 diabetes mellitus and chronic kidney disease (2026). Document: PMC13657616. Chunk: PMC13657616_abstract_360. Source: https://europepmc.org/articles/PMC13657616
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.05880000026081689,"[""PMC13657616""]","[""PMC13657616_abstract_360""]",1.0,1.0,1.0,1.0,1.0
+Q029,temporal,"In the 2026 semaglutide dapagliflozin study, was an increase in recorded adverse events detected during eight weeks?",True,with_verification,No increase detected; not proof of long-term safety.,"# Research investigation
+
+**Question:** In the 2026 semaglutide dapagliflozin study, was an increase in recorded adverse events detected during eight weeks?
+
+## Source-supported findings
+
+
+### semaglutide research. Date constraint: In the 2026 semaglutide dapagliflozin study, was an increase in recorded adverse events detected during eight weeks?
+
+- In patients with T2DM complicated by CKD, semaglutide combined with dapagliflozin was associated with greater short-term improvements in glycemic control, inflammatory markers, and renal function-related indicators, as well as a higher exploratory clinical response rate, than either monotherapy. [E1]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+### dapagliflozin research. Date constraint: In the 2026 semaglutide dapagliflozin study, was an increase in recorded adverse events detected during eight weeks?
+
+- In patients with T2DM complicated by CKD, semaglutide combined with dapagliflozin was associated with greater short-term improvements in glycemic control, inflammatory markers, and renal function-related indicators, as well as a higher exploratory clinical response rate, than either monotherapy. [E1]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Short-term clinical efficacy and recorded adverse events of semaglutide combined with dapagliflozin in patients with type 2 diabetes mellitus and chronic kidney disease (2026). Document: PMC13657616. Chunk: PMC13657616_abstract_360. Source: https://europepmc.org/articles/PMC13657616
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.008800001523923129,"[""PMC13657616""]","[""PMC13657616_abstract_360""]",1.0,1.0,1.0,1.0,1.0
+Q030,temporal,"In the 2026 SCOPE study, what was the duration of cognitive follow-up?",True,without_verification,Two years.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** In the 2026 SCOPE study, what was the duration of cognitive follow-up?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### In the 2026 SCOPE study, what was the duration of cognitive follow-up?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 SCOPE study, what was the duration of cognitive follow-up?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.010399999155197293,[],[],0.0,0.0,0.0,0.0,0.0
+Q030,temporal,"In the 2026 SCOPE study, what was the duration of cognitive follow-up?",True,with_verification,Two years.,"# Research investigation
+
+**Question:** In the 2026 SCOPE study, what was the duration of cognitive follow-up?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### In the 2026 SCOPE study, what was the duration of cognitive follow-up?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: In the 2026 SCOPE study, what was the duration of cognitive follow-up?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,0,0,0,1,0.0032999996619764715,[],[],0.0,0.0,0.0,0.0,0.0
+Q031,relationship,Compare reported body weight changes in the Italian oral semaglutide cohort and Sri Lankan empagliflozin surveillance study.,True,without_verification,5.7 kg reduction over 24 months versus approximately 2 kg over six months; not a head-to-head comparison.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Compare reported body weight changes in the Italian oral semaglutide cohort and Sri Lankan empagliflozin surveillance study.
+
+## Unverified candidate findings
+
+
+### semaglutide body weight
+
+- Conclusions In conclusion, semaglutide treatment was associated with significant improvements in body weight, glycemic control, body composition, insulin resistance, and cardiometabolic risk markers in people with obesity, with and without T2DM. [E3]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+
+### empagliflozin body weight
+
+- Conclusion: In this realworld postmarketing surveillance study, empagliflozin 10 mg demonstrated a favorable safety and tolerability profile and was associated with improvements in glycemic control, body weight, and blood pressure over six months. [E4]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E3] Effects of Semaglutide on Cardiometabolic Risk in People with Obesity, With and Without Type 2 Diabetes: A Retrospective Observational Study (2026). Document: PMC13301239. Chunk: PMC13301239_body_4_0. Source: https://europepmc.org/articles/PMC13301239
+- [E4] Evaluating the Safety and Effectiveness of Empagliflozin (Empiget™) in Type-2 Diabetes Patients: A Post-Marketing Surveillance Study in Sri Lanka (2026). Document: PMC13863169. Chunk: PMC13863169_abstract_360. Source: https://europepmc.org/articles/PMC13863169
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,0,0.0810999990790151,"[""PMC13301239"", ""PMC13863169""]","[""PMC13301239_body_4_0"", ""PMC13863169_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q031,relationship,Compare reported body weight changes in the Italian oral semaglutide cohort and Sri Lankan empagliflozin surveillance study.,True,with_verification,5.7 kg reduction over 24 months versus approximately 2 kg over six months; not a head-to-head comparison.,"# Research investigation
+
+**Question:** Compare reported body weight changes in the Italian oral semaglutide cohort and Sri Lankan empagliflozin surveillance study.
+
+## Source-supported findings
+
+
+### semaglutide body weight
+
+- Conclusions In conclusion, semaglutide treatment was associated with significant improvements in body weight, glycemic control, body composition, insulin resistance, and cardiometabolic risk markers in people with obesity, with and without T2DM. [E3]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+
+### empagliflozin body weight
+
+- Conclusion: In this realworld postmarketing surveillance study, empagliflozin 10 mg demonstrated a favorable safety and tolerability profile and was associated with improvements in glycemic control, body weight, and blood pressure over six months. [E4]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E3] Effects of Semaglutide on Cardiometabolic Risk in People with Obesity, With and Without Type 2 Diabetes: A Retrospective Observational Study (2026). Document: PMC13301239. Chunk: PMC13301239_body_4_0. Source: https://europepmc.org/articles/PMC13301239
+- [E4] Evaluating the Safety and Effectiveness of Empagliflozin (Empiget™) in Type-2 Diabetes Patients: A Post-Marketing Surveillance Study in Sri Lanka (2026). Document: PMC13863169. Chunk: PMC13863169_abstract_360. Source: https://europepmc.org/articles/PMC13863169
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,2,2,0,0.014500001270789653,"[""PMC13301239"", ""PMC13863169""]","[""PMC13301239_body_4_0"", ""PMC13863169_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q032,relationship,Contrast grip strength findings in the SCOPE metformin cohort and elderly metformin sarcopenia study.,True,without_verification,SCOPE found no significant difference; the sarcopenia study associated long-term use with more low grip strength. Different studies do not establish a contradiction.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Contrast grip strength findings in the SCOPE metformin cohort and elderly metformin sarcopenia study.
+
+## Unverified candidate findings
+
+
+### Contrast grip strength findings in the SCOPE metformin cohort and elderly metformin sarcopenia study.
+
+- Moreover, handgrip strength, an indicator of muscle strength and sarcopenia, showed no significant differences at baseline or over time, indicating that metformin’s benefits may not extend to physical performance or muscle strength in this group of older individuals with T2D. [E2]
+  - Verification: not independently verified
+  - Limitation: Explicit uncertainty in the source
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E2] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_body_4_360. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.037999998312443495,"[""PMC13756269""]","[""PMC13756269_body_4_360""]",1.0,0.5,0.0,0.0,0.0
+Q032,relationship,Contrast grip strength findings in the SCOPE metformin cohort and elderly metformin sarcopenia study.,True,with_verification,SCOPE found no significant difference; the sarcopenia study associated long-term use with more low grip strength. Different studies do not establish a contradiction.,"# Research investigation
+
+**Question:** Contrast grip strength findings in the SCOPE metformin cohort and elderly metformin sarcopenia study.
+
+## Source-supported findings
+
+
+### Contrast grip strength findings in the SCOPE metformin cohort and elderly metformin sarcopenia study.
+
+- Moreover, handgrip strength, an indicator of muscle strength and sarcopenia, showed no significant differences at baseline or over time, indicating that metformin’s benefits may not extend to physical performance or muscle strength in this group of older individuals with T2D. [E2]
+  - Verification: source supported only
+  - Limitation: Explicit uncertainty in the source
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E2] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_body_4_360. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.008299997716676444,"[""PMC13756269""]","[""PMC13756269_body_4_360""]",1.0,0.5,0.0,0.0,0.0
+Q033,relationship,Compare renal marker findings in the Italian semaglutide cohort and empagliflozin canagliflozin cohort.,True,without_verification,eGFR and UACR stable in the Italian cohort; comparable trajectories between SGLT2 inhibitors over 18 months.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Compare renal marker findings in the Italian semaglutide cohort and empagliflozin canagliflozin cohort.
+
+## Unverified candidate findings
+
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E6]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E6]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+### canagliflozin research
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+- Insufficient evidence for: canagliflozin research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E6] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,1,1,2,0.0670000008540228,"[""PMC13617391""]","[""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q033,relationship,Compare renal marker findings in the Italian semaglutide cohort and empagliflozin canagliflozin cohort.,True,with_verification,eGFR and UACR stable in the Italian cohort; comparable trajectories between SGLT2 inhibitors over 18 months.,"# Research investigation
+
+**Question:** Compare renal marker findings in the Italian semaglutide cohort and empagliflozin canagliflozin cohort.
+
+## Source-supported findings
+
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E6]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E6]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+### canagliflozin research
+
+- Sodium–glucose cotransporter 2 inhibitors (SGLT2is) have been shown to improve pre-specified renal outcomes, including reductions in albuminuria and preservation of glomerular filtration rate (GFR), in multiple cardiovascular outcome trials (CVOTs), such as EMPA-REG (Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes trial) (empagliflozin) [ 3 ], CANVAS (CANagliflozin cardioVascular Assessment Study) (canagliflozin) [ 4 , 5 ], and DECLARE-TIMI58 (Dapagliflozin Effect on Cardiovascular Events–Thrombolysis in Myocardial Infarction 58) (dapagliflozin) [ 6 ]. [V3-5]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E6] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+- [V3-5] Longitudinal Changes in Albuminuria and Estimated Glomerular Filtration Rate in Patients with Type 2 Diabetes Treated with Empagliflozin or Canagliflozin: A Real-World Cohort Study. (2026). Document: PMC13763589. Chunk: PMC13763589_body_0_180. Source: https://europepmc.org/articles/PMC13763589
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",3,0,1,2,2,1,0.017899998056236655,"[""PMC13617391"", ""PMC13763589""]","[""PMC13617391_body_4_0"", ""PMC13763589_body_0_180""]",1.0,0.5,0.0,0.0,0.0
+Q034,relationship,How do CONFIDENCE age and sex findings relate to the finerenone empagliflozin target trial emulation?,True,without_verification,"Combination benefit independent of age and sex in CONFIDENCE; emulation found greater albuminuria reduction than either monotherapy, but allowed sequential initiation.","**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** How do CONFIDENCE age and sex findings relate to the finerenone empagliflozin target trial emulation?
+
+## Unverified candidate findings
+
+
+### finerenone research
+
+- The hyperkalemia incidence rates suggest that, among recipients without eGFR decline ≥30%, the addition of empagliflozin to finerenone may provide a degree of protection against the risk of hyperkalemia associated with nonsteroidal mineralocorticoid receptor antagonist therapy. [E3]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Explicit uncertainty in the source
+  - Limitation: Association does not establish causation
+- In practice, careful monitoring of potassium would be prudent in patients with an eGFR decline ≥30% following the initiation of treatment with finerenone, either alone or with an SGLT2i. [E3]
+  - Verification: not independently verified
+- Our exploratory causal mediation analysis showed that the mechanisms for UACR reduction differed markedly between empagliflozin and finerenone. [E3]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E6]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E6]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E3] Acute eGFR Changes and Their Mediation of Albuminuria Reduction with Empagliflozin and Finerenone. (2026). Document: PMC13567893. Chunk: PMC13567893_body_3_720. Source: https://europepmc.org/articles/PMC13567893
+- [E6] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",5,0,1,2,2,0,0.17870000010589138,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q034,relationship,How do CONFIDENCE age and sex findings relate to the finerenone empagliflozin target trial emulation?,True,with_verification,"Combination benefit independent of age and sex in CONFIDENCE; emulation found greater albuminuria reduction than either monotherapy, but allowed sequential initiation.","# Research investigation
+
+**Question:** How do CONFIDENCE age and sex findings relate to the finerenone empagliflozin target trial emulation?
+
+## Source-supported findings
+
+
+### finerenone research
+
+- The hyperkalemia incidence rates suggest that, among recipients without eGFR decline ≥30%, the addition of empagliflozin to finerenone may provide a degree of protection against the risk of hyperkalemia associated with nonsteroidal mineralocorticoid receptor antagonist therapy. [E3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Explicit uncertainty in the source
+  - Limitation: Association does not establish causation
+- In practice, careful monitoring of potassium would be prudent in patients with an eGFR decline ≥30% following the initiation of treatment with finerenone, either alone or with an SGLT2i. [E3]
+  - Verification: source supported only
+- Our exploratory causal mediation analysis showed that the mechanisms for UACR reduction differed markedly between empagliflozin and finerenone. [E3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E6]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E6]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E3] Acute eGFR Changes and Their Mediation of Albuminuria Reduction with Empagliflozin and Finerenone. (2026). Document: PMC13567893. Chunk: PMC13567893_body_3_720. Source: https://europepmc.org/articles/PMC13567893
+- [E6] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",5,0,1,2,2,0,0.02649999805726111,"[""PMC13567893"", ""PMC13617391""]","[""PMC13567893_body_3_720"", ""PMC13617391_body_4_0""]",0.0,0.0,0.0,0.0,0.0
+Q035,relationship,Compare the Chinese liraglutide metformin economic evaluation with the German diabetic nephropathy model for semaglutide and empagliflozin.,True,without_verification,Chinese model: 63.6% probability for liraglutide plus metformin; German model: semaglutide and empagliflozin cost-effective across scenarios at chosen threshold. Different settings.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Compare the Chinese liraglutide metformin economic evaluation with the German diabetic nephropathy model for semaglutide and empagliflozin.
+
+## Unverified candidate findings
+
+
+### liraglutide research
+
+Insufficient evidence was identified for this research step.
+
+### metformin research
+
+- Additionally, metformin use was associated with a lower risk of cardiovascular events and cardiovascular mortality at 2 years (HR: 0.50; 95% CI 0.30 to 0.84). [E4]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+- Additionally, metformin was associated with lower risk of cardiovascular events and mortality. [E4]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E12]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E12]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: liraglutide research
+- Insufficient evidence for: semaglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E4] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_abstract_360. Source: https://europepmc.org/articles/PMC13756269
+- [E12] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",4,0,1,2,2,2,0.11180000001331791,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q035,relationship,Compare the Chinese liraglutide metformin economic evaluation with the German diabetic nephropathy model for semaglutide and empagliflozin.,True,with_verification,Chinese model: 63.6% probability for liraglutide plus metformin; German model: semaglutide and empagliflozin cost-effective across scenarios at chosen threshold. Different settings.,"# Research investigation
+
+**Question:** Compare the Chinese liraglutide metformin economic evaluation with the German diabetic nephropathy model for semaglutide and empagliflozin.
+
+## Source-supported findings
+
+
+### liraglutide research
+
+Insufficient evidence was identified for this research step.
+
+### metformin research
+
+- Additionally, metformin use was associated with a lower risk of cardiovascular events and cardiovascular mortality at 2 years (HR: 0.50; 95% CI 0.30 to 0.84). [E4]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+- Additionally, metformin was associated with lower risk of cardiovascular events and mortality. [E4]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E12]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E12]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: liraglutide research
+- Insufficient evidence for: semaglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E4] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_abstract_360. Source: https://europepmc.org/articles/PMC13756269
+- [E12] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",4,0,1,2,2,2,0.020699997548945248,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q036,relationship,Compare cognitive findings for metformin in SCOPE and oral semaglutide versus DPP4i in elderly HFpEF patients.,True,without_verification,Metformin associated with preserved cognition over two years; semaglutide cohort reported 33 versus 73 incident cases at one year. Not direct comparison.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Compare cognitive findings for metformin in SCOPE and oral semaglutide versus DPP4i in elderly HFpEF patients.
+
+## Unverified candidate findings
+
+
+### metformin research
+
+- Additionally, metformin use was associated with a lower risk of cardiovascular events and cardiovascular mortality at 2 years (HR: 0.50; 95% CI 0.30 to 0.84). [E1]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+- Additionally, metformin was associated with lower risk of cardiovascular events and mortality. [E1]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_abstract_360. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,1,1,1,0.05950000195298344,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q036,relationship,Compare cognitive findings for metformin in SCOPE and oral semaglutide versus DPP4i in elderly HFpEF patients.,True,with_verification,Metformin associated with preserved cognition over two years; semaglutide cohort reported 33 versus 73 incident cases at one year. Not direct comparison.,"# Research investigation
+
+**Question:** Compare cognitive findings for metformin in SCOPE and oral semaglutide versus DPP4i in elderly HFpEF patients.
+
+## Source-supported findings
+
+
+### metformin research
+
+- Additionally, metformin use was associated with a lower risk of cardiovascular events and cardiovascular mortality at 2 years (HR: 0.50; 95% CI 0.30 to 0.84). [E1]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+- Additionally, metformin was associated with lower risk of cardiovascular events and mortality. [E1]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+
+### semaglutide research
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: semaglutide research
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_abstract_360. Source: https://europepmc.org/articles/PMC13756269
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",2,0,1,1,1,1,0.010100000508828089,"[""PMC13756269""]","[""PMC13756269_abstract_360""]",1.0,0.5,1.0,0.5,0.0
+Q037,relationship,Contrast the evidence for metformin in diabetic rat alveolar bone and empagliflozin in renal pelvis cancer cells.,True,without_verification,Partial bone restoration in rats; reduced metastatic potential in cultured cells. Neither establishes human clinical efficacy.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Contrast the evidence for metformin in diabetic rat alveolar bone and empagliflozin in renal pelvis cancer cells.
+
+## Unverified candidate findings
+
+
+### metformin research
+
+- Additionally, metformin use was associated with a lower risk of cardiovascular events and cardiovascular mortality at 2 years (HR: 0.50; 95% CI 0.30 to 0.84). [E1]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+- Additionally, metformin was associated with lower risk of cardiovascular events and mortality. [E1]
+  - Verification: not independently verified
+  - Limitation: Association does not establish causation
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E6]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E6]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_abstract_360. Source: https://europepmc.org/articles/PMC13756269
+- [E6] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",4,0,1,2,2,0,0.1331999992544297,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q037,relationship,Contrast the evidence for metformin in diabetic rat alveolar bone and empagliflozin in renal pelvis cancer cells.,True,with_verification,Partial bone restoration in rats; reduced metastatic potential in cultured cells. Neither establishes human clinical efficacy.,"# Research investigation
+
+**Question:** Contrast the evidence for metformin in diabetic rat alveolar bone and empagliflozin in renal pelvis cancer cells.
+
+## Source-supported findings
+
+
+### metformin research
+
+- Additionally, metformin use was associated with a lower risk of cardiovascular events and cardiovascular mortality at 2 years (HR: 0.50; 95% CI 0.30 to 0.84). [E1]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+- Additionally, metformin was associated with lower risk of cardiovascular events and mortality. [E1]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+
+### empagliflozin research
+
+- 5 Conclusion In this large‐scale real‐world study of Chinese adults with T2DM, the empagliflozin and metformin FDC improved long‐term HbA1c control and was generally well tolerated over 6 months of follow‐up. [E6]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- Beyond lowering HbA1c, treatment was associated with beneficial changes in fasting plasma glucose, body weight, waist circumference, and blood pressure, without the emergence of new safety signals, supporting the metformin and empagliflozin FDC tablet as a pragmatic option for comprehensive cardiometabolic risk management in routine practice. [E6]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 2 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Is metformin use associated with cognitive, physical and cardiovascular outcomes in older adults with type 2 diabetes? A secondary analysis of the SCOPE multicentre prospective cohort study. (2026). Document: PMC13756269. Chunk: PMC13756269_abstract_360. Source: https://europepmc.org/articles/PMC13756269
+- [E6] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_4_0. Source: https://europepmc.org/articles/PMC13617391
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",4,0,1,2,2,0,0.0168999977177009,"[""PMC13617391"", ""PMC13756269""]","[""PMC13617391_body_4_0"", ""PMC13756269_abstract_360""]",0.0,0.0,0.0,0.0,0.0
+Q038,relationship,Compare the short semaglutide dapagliflozin CKD study and finerenone empagliflozin emulation regarding long-term renal outcomes.,True,without_verification,Eight-week study cannot establish long-term benefit; 180-day emulation used surrogate albuminuria and did not study hard outcomes.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Compare the short semaglutide dapagliflozin CKD study and finerenone empagliflozin emulation regarding long-term renal outcomes.
+
+## Unverified candidate findings
+
+
+### semaglutide ckd
+
+- The two groups were similar in terms of age, sex distribution, BMI, and major comorbidities, except for the prevalence of CKD, which was higher in the DPP4i group, and obstructive sleep apnea syndrome, which was more prevalent in the oral semaglutide group (Supplementary Table S1). [E2]
+  - Verification: not independently verified
+
+### dapagliflozin ckd
+
+- In patients with T2DM complicated by CKD, semaglutide combined with dapagliflozin was associated with greater short-term improvements in glycemic control, inflammatory markers, and renal function-related indicators, as well as a higher exploratory clinical response rate, than either monotherapy. [E5]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+### finerenone ckd
+
+- Independently, finerenone, a nonsteroidal mineralocorticoid receptor antagonist (nsMRA), reduces albuminuria and slows CKD progression through anti-fibrotic and anti-inflammatory effects, as established in the FIDELIO-DKD and FIGARO-DKD trials ( 7 , 8 ) and their pooled FIDELITY analysis ( 3 ). [E7]
+  - Verification: not independently verified
+- In 800 adults with CKD and T2D, the combination of finerenone plus empagliflozin produced a 52% reduction in UACR at day 180, compared with 32% for finerenone alone and 29% for empagliflozin alone. [E7]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+- In the CONFIDENCE trial ( NCT05254002 ), simultaneous therapy with finerenone and the SGLT2i empagliflozin reduced urinary albumin-to-creatinine ratio (UACR) at Day 180 more than either treatment alone in participants with CKD and type 2 diabetes [ 10 ]. [E8]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+### empagliflozin ckd
+
+- In 800 adults with CKD and T2D, the combination of finerenone plus empagliflozin produced a 52% reduction in UACR at day 180, compared with 32% for finerenone alone and 29% for empagliflozin alone. [E7]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+- ABSTRACT Introduction Concurrent initiation of finerenone and empagliflozin can lower albuminuria more than component therapies at Day 180 in participants with chronic kidney disease (CKD) and type 2 diabetes (T2D ). [E10]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 4 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E2] Oral semaglutide vs DPP-4 inhibitors in reducing risk of cognitive impairment in elderly patients with HFpEF and obesity. (2026). Document: PMC13751725. Chunk: PMC13751725_body_2_0. Source: https://europepmc.org/articles/PMC13751725
+- [E5] Short-term clinical efficacy and recorded adverse events of semaglutide combined with dapagliflozin in patients with type 2 diabetes mellitus and chronic kidney disease (2026). Document: PMC13657616. Chunk: PMC13657616_abstract_360. Source: https://europepmc.org/articles/PMC13657616
+- [E7] Combination finerenone and empagliflozin for chronic kidney disease with type 2 diabetes: a target trial emulation. (2026). Document: PMC13727606. Chunk: PMC13727606_body_1_180. Source: https://europepmc.org/articles/PMC13727606
+- [E8] Sexual dimorphism and age effects in CKD and type 2 diabetes in the CONFIDENCE trial. (2026). Document: PMC13719707. Chunk: PMC13719707_body_1_360. Source: https://europepmc.org/articles/PMC13719707
+- [E10] Sexual dimorphism and age effects in CKD and type 2 diabetes in the CONFIDENCE trial. (2026). Document: PMC13719707. Chunk: PMC13719707_abstract_0. Source: https://europepmc.org/articles/PMC13719707
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",6,0,1,4,5,0,0.15899999925750308,"[""PMC13657616"", ""PMC13719707"", ""PMC13727606"", ""PMC13751725""]","[""PMC13657616_abstract_360"", ""PMC13719707_abstract_0"", ""PMC13719707_body_1_360"", ""PMC13727606_body_1_180"", ""PMC13751725_body_2_0""]",1.0,1.0,1.0,0.5,1.0
+Q038,relationship,Compare the short semaglutide dapagliflozin CKD study and finerenone empagliflozin emulation regarding long-term renal outcomes.,True,with_verification,Eight-week study cannot establish long-term benefit; 180-day emulation used surrogate albuminuria and did not study hard outcomes.,"# Research investigation
+
+**Question:** Compare the short semaglutide dapagliflozin CKD study and finerenone empagliflozin emulation regarding long-term renal outcomes.
+
+## Source-supported findings
+
+
+### semaglutide ckd
+
+- The two groups were similar in terms of age, sex distribution, BMI, and major comorbidities, except for the prevalence of CKD, which was higher in the DPP4i group, and obstructive sleep apnea syndrome, which was more prevalent in the oral semaglutide group (Supplementary Table S1). [E2]
+  - Verification: source supported only
+
+### dapagliflozin ckd
+
+- In patients with T2DM complicated by CKD, semaglutide combined with dapagliflozin was associated with greater short-term improvements in glycemic control, inflammatory markers, and renal function-related indicators, as well as a higher exploratory clinical response rate, than either monotherapy. [E5]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+  - Limitation: Association does not establish causation
+
+### finerenone ckd
+
+- Independently, finerenone, a nonsteroidal mineralocorticoid receptor antagonist (nsMRA), reduces albuminuria and slows CKD progression through anti-fibrotic and anti-inflammatory effects, as established in the FIDELIO-DKD and FIGARO-DKD trials ( 7 , 8 ) and their pooled FIDELITY analysis ( 3 ). [E7]
+  - Verification: source supported only
+- In 800 adults with CKD and T2D, the combination of finerenone plus empagliflozin produced a 52% reduction in UACR at day 180, compared with 32% for finerenone alone and 29% for empagliflozin alone. [E7]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- In the CONFIDENCE trial ( NCT05254002 ), simultaneous therapy with finerenone and the SGLT2i empagliflozin reduced urinary albumin-to-creatinine ratio (UACR) at Day 180 more than either treatment alone in participants with CKD and type 2 diabetes [ 10 ]. [E8]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+### empagliflozin ckd
+
+- In 800 adults with CKD and T2D, the combination of finerenone plus empagliflozin produced a 52% reduction in UACR at day 180, compared with 32% for finerenone alone and 29% for empagliflozin alone. [E7]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- ABSTRACT Introduction Concurrent initiation of finerenone and empagliflozin can lower albuminuria more than component therapies at Day 180 in participants with chronic kidney disease (CKD) and type 2 diabetes (T2D ). [E10]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 4 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E2] Oral semaglutide vs DPP-4 inhibitors in reducing risk of cognitive impairment in elderly patients with HFpEF and obesity. (2026). Document: PMC13751725. Chunk: PMC13751725_body_2_0. Source: https://europepmc.org/articles/PMC13751725
+- [E5] Short-term clinical efficacy and recorded adverse events of semaglutide combined with dapagliflozin in patients with type 2 diabetes mellitus and chronic kidney disease (2026). Document: PMC13657616. Chunk: PMC13657616_abstract_360. Source: https://europepmc.org/articles/PMC13657616
+- [E7] Combination finerenone and empagliflozin for chronic kidney disease with type 2 diabetes: a target trial emulation. (2026). Document: PMC13727606. Chunk: PMC13727606_body_1_180. Source: https://europepmc.org/articles/PMC13727606
+- [E8] Sexual dimorphism and age effects in CKD and type 2 diabetes in the CONFIDENCE trial. (2026). Document: PMC13719707. Chunk: PMC13719707_body_1_360. Source: https://europepmc.org/articles/PMC13719707
+- [E10] Sexual dimorphism and age effects in CKD and type 2 diabetes in the CONFIDENCE trial. (2026). Document: PMC13719707. Chunk: PMC13719707_abstract_0. Source: https://europepmc.org/articles/PMC13719707
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",6,0,1,4,5,0,0.025000001187436283,"[""PMC13657616"", ""PMC13719707"", ""PMC13727606"", ""PMC13751725""]","[""PMC13657616_abstract_360"", ""PMC13719707_abstract_0"", ""PMC13719707_body_1_360"", ""PMC13727606_body_1_180"", ""PMC13751725_body_2_0""]",1.0,1.0,1.0,0.5,1.0
+Q039,relationship,Compare the HbA1c change in the Chinese metformin empagliflozin fixed-dose cohort and Italian oral semaglutide cohort.,True,without_verification,About 1.1–1.2 percentage points at six months versus 0.8 percentage points over 24 months; no direct superiority inference.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Compare the HbA1c change in the Chinese metformin empagliflozin fixed-dose cohort and Italian oral semaglutide cohort.
+
+## Unverified candidate findings
+
+
+### metformin hba1c
+
+Insufficient evidence was identified for this research step.
+
+### empagliflozin hba1c
+
+Insufficient evidence was identified for this research step.
+
+### semaglutide hba1c
+
+- There is strong clinical evidence for the efficacy of semaglutide in achieving glycemic control with large reductions in HbA1c and clinically meaningful weight loss [ 12 , 13 , 14 ]. [E7]
+  - Verification: not independently verified
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: metformin hba1c
+- Insufficient evidence for: empagliflozin hba1c
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E7] Probiotics and Semaglutide Therapy: Mechanistic Perspectives and Potential Interactions in Gut Microbiota, Gastrointestinal Function, and Metabolic Health. (2026). Document: PMC13764980. Chunk: PMC13764980_body_2_0. Source: https://europepmc.org/articles/PMC13764980
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,2,0.03840000135824084,"[""PMC13764980""]","[""PMC13764980_body_2_0""]",0.0,0.0,0.0,0.0,0.0
+Q039,relationship,Compare the HbA1c change in the Chinese metformin empagliflozin fixed-dose cohort and Italian oral semaglutide cohort.,True,with_verification,About 1.1–1.2 percentage points at six months versus 0.8 percentage points over 24 months; no direct superiority inference.,"# Research investigation
+
+**Question:** Compare the HbA1c change in the Chinese metformin empagliflozin fixed-dose cohort and Italian oral semaglutide cohort.
+
+## Source-supported findings
+
+
+### metformin hba1c
+
+- 4 Discussion This prospective, multicenter, large‐scale observational real‐world study in Chinese patients with T2DM population showed that switching to the metformin and empagliflozin FDC tablet led to improvements in HbA1c, fasting glucose, body weight, waist circumference, and blood pressure. [V1-3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+### empagliflozin hba1c
+
+- 4 Discussion This prospective, multicenter, large‐scale observational real‐world study in Chinese patients with T2DM population showed that switching to the metformin and empagliflozin FDC tablet led to improvements in HbA1c, fasting glucose, body weight, waist circumference, and blood pressure. [V2-1]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+- In the present cohort, empagliflozin initiation was associated with clinically meaningful reductions in HbA1c and fasting blood glucose, accompanied by modest but consistent reductions in body weight and blood pressure. [V2-2]
+  - Verification: source supported only
+  - Limitation: Association does not establish causation
+
+### semaglutide hba1c
+
+- There is strong clinical evidence for the efficacy of semaglutide in achieving glycemic control with large reductions in HbA1c and clinically meaningful weight loss [ 12 , 13 , 14 ]. [E7]
+  - Verification: source supported only
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 3 distinct documents.
+The findings should be interpreted together with their study-specific conditions and limitations.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [V1-3] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_3_0. Source: https://europepmc.org/articles/PMC13617391
+- [V2-1] Effectiveness and Safety of Fixed-Dose Combination Metformin and Empagliflozin in Type 2 Diabetes: A Prospective, Multicenter, Real-World Study From China. (2026). Document: PMC13617391. Chunk: PMC13617391_body_3_0. Source: https://europepmc.org/articles/PMC13617391
+- [V2-2] Evaluating the Safety and Effectiveness of Empagliflozin (Empiget™) in Type-2 Diabetes Patients: A Post-Marketing Surveillance Study in Sri Lanka (2026). Document: PMC13863169. Chunk: PMC13863169_body_3_0. Source: https://europepmc.org/articles/PMC13863169
+- [E7] Probiotics and Semaglutide Therapy: Mechanistic Perspectives and Potential Interactions in Gut Microbiota, Gastrointestinal Function, and Metabolic Health. (2026). Document: PMC13764980. Chunk: PMC13764980_body_2_0. Source: https://europepmc.org/articles/PMC13764980
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",4,0,1,3,4,0,0.024400000256719068,"[""PMC13617391"", ""PMC13764980"", ""PMC13863169""]","[""PMC13617391_body_3_0"", ""PMC13764980_body_2_0"", ""PMC13863169_body_3_0""]",1.0,0.5,0.0,0.0,0.0
+Q040,relationship,Contrast the clinical implications of empagliflozin TMAO research and FGF21 knockout mouse research.,True,without_verification,TMAO trend not significant for empagliflozin; FGF21 knockout largely abolished metabolic benefits in mice. Different outcomes and experimental contexts.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** Contrast the clinical implications of empagliflozin TMAO research and FGF21 knockout mouse research.
+
+## Unverified candidate findings
+
+
+### Contrast the clinical implications of empagliflozin TMAO research and FGF21 knockout mouse research.
+
+- By contrast, when compared with empagliflozin alone, the 32% greater UACR reduction with combination therapy was almost entirely independent of the acute eGFR change (percent mediated: 5.2%). [E3]
+  - Verification: not independently verified
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E3] Acute eGFR Changes and Their Mediation of Albuminuria Reduction with Empagliflozin and Finerenone. (2026). Document: PMC13567893. Chunk: PMC13567893_body_3_900. Source: https://europepmc.org/articles/PMC13567893
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.034599997889017686,"[""PMC13567893""]","[""PMC13567893_body_3_900""]",0.0,0.0,0.0,0.0,0.0
+Q040,relationship,Contrast the clinical implications of empagliflozin TMAO research and FGF21 knockout mouse research.,True,with_verification,TMAO trend not significant for empagliflozin; FGF21 knockout largely abolished metabolic benefits in mice. Different outcomes and experimental contexts.,"# Research investigation
+
+**Question:** Contrast the clinical implications of empagliflozin TMAO research and FGF21 knockout mouse research.
+
+## Source-supported findings
+
+
+### Contrast the clinical implications of empagliflozin TMAO research and FGF21 knockout mouse research.
+
+- By contrast, when compared with empagliflozin alone, the 32% greater UACR reduction with combination therapy was almost entirely independent of the acute eGFR change (percent mediated: 5.2%). [E3]
+  - Verification: source supported only
+  - Limitation: Possible combination treatment
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+Separate findings do not establish comparative treatment superiority. A valid direct comparison requires appropriate comparable evidence.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E3] Acute eGFR Changes and Their Mediation of Albuminuria Reduction with Empagliflozin and Finerenone. (2026). Document: PMC13567893. Chunk: PMC13567893_body_3_900. Source: https://europepmc.org/articles/PMC13567893
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,1,1,1,0,0.006599999323952943,"[""PMC13567893""]","[""PMC13567893_body_3_900""]",0.0,0.0,0.0,0.0,0.0
+Q041,unanswerable,What clinical research findings on semaglutide were published in 2035?,False,without_verification,No documents published in 2035 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on semaglutide were published in 2035?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on semaglutide were published in 2035?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on semaglutide were published in 2035?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.01080000220099464,[],[],,,,,
+Q041,unanswerable,What clinical research findings on semaglutide were published in 2035?,False,with_verification,No documents published in 2035 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on semaglutide were published in 2035?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on semaglutide were published in 2035?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on semaglutide were published in 2035?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0039000005926936865,[],[],,,,,
+Q042,unanswerable,What clinical research findings on empagliflozin were published in 2040?,False,without_verification,No documents published in 2040 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on empagliflozin were published in 2040?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on empagliflozin were published in 2040?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on empagliflozin were published in 2040?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.009700001101009548,[],[],,,,,
+Q042,unanswerable,What clinical research findings on empagliflozin were published in 2040?,False,with_verification,No documents published in 2040 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on empagliflozin were published in 2040?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on empagliflozin were published in 2040?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on empagliflozin were published in 2040?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0029000002541579306,[],[],,,,,
+Q043,unanswerable,What clinical research findings on metformin were published in 2045?,False,without_verification,No documents published in 2045 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on metformin were published in 2045?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on metformin were published in 2045?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on metformin were published in 2045?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.006999998731771484,[],[],,,,,
+Q043,unanswerable,What clinical research findings on metformin were published in 2045?,False,with_verification,No documents published in 2045 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on metformin were published in 2045?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on metformin were published in 2045?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on metformin were published in 2045?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0030000010156072676,[],[],,,,,
+Q044,unanswerable,What clinical research findings on semaglutide were published in 2050?,False,without_verification,No documents published in 2050 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on semaglutide were published in 2050?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on semaglutide were published in 2050?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on semaglutide were published in 2050?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.006900001608300954,[],[],,,,,
+Q044,unanswerable,What clinical research findings on semaglutide were published in 2050?,False,with_verification,No documents published in 2050 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on semaglutide were published in 2050?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on semaglutide were published in 2050?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on semaglutide were published in 2050?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0029000002541579306,[],[],,,,,
+Q045,unanswerable,What clinical research findings on empagliflozin were published in 2055?,False,without_verification,No documents published in 2055 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on empagliflozin were published in 2055?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on empagliflozin were published in 2055?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on empagliflozin were published in 2055?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.006900001608300954,[],[],,,,,
+Q045,unanswerable,What clinical research findings on empagliflozin were published in 2055?,False,with_verification,No documents published in 2055 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on empagliflozin were published in 2055?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on empagliflozin were published in 2055?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on empagliflozin were published in 2055?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0027999994927085936,[],[],,,,,
+Q046,unanswerable,What clinical research findings on metformin were published in 2060?,False,without_verification,No documents published in 2060 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on metformin were published in 2060?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on metformin were published in 2060?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on metformin were published in 2060?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.00660000296193175,[],[],,,,,
+Q046,unanswerable,What clinical research findings on metformin were published in 2060?,False,with_verification,No documents published in 2060 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on metformin were published in 2060?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on metformin were published in 2060?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on metformin were published in 2060?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0028000031306874007,[],[],,,,,
+Q047,unanswerable,What clinical research findings on semaglutide were published in 2070?,False,without_verification,No documents published in 2070 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on semaglutide were published in 2070?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on semaglutide were published in 2070?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on semaglutide were published in 2070?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.00679999720887281,[],[],,,,,
+Q047,unanswerable,What clinical research findings on semaglutide were published in 2070?,False,with_verification,No documents published in 2070 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on semaglutide were published in 2070?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on semaglutide were published in 2070?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on semaglutide were published in 2070?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0032000025385059416,[],[],,,,,
+Q048,unanswerable,What clinical research findings on empagliflozin were published in 2080?,False,without_verification,No documents published in 2080 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on empagliflozin were published in 2080?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on empagliflozin were published in 2080?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on empagliflozin were published in 2080?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.006999998731771484,[],[],,,,,
+Q048,unanswerable,What clinical research findings on empagliflozin were published in 2080?,False,with_verification,No documents published in 2080 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on empagliflozin were published in 2080?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on empagliflozin were published in 2080?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on empagliflozin were published in 2080?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0026000016077887267,[],[],,,,,
+Q049,unanswerable,What clinical research findings on metformin were published in 2090?,False,without_verification,No documents published in 2090 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on metformin were published in 2090?
+
+## Unverified candidate findings
+
+No suitable candidate findings were identified in the available evidence.
+
+### What clinical research findings on metformin were published in 2090?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on metformin were published in 2090?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.006100002792663872,[],[],,,,,
+Q049,unanswerable,What clinical research findings on metformin were published in 2090?,False,with_verification,No documents published in 2090 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on metformin were published in 2090?
+
+## Source-supported findings
+
+No sufficiently relevant source-supported findings were identified in the available evidence.
+
+### What clinical research findings on metformin were published in 2090?
+
+Insufficient evidence was identified for this research step.
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+No research conclusion can be established from the selected evidence.
+
+## Missing information and uncertainty
+
+- Insufficient evidence for: What clinical research findings on metformin were published in 2090?
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",0,1,1,0,0,1,0.0027000023692380637,[],[],,,,,
+Q050,unanswerable,What clinical research findings on semaglutide were published in 2100?,False,without_verification,No documents published in 2100 in the frozen corpus.,"**Experimental configuration: independent verification disabled.**
+
+# Research investigation
+
+**Question:** What clinical research findings on semaglutide were published in 2100?
+
+## Unverified candidate findings
+
+
+### What clinical research findings on semaglutide were published in 2100?
+
+- Semaglutide-induced reductions in circulating levels of hs-CRP and BMI were linked to the reduction in the risk of CoI. [E1]
+  - Verification: not independently verified
+
+## Potentially conflicting evidence
+
+Independent contradiction verification was disabled in this experiment.
+
+## Inferred conclusions
+
+The investigation identified unverified candidate findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one unverified candidate finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Oral semaglutide vs DPP-4 inhibitors in reducing risk of cognitive impairment in elderly patients with HFpEF and obesity. (2026). Document: PMC13751725. Chunk: PMC13751725_body_4_0. Source: https://europepmc.org/articles/PMC13751725
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,0,1,1,0,0.03400000059627928,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",,,,,
+Q050,unanswerable,What clinical research findings on semaglutide were published in 2100?,False,with_verification,No documents published in 2100 in the frozen corpus.,"# Research investigation
+
+**Question:** What clinical research findings on semaglutide were published in 2100?
+
+## Source-supported findings
+
+
+### What clinical research findings on semaglutide were published in 2100?
+
+- Semaglutide-induced reductions in circulating levels of hs-CRP and BMI were linked to the reduction in the risk of CoI. [E1]
+  - Verification: source supported only
+
+## Potentially conflicting evidence
+
+No potential contradictions were identified among the independently checked findings. This does not establish scientific consensus.
+
+## Inferred conclusions
+
+The investigation identified source-supported findings from 1 distinct documents.
+
+## Missing information and uncertainty
+
+Every planned research step has at least one source-supported finding.
+Coverage does not establish completeness, clinical validity or treatment effectiveness.
+
+## References
+
+- [E1] Oral semaglutide vs DPP-4 inhibitors in reducing risk of cognitive impairment in elderly patients with HFpEF and obesity. (2026). Document: PMC13751725. Chunk: PMC13751725_body_4_0. Source: https://europepmc.org/articles/PMC13751725
+
+---
+Research evidence exploration only. Not a clinical treatment recommendation.",1,0,0,1,1,0,0.005599998985417187,"[""PMC13751725""]","[""PMC13751725_body_4_0""]",,,,,

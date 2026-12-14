@@ -1,0 +1,44 @@
+{
+  "original_document": "PMC13756269",
+  "threshold": 0.85,
+  "random_seed": 42,
+  "tests_evaluated": 4,
+  "tests_passed": 4,
+  "results": [
+    {
+      "test_case": "exact_copy",
+      "similarity": 1.0,
+      "detected": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "test_case": "formatting_variation",
+      "similarity": 1.0,
+      "detected": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "test_case": "near_duplicate_5_percent",
+      "similarity": 0.939452,
+      "detected": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "test_case": "partial_document_50_percent",
+      "similarity": 0.801162,
+      "detected": false,
+      "expected": null,
+      "passed": null
+    },
+    {
+      "test_case": "unrelated_document",
+      "similarity": 0.010468,
+      "detected": false,
+      "expected": false,
+      "passed": true
+    }
+  ]
+}
