@@ -1,0 +1,19 @@
+{
+  "assessment_method": "automated",
+  "evaluation_questions": 50,
+  "corpus_passages": 5021,
+  "nli_model": "cross-encoder/nli-MiniLM2-L6-H768",
+  "entailment_threshold": 0.8,
+  "contradiction_threshold": 0.8,
+  "status_counts": {
+    "short_answer_consistency_only": 21,
+    "review_required": 16,
+    "potential_contradiction": 3,
+    "temporal_constraint_supported": 10
+  },
+  "flagged_questions": 40,
+  "human_verification_performed": false,
+  "ground_truth_sha256": "e5b4880c364039d084080c95c6ea8f8a6ef2ce77b82bf8703be8b3ddcc55c405",
+  "corpus_sha256": "38c6b396f2de001974e3d7dfbb7f1b9c8fa6ad4a20c997b5e66955a0b96ccbaf",
+  "generated_at": "2026-12-16T10:15:11.771603+00:00"
+}

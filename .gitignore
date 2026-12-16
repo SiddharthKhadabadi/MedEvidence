@@ -48,3 +48,7 @@ data/uploads/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+.venv-repro/
+
+.venv-curated/

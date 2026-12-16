@@ -2,19 +2,19 @@
   "documents_classified": 39,
   "chunks_classified": 5021,
   "documents_by_category": {
-    "clinical_research": 19,
-    "review_article": 6,
+    "clinical_research": 18,
+    "review_article": 8,
     "preclinical_research": 3,
     "health_economics": 2,
-    "other_research": 4,
+    "other_research": 3,
     "clinical_trial_registry": 5
   },
   "chunks_by_category": {
-    "clinical_research": 1304,
-    "review_article": 582,
+    "clinical_research": 1195,
+    "review_article": 733,
     "preclinical_research": 151,
     "health_economics": 128,
-    "other_research": 314,
+    "other_research": 272,
     "clinical_trial_registry": 2542
   },
   "document_categories": {
@@ -49,9 +49,9 @@
     "PMC13719707": "clinical_research",
     "PMC13859439": "other_research",
     "PMC11410837": "clinical_research",
-    "PMC5647555": "clinical_research",
+    "PMC5647555": "review_article",
     "PMC8510986": "review_article",
-    "PMC9840940": "other_research",
+    "PMC9840940": "review_article",
     "NCT02637037": "clinical_trial_registry",
     "NCT03010683": "clinical_trial_registry",
     "NCT03914326": "clinical_trial_registry",

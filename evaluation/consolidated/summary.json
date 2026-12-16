@@ -1,0 +1,19 @@
+{
+  "assessment": "Existing AI-assisted draft scores; not independently rescored",
+  "questions": 50,
+  "answerable": 40,
+  "normalized_correctness": 0.29,
+  "normalized_completeness": 0.29,
+  "answerable_correctness": 0.1375,
+  "answerable_full_credit": 1,
+  "answerability_accuracy": 0.74,
+  "negative_abstention": 0.9,
+  "literal_findings_matched": 67,
+  "literal_findings_checked": 67,
+  "input_sha256": {
+    "answer_scored_draft.csv": "3d08b0260d94a3f1c13ea5619abdc64a079efbecdd1fcd3143e406ee55ed4860",
+    "controlled_ablation_scored_draft.csv": "4481d6824d5a7719494483351769e88983346cb02fdeee843fd37fd9198be688",
+    "detailed_answer_results.json": "8a9d31b4d90e1c65ab328f405b49b5421fb4378d18408cbfce2f9c6721005455",
+    "ground_truth.jsonl": "e5b4880c364039d084080c95c6ea8f8a6ef2ce77b82bf8703be8b3ddcc55c405"
+  }
+}

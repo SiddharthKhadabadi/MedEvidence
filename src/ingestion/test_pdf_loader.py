@@ -1,49 +1,25 @@
-
+import csv
 from pathlib import Path
-from .pdf_loader import load_pdf
 
+import pytest
+from src.ingestion.pdf_loader import load_pdf
 
 ROOT = Path(__file__).resolve().parents[2]
 
-PDF_DIR = ROOT / "data" / "raw" / "pdf"
+@pytest.fixture(scope="module")
+def records():
+    with (ROOT / "data" / "pdf_manifest.csv").open(encoding="utf-8-sig", newline="") as file:
+        rows = list(csv.DictReader(file))
+    assert len(rows) == 4
+    assert len({row["document_id"] for row in rows}) == 4
+    return rows
 
-files = sorted(PDF_DIR.glob("*.pdf"))
-
-documents = []
-
-for file_path in files:
-
-    metadata = {
-        "document_id": file_path.stem
-    }
-
-    document = load_pdf(file_path, metadata)
-
-    assert document.text.strip(), (
-        f"Empty document: {file_path.name}"
-    )
-
-    documents.append(document)
-
-    print("\n" + "=" * 60)
-    print("File:", file_path.name)
-    print("Title:", document.title)
-    print("Pages with text:", len(document.sections))
-    print("Words:", document.word_count)
-    print("SHA-256:", document.sha256)
-    print("Preview:", document.text[:300])
-
-
-print("\n========== PDF SUMMARY ==========")
-
-print("PDF files loaded:", len(documents))
-
-print(
-    "Unique file hashes:",
-    len({doc.sha256 for doc in documents})
-)
-
-print(
-    "Total extracted words:",
-    sum(doc.word_count for doc in documents)
-)
+@pytest.mark.parametrize("index", range(4))
+def test_pdf_loader(records, index):
+    record = records[index]
+    path = ROOT / record["file_path"]
+    assert path.is_file(), str(path)
+    document = load_pdf(path, record)
+    assert document.text.strip()
+    assert document.sha256 == record["sha256"]
+    assert document.document_id == record["document_id"]

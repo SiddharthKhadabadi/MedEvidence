@@ -1,0 +1,6 @@
+category,correctness_score,completeness_score
+exact,0.2,0.2
+relationship,0.2,0.2
+semantic,0.1,0.1
+temporal,0.05,0.05
+unanswerable,0.9,0.9

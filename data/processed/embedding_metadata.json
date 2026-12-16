@@ -9,7 +9,7 @@
   "model_load_seconds": 3.651002599974163,
   "encoding_seconds": 11.300380200031213,
   "storage_mb": 7.712384,
-  "corpus_sha256": "424d378584be0f38b679625b7d451751c50da05c48d75328332c7094df9aeb19",
+  "corpus_sha256": "38c6b396f2de001974e3d7dfbb7f1b9c8fa6ad4a20c997b5e66955a0b96ccbaf",
   "chunk_ids": [
     "PMC13756269_abstract_0",
     "PMC13756269_abstract_180",

@@ -1,0 +1,7 @@
+-r requirements.txt
+datasets==5.0.1
+accelerate==1.16.0
+matplotlib==3.11.2
+faiss-cpu==1.16.1
+threadpoolctl==3.8.0
+pytest==9.2.0

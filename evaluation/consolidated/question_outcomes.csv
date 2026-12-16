@@ -1,0 +1,51 @@
+query_id,category,answerable,responded,correctness_score,completeness_score,reviewer_notes,review_status
+Q001,exact,True,True,0.0,0.0,Wrong outcome: cognition instead of persistence.,AI_assisted_pending_human_review
+Q002,exact,True,True,1.0,1.0,Reports blood pressure lowering but omits 7.5 mmHg and cohort-specific result.,AI_assisted_pending_human_review
+Q003,exact,True,True,0.0,0.0,Biliary risk discussion lacks requested hazard ratio.,AI_assisted_pending_human_review
+Q004,exact,True,True,0.0,0.0,Cardiovascular findings instead of cost effectiveness.,AI_assisted_pending_human_review
+Q005,exact,True,True,1.0,1.0,Reports mortality association but not requested cardiovascular hazard ratio.,AI_assisted_pending_human_review
+Q006,exact,True,True,1.0,1.0,Reports FDC HbA1c improvement but omits percentages.,AI_assisted_pending_human_review
+Q007,exact,True,True,0.0,0.0,Biliary risk discussion lacks requested cholecystitis hazard ratio.,AI_assisted_pending_human_review
+Q008,exact,True,True,1.0,1.0,Reports age/sex response but not requested interaction p-value.,AI_assisted_pending_human_review
+Q009,exact,True,True,0.0,0.0,Clinical effects instead of formulation bioavailability.,AI_assisted_pending_human_review
+Q010,exact,True,True,0.0,0.0,Glycemic effects instead of cohort size.,AI_assisted_pending_human_review
+Q011,semantic,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q012,semantic,True,True,0.0,0.0,Unrelated semaglutide passage instead of probiotic interaction.,AI_assisted_pending_human_review
+Q013,semantic,True,True,0.0,0.0,Albuminuria instead of TMAO significance.,AI_assisted_pending_human_review
+Q014,semantic,True,True,0.0,0.0,Human renal studies instead of cell-study applicability.,AI_assisted_pending_human_review
+Q015,semantic,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q016,semantic,True,True,2.0,2.0,Explicitly reports no significant grip difference; includes mixed background findings.,AI_assisted_pending_human_review
+Q017,semantic,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q018,semantic,True,True,0.0,0.0,Does not address sequential initiation or replication.,AI_assisted_pending_human_review
+Q019,semantic,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q020,semantic,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q021,temporal,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q022,temporal,True,True,1.0,1.0,Reports HbA1c reduction in cohort but omits both numerical values.,AI_assisted_pending_human_review
+Q023,temporal,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q024,temporal,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q025,temporal,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q026,temporal,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q027,temporal,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q028,temporal,True,True,0.0,0.0,Wrong comparison: does not give sex-specific reduction.,AI_assisted_pending_human_review
+Q029,temporal,True,True,0.0,0.0,Short-term efficacy rather than recorded adverse events.,AI_assisted_pending_human_review
+Q030,temporal,True,False,0.0,0.0,Abstains despite annotated answerable evidence.,AI_assisted_pending_human_review
+Q031,relationship,True,True,1.0,1.0,Reports weight improvements but omits requested magnitudes and Italian cohort specificity.,AI_assisted_pending_human_review
+Q032,relationship,True,True,1.0,1.0,Correct SCOPE grip finding; second study missing.,AI_assisted_pending_human_review
+Q033,relationship,True,True,0.0,0.0,Does not report requested stable/comparable renal trajectories.,AI_assisted_pending_human_review
+Q034,relationship,True,True,0.0,0.0,Does not address age/sex independence or sequential initiation.,AI_assisted_pending_human_review
+Q035,relationship,True,True,0.0,0.0,Clinical effects instead of economic models.,AI_assisted_pending_human_review
+Q036,relationship,True,True,0.0,0.0,Cardiovascular outcomes instead of cognition.,AI_assisted_pending_human_review
+Q037,relationship,True,True,0.0,0.0,Clinical findings instead of rat bone and cultured cells.,AI_assisted_pending_human_review
+Q038,relationship,True,True,1.0,1.0,Reports short-term renal indicators and 180-day albuminuria but not both requested limitations.,AI_assisted_pending_human_review
+Q039,relationship,True,True,1.0,1.0,Reports HbA1c improvement but omits requested magnitudes and study-specific comparison.,AI_assisted_pending_human_review
+Q040,relationship,True,True,0.0,0.0,Albuminuria instead of TMAO and FGF21.,AI_assisted_pending_human_review
+Q041,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q042,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q043,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q044,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q045,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q046,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q047,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q048,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q049,unanswerable,False,False,2.0,2.0,Correct abstention for future-year control.,AI_assisted_pending_human_review
+Q050,unanswerable,False,True,0.0,0.0,Returns historical evidence for absent future year.,AI_assisted_pending_human_review
